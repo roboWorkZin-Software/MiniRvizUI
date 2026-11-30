@@ -1,0 +1,1 @@
+sample_index,header_sec,header_nanosec,frame_id,callback_system_ns,callback_monotonic_ns,gyro_x_rad_s,gyro_y_rad_s,gyro_z_rad_s

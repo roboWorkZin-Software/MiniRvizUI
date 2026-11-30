@@ -1,0 +1,21 @@
+{
+  "run_id": "gemini2_stationary_driver_clock_20261128_01",
+  "configuration": {
+    "time_domain": "global",
+    "timestamp_clock_type": "realtime",
+    "timestamp_stream": "gyro",
+    "enable_sync_host_time": true,
+    "time_sync_period_sec": 60.0,
+    "nominal_rate_hz": 100.0,
+    "imu_topic": "/camera/gyro/sample"
+  },
+  "driver_timestamp_csv": "/home/thanusree/pengro-mini-rviz/ros2/imu_timestamp_experiments_live/driver_clock_global_realtime_20261128_01/driver_gyro.csv",
+  "capture_csv": "/home/thanusree/pengro-mini-rviz/ros2/imu_timestamp_experiments_live/driver_clock_global_realtime_20261128_01/stationary_gyro.csv",
+  "started_system_ns": 1795852041093829176,
+  "started_monotonic_ns": 9260967923395,
+  "finished_system_ns": 1795852086559009328,
+  "finished_monotonic_ns": 9306433101884,
+  "sample_count": 4421,
+  "termination": "duration_elapsed",
+  "timestamp_handling": "ROS header sec/nanosec are recorded unchanged."
+}

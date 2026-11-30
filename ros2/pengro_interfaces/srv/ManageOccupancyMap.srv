@@ -1,0 +1,11 @@
+string operation
+string name
+string new_name
+nav_msgs/OccupancyGrid occupancy_grid
+string display_color
+---
+bool success
+string message
+string[] map_names
+nav_msgs/OccupancyGrid occupancy_grid
+string display_color

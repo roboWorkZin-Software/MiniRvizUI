@@ -1,0 +1,2 @@
+case,reference_index,current_index,accepted,dx,dy,dyaw,scaled_condition,residual_rms,cov_x,cov_yaw
+reverse,0,354,1,0.002970267786,0.00267077703,0.00348702725,9.92591095,0.001311252941,9.667277254e-07,1.825462391e-06

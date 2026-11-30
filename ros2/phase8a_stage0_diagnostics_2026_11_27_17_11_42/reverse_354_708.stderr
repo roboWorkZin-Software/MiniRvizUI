@@ -1,0 +1,5 @@
+[INFO] [1795780706.954558402] [CLaserOdometry2D]: Got first Laser Scan .... Configuring node
+[INFO] [1795780706.973496848] [CLaserOdometry2D]: execution time (ms): 16.252516
+[INFO] [1795780706.973709516] [CLaserOdometry2D]: RF2O match metrics: min_support=9 min_angular_sectors=6 max_scaled_condition=18.9959 residual_rms=0.00124039
+[INFO] [1795780706.973855875] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[-0.000256 -0.000941 0.005492]
+[INFO] [1795780706.973894461] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[-0.000256 -0.000941 0.005492]

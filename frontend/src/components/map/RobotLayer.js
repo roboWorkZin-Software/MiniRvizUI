@@ -1,0 +1,82 @@
+import { drawLabel } from './drawingUtils.js'
+
+export function drawPlannedPath(ctx, points) {
+  if (!points || points.length < 2) return
+  ctx.save()
+  ctx.strokeStyle = '#72a9ed'
+  ctx.lineWidth = 0.045
+  ctx.lineCap = 'round'
+  ctx.lineJoin = 'round'
+  ctx.setLineDash([0.13, 0.12])
+  ctx.beginPath()
+  points.forEach((point, index) => {
+    if (index === 0) ctx.moveTo(point.x, point.y)
+    else ctx.lineTo(point.x, point.y)
+  })
+  ctx.stroke()
+  ctx.restore()
+}
+
+export function drawRobot(ctx, pose, label = 'Pengro') {
+  if (!pose) return
+  ctx.save()
+  ctx.translate(pose.x, pose.y)
+  ctx.rotate(pose.yaw || 0)
+  ctx.shadowColor = '#87e0a455'
+  ctx.shadowBlur = 0.25
+  ctx.fillStyle = '#b5efc2'
+  ctx.strokeStyle = '#e0f8e5'
+  ctx.lineWidth = 0.04
+  ctx.beginPath()
+  ctx.arc(0, 0, 0.24, 0, Math.PI * 2)
+  ctx.fill()
+  ctx.stroke()
+  ctx.shadowBlur = 0
+  ctx.fillStyle = '#335b41'
+  ctx.beginPath()
+  ctx.moveTo(0.32, 0)
+  ctx.lineTo(0.08, 0.105)
+  ctx.lineTo(0.08, -0.105)
+  ctx.closePath()
+  ctx.fill()
+  ctx.restore()
+  drawLabel(ctx, label, pose.x, pose.y + 0.39, { color: '#b5efc2', fontSize: 0.14 })
+}
+
+export function drawTrackedPeople(ctx, people = []) {
+  for (const person of people) {
+    ctx.save()
+    ctx.fillStyle = '#db91e8'
+    ctx.strokeStyle = '#f2d5f7'
+    ctx.lineWidth = 0.035
+    ctx.beginPath()
+    ctx.arc(person.x, person.y, 0.16, 0, Math.PI * 2)
+    ctx.fill()
+    ctx.stroke()
+    ctx.restore()
+    const association = person.tableId || person.interactionState || person.posture
+    drawLabel(ctx, association ? `${person.id} · ${association}` : person.id, person.x, person.y + 0.25, {
+      color: '#efc8f4',
+      fontSize: 0.1,
+      weight: 700,
+    })
+  }
+}
+
+export function drawNavigationGoal(ctx, goal, label) {
+  if (!goal) return
+  ctx.save()
+  ctx.strokeStyle = '#73aaf2'
+  ctx.lineWidth = 0.04
+  ctx.setLineDash([0.08, 0.07])
+  ctx.beginPath()
+  ctx.arc(goal.x, goal.y, 0.26, 0, Math.PI * 2)
+  ctx.stroke()
+  ctx.setLineDash([])
+  ctx.fillStyle = '#73aaf2'
+  ctx.beginPath()
+  ctx.arc(goal.x, goal.y, 0.065, 0, Math.PI * 2)
+  ctx.fill()
+  ctx.restore()
+  if (label) drawLabel(ctx, label, goal.x, goal.y + 0.38, { color: '#a9c9f1', fontSize: 0.13 })
+}

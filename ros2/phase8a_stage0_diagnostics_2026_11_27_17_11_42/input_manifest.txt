@@ -1,0 +1,3 @@
+bag=/home/thanusree/pengro-mini-rviz/ros2/rosbag2_2026_11_27-16_20_20_stationary_phase8a/rosbag2_2026_11_27-16_20_20_stationary_phase8a_0.mcap
+9d5783f0b202d84620332bda79eb28327533a32351919ee63fd9565b9b6fb463  /home/thanusree/pengro-mini-rviz/ros2/rosbag2_2026_11_27-16_20_20_stationary_phase8a/rosbag2_2026_11_27-16_20_20_stationary_phase8a_0.mcap
+size_bytes=8213165\nmtime=2026-11-27 16:26:34.863628586 +0530

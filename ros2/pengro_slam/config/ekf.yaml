@@ -1,0 +1,55 @@
+ekf_filter_node:
+  ros__parameters:
+    frequency: 30.0
+    sensor_timeout: 1.0
+    two_d_mode: true
+    transform_time_offset: 0.0
+    transform_timeout: 0.0
+    print_diagnostics: true
+    debug: false
+    # Safe standalone default: shadow mode must never own odom -> base_link.
+    # Active fusion launch explicitly overrides this only after calibration gates pass.
+    publish_tf: false
+
+    map_frame: map
+    odom_frame: odom
+    base_link_frame: base_link
+    world_frame: odom
+
+    # RF2O supplies its twist covariance per message; only forward velocity is fused.
+    odom0: /odom
+    odom0_config: [false, false, false, false, false, false,
+                   true, false, false, false, false, false,
+                   false, false, false]
+    odom0_queue_size: 5
+    odom0_differential: false
+    odom0_relative: false
+
+    # The conditioner bias-corrects and rotates gyro data into base_link.
+    # Receipt-time stamps use the host ROS system clock, matching RF2O's clock domain.
+    # Only yaw rate is selected; orientation and acceleration remain excluded.
+    imu0: /camera/gyro/calibrated
+    imu0_config: [false, false, false, false, false, false,
+                  false, false, false, false, false, true,
+                  false, false, false]
+    imu0_queue_size: 10
+    imu0_differential: false
+    imu0_relative: false
+    imu0_remove_gravitational_acceleration: false
+
+    # robot_localization defaults inject noise into unobserved pose and
+    # acceleration states. With velocity-only inputs that makes covariance
+    # grow as high-order powers of time. Keep process noise only on the two
+    # measured rates. These live-data intensities use the 30 s capture:
+    # RF2O vx residual variance / time = 0.0162151063 m^2/s^3;
+    # conditioned gyro-rate increment variance / time = 0.0002767
+    # (rad/s)^2/s. Measurement R remains supplied by the input messages.
+    # The confirmed non-holonomic chassis has no lateral-acceleration noise;
+    # pose uncertainty still propagates from measured rate uncertainty.
+    # Diagonal order: x, y, z, roll, pitch, yaw, vx, vy, vz, vroll,
+    # vpitch, vyaw, ax, ay, az.
+    process_noise_covariance: [
+      0.0, 0.0, 0.0, 0.0, 0.0, 0.0,
+      0.0162151063, 0.0, 0.0, 0.0, 0.0, 0.0002767,
+      0.0, 0.0, 0.0
+    ]

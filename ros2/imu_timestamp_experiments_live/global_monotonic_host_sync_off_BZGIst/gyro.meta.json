@@ -1,0 +1,21 @@
+{
+  "run_id": "global_monotonic_host_sync_off",
+  "configuration": {
+    "time_domain": "global",
+    "timestamp_clock_type": "monotonic",
+    "timestamp_stream": "gyro",
+    "enable_sync_host_time": false,
+    "time_sync_period_sec": 60.0,
+    "nominal_rate_hz": 100.0,
+    "imu_topic": "/camera/gyro/sample"
+  },
+  "driver_timestamp_csv": "/home/thanusree/pengro-mini-rviz/ros2/imu_timestamp_experiments_live/global_monotonic_host_sync_off_BZGIst/driver_gyro.csv",
+  "capture_csv": "/home/thanusree/pengro-mini-rviz/ros2/imu_timestamp_experiments_live/global_monotonic_host_sync_off_BZGIst/gyro.csv",
+  "started_system_ns": 1795847880066104131,
+  "started_monotonic_ns": 5099940197404,
+  "finished_system_ns": 1795847895188728680,
+  "finished_monotonic_ns": 5115062821368,
+  "sample_count": 1485,
+  "termination": "duration_elapsed",
+  "timestamp_handling": "ROS header sec/nanosec are recorded unchanged."
+}

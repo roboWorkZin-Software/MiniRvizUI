@@ -1,0 +1,11 @@
+std_msgs/Header header
+string object_id
+string classification
+float64 position_x
+float64 position_y
+float64 length
+float64 width
+float64 perimeter
+float64 orientation
+bool rectangle_valid
+geometry_msgs/Point[] boundary

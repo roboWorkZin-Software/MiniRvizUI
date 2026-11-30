@@ -1,0 +1,21 @@
+{
+  "run_id": "gemini2_manual_yaw_20261128_01",
+  "configuration": {
+    "time_domain": "global",
+    "timestamp_clock_type": "realtime",
+    "timestamp_stream": "gyro",
+    "enable_sync_host_time": true,
+    "time_sync_period_sec": 60.0,
+    "nominal_rate_hz": 100.0,
+    "imu_topic": "/camera/gyro/sample"
+  },
+  "driver_timestamp_csv": "/home/thanusree/pengro-mini-rviz/ros2/imu_timestamp_experiments_live/gyro_yaw_live_20261128_01/driver_imu.csv",
+  "capture_csv": "/home/thanusree/pengro-mini-rviz/ros2/imu_timestamp_experiments_live/gyro_yaw_live_20261128_01/gyro.csv",
+  "started_system_ns": 1795851256397439664,
+  "started_monotonic_ns": 8476271533276,
+  "finished_system_ns": 1795851346507670094,
+  "finished_monotonic_ns": 8566381763290,
+  "sample_count": 8921,
+  "termination": "duration_elapsed",
+  "timestamp_handling": "ROS header sec/nanosec are recorded unchanged."
+}

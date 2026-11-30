@@ -1,0 +1,50 @@
+schema_version: 1
+transform_convention: parent_from_child
+
+transforms:
+  base_link_to_camera_link:
+    parent_frame: base_link
+    child_frame: camera_link
+    status: measured
+    translation_m: [0.0, 0.0, -0.015]
+    rotation_xyzw: [0.0, 0.0, 0.0, 1.0]
+    note: Measured from the LiDAR scan-plane center to the camera_link origin.
+  base_link_to_laser_frame:
+    parent_frame: base_link
+    child_frame: laser_frame
+    status: defined_by_base_link_datum
+    translation_m: [0.0, 0.0, 0.0]
+    rotation_xyzw: [0.0, 0.0, 0.0, 1.0]
+    note: >-
+      Identity by the operator-defined base_link datum: the origin is the
+      LiDAR scan-plane center and the axes follow the LiDAR scan convention.
+
+reference_transforms:
+  camera_link_from_imu_optical:
+    parent_frame: camera_link
+    child_frame: camera_accel_gyro_optical_frame
+    status: validated_from_phase8a_tf
+    translation_m: [0.0, 0.0, 0.0]
+    rotation_xyzw: [-0.5, 0.5, -0.5, 0.5]
+    rotation_matrix:
+      - [0.0, 0.0, 1.0]
+      - [-1.0, 0.0, 0.0]
+      - [0.0, -1.0, 0.0]
+  camera_link_from_standalone_gyro_optical:
+    parent_frame: camera_link
+    child_frame: camera_gyro_optical_frame
+    status: validated_from_live_driver_tf
+    translation_m: [0.0, 0.0, 0.0]
+    rotation_xyzw: [-0.5, 0.5, -0.5, 0.5]
+    note: >-
+      Composed from the live driver TF chain camera_link -> camera_depth_frame
+      -> camera_gyro_frame -> camera_gyro_optical_frame with Orbbec ROS wrapper
+      2.10.7 and SDK 2.10.6. The nonzero offset on the camera_color_frame
+      branch is not this transform.
+  recorded_base_link_to_laser_frame:
+    parent_frame: base_link
+    child_frame: laser_frame
+    status: recorded_unvalidated_reference
+    translation_m: [0.0, 0.0, 0.02]
+    rotation_xyzw: [0.0, 0.0, 0.0, 1.0]
+    note: Recorded Phase 8A TF only; not a physical calibration.

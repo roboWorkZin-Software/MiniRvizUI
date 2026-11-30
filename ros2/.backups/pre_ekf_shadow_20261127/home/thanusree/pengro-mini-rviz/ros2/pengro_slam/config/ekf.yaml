@@ -1,0 +1,38 @@
+ekf_filter_node:
+  ros__parameters:
+    frequency: 13.0
+    # Keep the package default until long-gap timing is revalidated.
+    sensor_timeout: 1.0
+    two_d_mode: true
+    transform_time_offset: 0.0
+    transform_timeout: 0.0
+    print_diagnostics: true
+    debug: false
+    publish_tf: true
+
+    map_frame: map
+    odom_frame: odom
+    base_link_frame: base_link
+    world_frame: odom
+
+    # Fusion mode starts with RF2O forward speed only; RF2O does not publish TF.
+    # Activation is guarded until the selected inputs are physically validated.
+    odom0: /odom
+    odom0_config: [false, false, false, false, false, false,
+                   true, false, false, false, false, false,
+                   false, false, false]
+    odom0_queue_size: 5
+    odom0_differential: false
+    odom0_relative: false
+
+    # Standalone gyro input is bias-conditioned without timestamp rewriting.
+    # robot_localization transforms angular velocity into base_link using the
+    # measured IMU TF. Orientation and acceleration remain excluded.
+    imu0: /camera/gyro/calibrated
+    imu0_config: [false, false, false, false, false, false,
+                  false, false, false, false, false, true,
+                  false, false, false]
+    imu0_queue_size: 10
+    imu0_differential: false
+    imu0_relative: false
+    imu0_remove_gravitational_acceleration: false

@@ -1,0 +1,411 @@
+{
+  "bag_path": "/home/thanusree/pengro-mini-rviz/ros2/rosbag2_2026_11_27-16_20_20_stationary_phase8a",
+  "imu": {
+    "acceleration_components_finite": 17619,
+    "count": 5873,
+    "frame_ids": {
+      "camera_accel_gyro_optical_frame": 5873
+    },
+    "gyro_components_finite": 17619
+  },
+  "intervals": {
+    "/imu_header": {
+      "backward": 42,
+      "duplicate": 0,
+      "gaps_gt_1_5x_median": 71,
+      "gaps_gt_2x_median": 71,
+      "intervals": 5872,
+      "max_s": 0.090442,
+      "mean_s": 0.010186222070844688,
+      "median_s": 0.010049,
+      "min_s": -0.010053,
+      "p95_s": 0.010051,
+      "rate_median_hz": 99.5123892924669,
+      "samples": 5873,
+      "std_s": 0.003273353893883232
+    },
+    "/imu_record_time": {
+      "backward": 0,
+      "duplicate": 0,
+      "gaps_gt_1_5x_median": 770,
+      "gaps_gt_2x_median": 267,
+      "intervals": 5872,
+      "max_s": 0.090384551,
+      "mean_s": 0.010185447636069482,
+      "median_s": 0.0098364905,
+      "min_s": 2.596e-06,
+      "p95_s": 0.01929007515,
+      "rate_median_hz": 101.66227477167797,
+      "samples": 5873,
+      "std_s": 0.005796265278399101
+    },
+    "/odom_header": {
+      "backward": 0,
+      "duplicate": 0,
+      "gaps_gt_1_5x_median": 60,
+      "gaps_gt_2x_median": 28,
+      "intervals": 632,
+      "max_s": 0.348511412,
+      "mean_s": 0.09580061093196203,
+      "median_s": 0.086202805,
+      "min_s": 0.073009362,
+      "p95_s": 0.1720216301,
+      "rate_median_hz": 11.600550585331883,
+      "samples": 633,
+      "std_s": 0.03322480247440078
+    },
+    "/odom_record_time": {
+      "backward": 0,
+      "duplicate": 0,
+      "gaps_gt_1_5x_median": 129,
+      "gaps_gt_2x_median": 48,
+      "intervals": 632,
+      "max_s": 0.382713637,
+      "mean_s": 0.095793536596519,
+      "median_s": 0.080850929,
+      "min_s": 0.037914203,
+      "p95_s": 0.16960084084999996,
+      "rate_median_hz": 12.368441678635504,
+      "samples": 633,
+      "std_s": 0.04401786951081379
+    },
+    "/point_cloud_header": {
+      "backward": 0,
+      "duplicate": 0,
+      "gaps_gt_1_5x_median": 0,
+      "gaps_gt_2x_median": 0,
+      "intervals": 708,
+      "max_s": 0.105838788,
+      "mean_s": 0.086006364019774,
+      "median_s": 0.08602143200000001,
+      "min_s": 0.065865292,
+      "p95_s": 0.08916187885,
+      "rate_median_hz": 11.625009916133457,
+      "samples": 709,
+      "std_s": 0.0024728892232593444
+    },
+    "/point_cloud_record_time": {
+      "backward": 0,
+      "duplicate": 0,
+      "gaps_gt_1_5x_median": 0,
+      "gaps_gt_2x_median": 0,
+      "intervals": 708,
+      "max_s": 0.105805234,
+      "mean_s": 0.08601373555367232,
+      "median_s": 0.08611416499999999,
+      "min_s": 0.066009471,
+      "p95_s": 0.0910249283,
+      "rate_median_hz": 11.612491394418097,
+      "samples": 709,
+      "std_s": 0.0035518471793153494
+    },
+    "/scan_header": {
+      "backward": 0,
+      "duplicate": 0,
+      "gaps_gt_1_5x_median": 0,
+      "gaps_gt_2x_median": 0,
+      "intervals": 708,
+      "max_s": 0.105838788,
+      "mean_s": 0.086006364019774,
+      "median_s": 0.08602143200000001,
+      "min_s": 0.065865292,
+      "p95_s": 0.08916187885,
+      "rate_median_hz": 11.625009916133457,
+      "samples": 709,
+      "std_s": 0.0024728892232593444
+    },
+    "/scan_record_time": {
+      "backward": 0,
+      "duplicate": 0,
+      "gaps_gt_1_5x_median": 0,
+      "gaps_gt_2x_median": 0,
+      "intervals": 708,
+      "max_s": 0.105767583,
+      "mean_s": 0.08601378360310735,
+      "median_s": 0.086156989,
+      "min_s": 0.065817218,
+      "p95_s": 0.0904158239,
+      "rate_median_hz": 11.606719450235197,
+      "samples": 709,
+      "std_s": 0.0033371795550152087
+    },
+    "/tf_record_time": {
+      "backward": 0,
+      "duplicate": 0,
+      "gaps_gt_1_5x_median": 17,
+      "gaps_gt_2x_median": 4,
+      "intervals": 3693,
+      "max_s": 0.093675543,
+      "mean_s": 0.01655057263958841,
+      "median_s": 0.018844852,
+      "min_s": 4.35e-06,
+      "p95_s": 0.023239082999999997,
+      "rate_median_hz": 53.06489008244799,
+      "samples": 3694,
+      "std_s": 0.006547761615196387
+    },
+    "/tf_static_header": {
+      "backward": 0,
+      "duplicate": 4,
+      "gaps_gt_1_5x_median": 3,
+      "gaps_gt_2x_median": 2,
+      "intervals": 11,
+      "max_s": 21093.500486642,
+      "mean_s": 1917.5910047690907,
+      "median_s": 5.027e-06,
+      "min_s": 0.0,
+      "p95_s": 10546.750516032,
+      "rate_median_hz": 198925.80067634772,
+      "samples": 12,
+      "std_s": 6359.9296765190875
+    },
+    "/tf_static_record_time": {
+      "backward": 0,
+      "duplicate": 0,
+      "gaps_gt_1_5x_median": 0,
+      "gaps_gt_2x_median": 0,
+      "intervals": 1,
+      "max_s": 1.166597594,
+      "mean_s": 1.166597594,
+      "median_s": 1.166597594,
+      "min_s": 1.166597594,
+      "p95_s": 1.166597594,
+      "rate_median_hz": 0.8571936074128402,
+      "samples": 2,
+      "std_s": NaN
+    },
+    "/tf_transform_header": {
+      "backward": 571,
+      "duplicate": 2371,
+      "gaps_gt_1_5x_median": 10,
+      "gaps_gt_2x_median": 1,
+      "intervals": 3693,
+      "max_s": 0.428721384,
+      "mean_s": 0.016536714815597077,
+      "median_s": 0.2,
+      "min_s": -0.459220931,
+      "p95_s": 0.2,
+      "rate_median_hz": 5.0,
+      "samples": 3694,
+      "std_s": 0.08450915192586458
+    }
+  },
+  "odometry": {
+    "accumulated_xy_path_length_m": 0.676026112542663,
+    "angular_z_radps": {
+      "max": 0.21829481940317777,
+      "max_abs": 0.21829481940317777,
+      "mean": -0.0009815238072858289,
+      "min": -0.21542388349472108,
+      "std_sample": 0.08956233949292919
+    },
+    "child_frame_ids": {
+      "base_link": 633
+    },
+    "count": 633,
+    "final_xy_displacement_m": 0.015635093457412555,
+    "frame_ids": {
+      "odom": 633
+    },
+    "linear_x_mps": {
+      "max": 0.05674934582897684,
+      "max_abs": 0.05840160109692175,
+      "mean": 0.0001849269110414915,
+      "min": -0.05840160109692175,
+      "std_sample": 0.014756887809552267
+    },
+    "linear_y_mps": {
+      "max": 0.0,
+      "max_abs": 0.0,
+      "mean": 0.0,
+      "min": 0.0,
+      "std_sample": 0.0
+    },
+    "max_abs_yaw_excursion_deg": 8.345934660418205,
+    "maximum_displacement_from_start_m": 0.03351986950471927,
+    "net_unwrapped_yaw_change_deg": -2.4759888624859867,
+    "net_unwrapped_yaw_change_rad": -0.04321415789308958,
+    "odom_to_nearest_scan_abs_header_lag_ms": {
+      "exact": 633,
+      "max": 0.0,
+      "median": 0.0,
+      "p95": 0.0
+    },
+    "xy_increment_m_median_p95_max": [
+      0.0006264756903848003,
+      0.003700140345328586,
+      0.006329322641209126
+    ]
+  },
+  "point_cloud": {
+    "channel_names": {
+      "intensities": 709,
+      "stamps": 709
+    },
+    "first_cloud_channels": [
+      [
+        "intensities",
+        168
+      ],
+      [
+        "stamps",
+        168
+      ]
+    ],
+    "frame_ids": {
+      "laser_frame": 709
+    },
+    "nonfinite_points": 0,
+    "nonzero_z_points": 0,
+    "point_count_min_median_max": [
+      160,
+      170.0,
+      178
+    ]
+  },
+  "scan": {
+    "angle_increment_rad": [
+      0.024259403347969055,
+      0.024259403347969055
+    ],
+    "angle_max_rad": [
+      3.1415927410125732,
+      3.1415927410125732
+    ],
+    "angle_min_rad": [
+      -3.1415927410125732,
+      -3.1415927410125732
+    ],
+    "frame_ids": {
+      "laser_frame": 709
+    },
+    "invalid_return_counts": {
+      "+inf": 66298,
+      "-inf": 0,
+      "finite_above_max": 0,
+      "finite_below_min": 0,
+      "nan": 0,
+      "zero": 0
+    },
+    "range_length_counts": {
+      "260": 709
+    },
+    "range_max_m": [
+      8.0,
+      8.0
+    ],
+    "range_min_m": [
+      0.10000000149011612,
+      0.10000000149011612
+    ],
+    "scan_time_s": [
+      0.07312499731779099,
+      0.09933000057935715
+    ],
+    "time_increment_s": [
+      0.00028453307459130883,
+      0.0003820384736172855
+    ],
+    "valid_beams_per_scan": {
+      "max": 176,
+      "median": 166.0,
+      "min": 157
+    }
+  },
+  "scan_point_cloud": {
+    "all_exactly_paired": true,
+    "exact_header_timestamp_pairs": 709,
+    "point_cloud_count": 709,
+    "range_comparisons": 114639,
+    "range_error_abs_m_mean_p95_max": [
+      0.013761060237661391,
+      0.058000007483993254,
+      1.1645000559157634
+    ],
+    "scan_count": 709,
+    "unique_matched_beams_min_median_max": [
+      145,
+      159.0,
+      169
+    ]
+  },
+  "selected_scans": [
+    {
+      "angle_increment_rad": 0.024259403347969055,
+      "angle_max_rad": 3.1415927410125732,
+      "angle_min_rad": -3.1415927410125732,
+      "beam_count": 260,
+      "frame_id": "laser_frame",
+      "header_stamp_ns": 1795776933946296059,
+      "pointcloud_points": 168,
+      "scan_index": 0,
+      "selection": "first",
+      "valid_beams": 165
+    },
+    {
+      "angle_increment_rad": 0.024259403347969055,
+      "angle_max_rad": 3.1415927410125732,
+      "angle_min_rad": -3.1415927410125732,
+      "beam_count": 260,
+      "frame_id": "laser_frame",
+      "header_stamp_ns": 1795776964519900442,
+      "pointcloud_points": 171,
+      "scan_index": 354,
+      "selection": "middle",
+      "valid_beams": 165
+    },
+    {
+      "angle_increment_rad": 0.024259403347969055,
+      "angle_max_rad": 3.1415927410125732,
+      "angle_min_rad": -3.1415927410125732,
+      "beam_count": 260,
+      "frame_id": "laser_frame",
+      "header_stamp_ns": 1795776994838801785,
+      "pointcloud_points": 163,
+      "scan_index": 708,
+      "selection": "last",
+      "valid_beams": 160
+    }
+  ],
+  "tf": {
+    "dynamic_edges": {
+      "map->odom": 3057,
+      "odom->base_link": 637
+    },
+    "dynamic_transform_count": 3694,
+    "static_edges": {
+      "base_link->laser_frame": 1,
+      "camera_accel_frame->camera_accel_optical_frame": 1,
+      "camera_color_frame->camera_color_optical_frame": 1,
+      "camera_depth_frame->camera_accel_frame": 1,
+      "camera_depth_frame->camera_color_frame": 1,
+      "camera_depth_frame->camera_depth_optical_frame": 1,
+      "camera_depth_frame->camera_gyro_frame": 1,
+      "camera_depth_frame->camera_ir_frame": 1,
+      "camera_gyro_frame->camera_gyro_optical_frame": 1,
+      "camera_gyro_optical_frame->camera_accel_gyro_optical_frame": 1,
+      "camera_ir_frame->camera_ir_optical_frame": 1,
+      "camera_link->camera_depth_frame": 1
+    },
+    "static_transform_count": 12
+  },
+  "topic_counts": {
+    "/camera/gyro_accel/sample": 5873,
+    "/odom": 633,
+    "/point_cloud": 709,
+    "/rosout": 2554,
+    "/scan": 709,
+    "/tf": 3694,
+    "/tf_static": 2
+  },
+  "topic_types": {
+    "/camera/gyro_accel/sample": "sensor_msgs/msg/Imu",
+    "/odom": "nav_msgs/msg/Odometry",
+    "/parameter_events": "rcl_interfaces/msg/ParameterEvent",
+    "/point_cloud": "sensor_msgs/msg/PointCloud",
+    "/rosout": "rcl_interfaces/msg/Log",
+    "/scan": "sensor_msgs/msg/LaserScan",
+    "/tf": "tf2_msgs/msg/TFMessage",
+    "/tf_static": "tf2_msgs/msg/TFMessage"
+  }
+}

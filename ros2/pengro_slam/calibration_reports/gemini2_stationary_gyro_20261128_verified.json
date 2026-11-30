@@ -1,0 +1,65 @@
+{
+  "topic": "/camera/gyro/sample",
+  "message_type": "sensor_msgs/msg/Imu",
+  "source_csv": "/home/thanusree/pengro-mini-rviz/ros2/imu_timestamp_experiments_live/driver_clock_global_realtime_20261128_01/stationary_gyro.csv",
+  "source_csv_sha256": "6e46766627d75cd578ba4b6c7e5899e51e52349f0edf492e6984fd1f6c7921e4",
+  "sample_count": 4421,
+  "nominal_rate_hz": 99.5123892924669,
+  "header_rate_hz": 99.4916539220184,
+  "frame_ids": [
+    "camera_gyro_optical_frame"
+  ],
+  "header_stamp_zero_count": 0,
+  "duplicate_or_backward_timestamp_count": 0,
+  "nominal_header_period_sec": 0.010049,
+  "header_gap_threshold_sec": 0.0150735,
+  "header_gap_over_1_5_nominal_period_count": 1,
+  "header_interval_min_sec": 0.010024,
+  "header_interval_max_sec": 0.020098,
+  "stationary_gyroscope_rad_s": {
+    "x": {
+      "mean": -0.0024448772791239694,
+      "sample_variance": 0.00013209897579444146,
+      "valid_sample_count": 4421,
+      "non_finite_sample_count": 0
+    },
+    "y": {
+      "mean": 0.000985990954426936,
+      "sample_variance": 4.489586062651344e-06,
+      "valid_sample_count": 4421,
+      "non_finite_sample_count": 0
+    },
+    "z": {
+      "mean": -0.003643063399869105,
+      "sample_variance": 0.00040436151544506006,
+      "valid_sample_count": 4421,
+      "non_finite_sample_count": 0
+    }
+  },
+  "stationary_gyroscope_bias_estimate_rad_s": {
+    "x": -0.0024448772791239694,
+    "y": 0.000985990954426936,
+    "z": -0.003643063399869105
+  },
+  "stationary_gyroscope_covariance_sample_count": 4421,
+  "stationary_gyroscope_covariance_rad2_s2": [
+    [
+      0.00013209897579444146,
+      3.1456805171397555e-06,
+      -6.858448362992345e-05
+    ],
+    [
+      3.1456805171397555e-06,
+      4.489586062651344e-06,
+      -3.5377351579323546e-05
+    ],
+    [
+      -6.858448362992345e-05,
+      -3.5377351579323546e-05,
+      0.00040436151544506006
+    ]
+  ],
+  "non_finite_gyroscope_sample_count": 0,
+  "stationary_capture_duration_sec": 44.425837,
+  "note": "Fresh stationary Gemini 2 capture. Gyroscope means are bias estimates; covariance is the unbiased sample covariance over all listed samples. Raw timestamps are retained as captured."
+}

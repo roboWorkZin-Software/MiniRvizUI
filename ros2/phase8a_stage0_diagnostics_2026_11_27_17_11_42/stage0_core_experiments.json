@@ -1,0 +1,134 @@
+{
+  "replay_source_hash": "5b39b41dd38322be8e59762f52b5efc967de7266110b77e68250050d16cff643",
+  "core_replay_runs_byte_identical": true,
+  "consecutive": {
+    "attempts": 708,
+    "accepted": 635,
+    "rejected": 73,
+    "final_xy_m": 0.015350578569310271,
+    "final_x_m": 0.008443361141391742,
+    "final_y_m": -0.012819903082652524,
+    "path_length_m": 0.6775465909446535,
+    "max_xy_excursion_m": 0.03323097467877559,
+    "unwrapped_yaw_deg": -3.033354603694679,
+    "timestamp_matched_bag_odom": 633,
+    "bag_odom_count": 633,
+    "core_only_accept_count": 2,
+    "bag_only_odom_count": 0,
+    "pose_error_vs_bag_mean_m": 1.2570417502704896,
+    "pose_error_vs_bag_max_m": 1.2617542078925028,
+    "yaw_error_vs_bag_mean_deg": 23.119488548518053,
+    "yaw_error_vs_bag_max_deg": 23.12320018942902,
+    "first_pose_error_index": 3,
+    "last_pose_error_index": 707
+  },
+  "fixed_reference": {
+    "attempts": 708,
+    "accepted": 701,
+    "rejected": 7,
+    "final_xy_m": 0.467575811091368,
+    "final_x_m": -0.45900108286990826,
+    "final_y_m": -0.08913554309029738,
+    "path_length_m": 1.1049360287800647,
+    "max_xy_excursion_m": 0.47458793624176354,
+    "unwrapped_yaw_deg": -77.80875669427044
+  },
+  "identical_scan": {
+    "accepted": 0,
+    "reference_index": 300,
+    "current_index": 300,
+    "dx": null,
+    "dy": null,
+    "dyaw": null,
+    "scaled_condition": null,
+    "residual_rms": null
+  },
+  "pair_checks": [
+    {
+      "indices": [
+        0,
+        354
+      ],
+      "forward": {
+        "accepted": 1,
+        "reference_index": 0,
+        "current_index": 354,
+        "dx": -0.003304515965,
+        "dy": -0.002704627579,
+        "dyaw": -0.003604694968,
+        "scaled_condition": 10.24027538,
+        "residual_rms": 0.001739514526
+      },
+      "reverse": {
+        "accepted": 1,
+        "reference_index": 0,
+        "current_index": 354,
+        "dx": 0.002970267786,
+        "dy": 0.00267077703,
+        "dyaw": 0.00348702725,
+        "scaled_condition": 9.92591095,
+        "residual_rms": 0.001311252941
+      },
+      "inverse_reverse_translation_error_m": 0.0003279486986116298,
+      "inverse_reverse_yaw_error_deg": 0.00674186362633554,
+      "mirror": {
+        "accepted": 1,
+        "reference_index": 0,
+        "current_index": 354,
+        "dx": -0.002448465675,
+        "dy": 0.002046298003,
+        "dyaw": 0.004228642676,
+        "scaled_condition": 73455.40625,
+        "residual_rms": 0.001439451589
+      },
+      "mirror_expected_dx": -0.003304515965,
+      "mirror_expected_dy": 0.002704627579,
+      "mirror_expected_yaw": 0.003604694968,
+      "mirror_translation_error_m": 0.001079916630877321,
+      "mirror_yaw_error_deg": 0.03574957030526109
+    },
+    {
+      "indices": [
+        354,
+        708
+      ],
+      "forward": {
+        "accepted": 1,
+        "reference_index": 354,
+        "current_index": 708,
+        "dx": 0.0007172896294,
+        "dy": 0.0008703554631,
+        "dyaw": -0.005879693199,
+        "scaled_condition": 18.99586296,
+        "residual_rms": 0.00136180711
+      },
+      "reverse": {
+        "accepted": 1,
+        "reference_index": 354,
+        "current_index": 708,
+        "dx": -0.000256096886,
+        "dy": -0.0009407937177,
+        "dyaw": 0.005491814576,
+        "scaled_condition": 18.99585533,
+        "residual_rms": 0.00124038558
+      },
+      "inverse_reverse_translation_error_m": 0.00046122311827294284,
+      "inverse_reverse_yaw_error_deg": 0.022223808061245985,
+      "mirror": {
+        "accepted": 1,
+        "reference_index": 354,
+        "current_index": 708,
+        "dx": 0.0005827693967,
+        "dy": -0.0007045592065,
+        "dyaw": 0.007159623783,
+        "scaled_condition": 2497540.5,
+        "residual_rms": 0.001423923182
+      },
+      "mirror_expected_dx": 0.0007172896294,
+      "mirror_expected_dy": -0.0008703554631,
+      "mirror_expected_yaw": 0.005879693199,
+      "mirror_translation_error_m": 0.00021350431309047406,
+      "mirror_yaw_error_deg": 0.07333462053291473
+    }
+  ]
+}

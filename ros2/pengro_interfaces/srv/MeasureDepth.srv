@@ -1,0 +1,12 @@
+std_msgs/Header image_header
+uint32 u
+uint32 v
+uint8 radius
+---
+bool success
+string message
+float64 depth_z_m
+float64 range_m
+bool range_valid
+uint32 valid_pixel_count
+std_msgs/Header sampled_header

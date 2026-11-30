@@ -1,0 +1,14 @@
+build/
+install/
+log/
+**/__pycache__/
+*.pyc
+.pytest_cache/
+node_modules/
+dist/
+*.db3
+*.mcap
+*.bag
+rosbag2_*/
+.env
+.env.*

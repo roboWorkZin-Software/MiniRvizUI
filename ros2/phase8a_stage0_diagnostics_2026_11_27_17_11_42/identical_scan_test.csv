@@ -1,0 +1,2 @@
+case,reference_index,current_index,accepted,dx,dy,dyaw,scaled_condition,residual_rms,cov_x,cov_yaw
+identical,300,300,0,nan,nan,nan,nan,nan,nan,nan

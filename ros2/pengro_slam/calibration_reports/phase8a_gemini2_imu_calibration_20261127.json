@@ -1,0 +1,265 @@
+{
+  "topic": "/camera/gyro_accel/sample",
+  "message_type": "sensor_msgs/msg/Imu",
+  "sample_count": 5873,
+  "nominal_rate_hz": 99.5123892924669,
+  "duration_sec": 59.808948519,
+  "arrival_rate_hz": 98.17928830724375,
+  "header_rate_hz": null,
+  "frame_ids": [
+    "camera_accel_gyro_optical_frame"
+  ],
+  "header_stamp_zero_count": 0,
+  "duplicate_or_backward_timestamp_count": 42,
+  "nominal_header_period_sec": 0.010049,
+  "header_gap_threshold_sec": 0.0150735,
+  "header_gap_over_1_5_nominal_period_count": 71,
+  "header_interval_min_sec": 0.010006,
+  "header_interval_max_sec": 0.090442,
+  "arrival_interval_min_sec": 2.596e-06,
+  "arrival_interval_max_sec": 0.090384551,
+  "stationary_accelerometer_m_s2": {
+    "x": {
+      "mean": 0.17664727202654532,
+      "sample_variance": 0.1400209705799405,
+      "valid_sample_count": 5873,
+      "non_finite_sample_count": 0
+    },
+    "y": {
+      "mean": -9.803567038064674,
+      "sample_variance": 0.003337588226635532,
+      "valid_sample_count": 5873,
+      "non_finite_sample_count": 0
+    },
+    "z": {
+      "mean": -0.10654285634619198,
+      "sample_variance": 0.0027973101937522507,
+      "valid_sample_count": 5873,
+      "non_finite_sample_count": 0
+    }
+  },
+  "stationary_gyroscope_rad_s": {
+    "x": {
+      "mean": -0.0024788127992465196,
+      "sample_variance": 2.4995964435709503e-05,
+      "valid_sample_count": 5873,
+      "non_finite_sample_count": 0
+    },
+    "y": {
+      "mean": 0.0008908105895516922,
+      "sample_variance": 1.1138960177637224e-05,
+      "valid_sample_count": 5873,
+      "non_finite_sample_count": 0
+    },
+    "z": {
+      "mean": -0.002942338656499619,
+      "sample_variance": 0.0013951360312112048,
+      "valid_sample_count": 5873,
+      "non_finite_sample_count": 0
+    }
+  },
+  "stationary_gyroscope_bias_estimate_rad_s": {
+    "x": -0.0024788127992465196,
+    "y": 0.0008908105895516922,
+    "z": -0.002942338656499619
+  },
+  "stationary_gyroscope_covariance_sample_count": 5873,
+  "stationary_gyroscope_covariance_rad2_s2": [
+    [
+      2.4995964435709503e-05,
+      1.922347139397178e-06,
+      -1.8976097857254186e-06
+    ],
+    [
+      1.922347139397178e-06,
+      1.1138960177637224e-05,
+      -0.00011204833861699555
+    ],
+    [
+      -1.8976097857254186e-06,
+      -0.00011204833861699555,
+      0.0013951360312112048
+    ]
+  ],
+  "stationary_gyroscope_covariance_positive_definite": true,
+  "stationary_gyroscope_bias_uncertainty": {
+    "method": "sample covariance divided by sample count; normal 95% interval assumes independent samples",
+    "axes": {
+      "x": {
+        "standard_error_iid_rad_s": 6.523864746495191e-05,
+        "normal_95_percent_interval_iid_rad_s": [
+          -0.002606680548277825,
+          -0.002350945050215214
+        ]
+      },
+      "y": {
+        "standard_error_iid_rad_s": 4.355041774802064e-05,
+        "normal_95_percent_interval_iid_rad_s": [
+          0.0008054517707655718,
+          0.0009761694083378126
+        ]
+      },
+      "z": {
+        "standard_error_iid_rad_s": 0.00048739186608661963,
+        "normal_95_percent_interval_iid_rad_s": [
+          -0.0038976267140293933,
+          -0.001987050598969845
+        ]
+      }
+    },
+    "temporal_correlation_adjusted": false,
+    "caveat": "Temporal correlation can make these intervals too narrow; they are statistical uncertainty under an IID assumption, not total sensor bias or mounting uncertainty."
+  },
+  "non_finite_accelerometer_sample_count": 0,
+  "non_finite_gyroscope_sample_count": 0,
+  "orientation_available": false,
+  "reported_covariances_finite": true,
+  "reported_covariances_first_sample": {
+    "orientation_covariance": [
+      -1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "angular_velocity_covariance": [
+      0.01,
+      0.0,
+      0.0,
+      0.0,
+      0.01,
+      0.0,
+      0.0,
+      0.0,
+      0.01
+    ],
+    "linear_acceleration_covariance": [
+      0.01,
+      0.0,
+      0.0,
+      0.0,
+      0.01,
+      0.0,
+      0.0,
+      0.0,
+      0.01
+    ]
+  },
+  "reported_covariances_changed_sample_count": 0,
+  "timestamp_validation": {
+    "header": {
+      "sample_count": 5873,
+      "interval_count": 5872,
+      "zero_timestamp_count": 0,
+      "negative_timestamp_count": 0,
+      "duplicate_timestamp_count": 0,
+      "backward_timestamp_count": 42,
+      "strictly_monotonic_nonzero": false,
+      "nominal_period_sec": 0.010049,
+      "gap_threshold_sec": 0.0150735,
+      "positive_interval_min_sec": 0.010006,
+      "positive_interval_median_sec": 0.010049,
+      "positive_interval_max_sec": 0.090442,
+      "gap_over_1_5_median_count": 71
+    },
+    "bag_record_time": {
+      "sample_count": 5873,
+      "interval_count": 5872,
+      "zero_timestamp_count": 0,
+      "negative_timestamp_count": 0,
+      "duplicate_timestamp_count": 0,
+      "backward_timestamp_count": 0,
+      "strictly_monotonic_nonzero": true,
+      "nominal_period_sec": 0.0098364905,
+      "gap_threshold_sec": 0.01475473575,
+      "positive_interval_min_sec": 2.596e-06,
+      "positive_interval_median_sec": 0.0098364905,
+      "positive_interval_max_sec": 0.090384551,
+      "gap_over_1_5_median_count": 770
+    },
+    "record_minus_header_offset_ms": {
+      "sample_count": 5873,
+      "min": 0.87581,
+      "median": 4.725741,
+      "p95": 27.50269959999999,
+      "max": 170.522433
+    },
+    "finding": "Header timestamp regressions are present in deserialized sensor_msgs/Imu payloads while bag record timestamps remain monotonic. This locates the regression upstream of bag record-time assignment; these data do not isolate a specific camera hardware clock, SDK, or driver synchronization defect."
+  },
+  "frame_validation": {
+    "imu_frame_id": "camera_accel_gyro_optical_frame",
+    "imu_optical_to_camera_link": {
+      "status": "validated_from_recorded_tf_static",
+      "source_frame": "camera_accel_gyro_optical_frame",
+      "target_frame": "camera_link",
+      "path_frames": [
+        "camera_accel_gyro_optical_frame",
+        "camera_gyro_optical_frame",
+        "camera_gyro_frame",
+        "camera_depth_frame",
+        "camera_link"
+      ],
+      "rotation_matrix_target_from_source": [
+        [
+          2.220446049250313e-16,
+          2.220446049250313e-16,
+          1.0
+        ],
+        [
+          -1.0,
+          0.0,
+          2.220446049250313e-16
+        ],
+        [
+          0.0,
+          -1.0,
+          2.220446049250313e-16
+        ]
+      ],
+      "translation_xyz_m_target_from_source": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "base_link_from_camera_link": {
+      "status": "missing_transform_path",
+      "source_frame": "camera_link",
+      "target_frame": "base_link",
+      "path_frames": [],
+      "rotation_matrix_target_from_source": null,
+      "translation_xyz_m_target_from_source": null
+    },
+    "controlled_rotation_axis_sign_validation": {
+      "status": "pending",
+      "reason": "The source bag contains no controlled physical rotation or external angular reference."
+    }
+  },
+  "stationary_data_validation": {
+    "status": "requires_external_confirmation",
+    "gyro_vector_magnitude_rad_s": {
+      "median": 0.03797434831740582,
+      "p95": 0.05517830065542093,
+      "max": 0.059408644037742354
+    },
+    "interpretation": "The bag label and signal statistics alone cannot distinguish real device motion from sensor noise. The reported gyro mean is a bias estimate only if the sensor remained physically stationary throughout capture."
+  },
+  "source": {
+    "bag_path": "/home/thanusree/pengro-mini-rviz/ros2/rosbag2_2026_11_27-16_20_20_stationary_phase8a",
+    "mcap_sha256": {
+      "/home/thanusree/pengro-mini-rviz/ros2/rosbag2_2026_11_27-16_20_20_stationary_phase8a/rosbag2_2026_11_27-16_20_20_stationary_phase8a_0.mcap": "9d5783f0b202d84620332bda79eb28327533a32351919ee63fd9565b9b6fb463"
+    },
+    "record_order_used": true,
+    "gyroscope_units": "rad/s",
+    "covariance_units": "rad^2/s^2"
+  },
+  "ekf_shadow_readiness": {
+    "ready": false,
+    "reason": "Do not use this dataset for EKF: header timestamps are not strictly monotonic, the recorded TF has no camera_link to base_link path, and gyro axis signs lack controlled-rotation validation."
+  },
+  "note": "All finite gyro samples are included; no outlier rejection or synthetic data is used. The stationary assumption requires external confirmation. Accelerometer means include gravity. Optical-frame gyro axes are not interpreted as robot yaw."
+}

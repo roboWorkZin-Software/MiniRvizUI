@@ -1,0 +1,1915 @@
+[WARN] [1795780566.617381151] [rcl]: ROS_LOCALHOST_ONLY is deprecated but still honored if it is enabled. Use ROS_AUTOMATIC_DISCOVERY_RANGE and ROS_STATIC_PEERS instead.
+[WARN] [1795780566.617444685] [rcl]: 'localhost_only' is enabled, 'automatic_discovery_range' and 'static_peers' will be ignored.
+[INFO] [1795780566.899635467] [CLaserOdometry2D]: Got first Laser Scan .... Configuring node
+[WARN] [1795780566.903773420] [CLaserOdometry2D]: Rejecting RF2O scan match because its measurement weights are invalid.
+[INFO] [1795780566.929465502] [CLaserOdometry2D]: execution time (ms): 21.691077
+[INFO] [1795780566.929592031] [CLaserOdometry2D]: RF2O match metrics: min_support=9 min_angular_sectors=6 max_scaled_condition=3.65022e+06 residual_rms=0.000799051
+[INFO] [1795780566.929850346] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.000375 0.000039 0.001036]
+[INFO] [1795780566.929921877] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.000375 0.000039 0.001036]
+[INFO] [1795780566.948667051] [CLaserOdometry2D]: execution time (ms): 18.578139
+[INFO] [1795780566.948973464] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[-0.000195 -0.000206 0.003904]
+[INFO] [1795780566.949102916] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[-0.000195 -0.000206 0.003904]
+[INFO] [1795780566.971128681] [CLaserOdometry2D]: execution time (ms): 20.674456
+[INFO] [1795780566.971826806] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[-0.000537 -0.001306 0.007871]
+[INFO] [1795780566.971953034] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[-0.000537 -0.001306 0.007871]
+[INFO] [1795780567.023203737] [CLaserOdometry2D]: execution time (ms): 51.181100
+[INFO] [1795780567.023528457] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[-0.000717 -0.000875 0.014431]
+[INFO] [1795780567.023586730] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[-0.000717 -0.000875 0.014431]
+[INFO] [1795780567.044382256] [CLaserOdometry2D]: execution time (ms): 20.744385
+[INFO] [1795780567.044597510] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[-0.001614 -0.001127 0.019177]
+[INFO] [1795780567.044661269] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[-0.001614 -0.001127 0.019177]
+[INFO] [1795780567.054061867] [CLaserOdometry2D]: execution time (ms): 9.224612
+[INFO] [1795780567.054232045] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.002122 0.001520 0.011629]
+[INFO] [1795780567.054266173] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.002122 0.001520 0.011629]
+[INFO] [1795780567.067976990] [CLaserOdometry2D]: execution time (ms): 13.671692
+[INFO] [1795780567.068277262] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.002190 0.000945 0.021912]
+[INFO] [1795780567.068377962] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.002190 0.000945 0.021912]
+[INFO] [1795780567.085093363] [CLaserOdometry2D]: execution time (ms): 16.660028
+[INFO] [1795780567.085377611] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[-0.000436 -0.000671 0.024149]
+[INFO] [1795780567.085418243] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[-0.000436 -0.000671 0.024149]
+[INFO] [1795780567.106012879] [CLaserOdometry2D]: execution time (ms): 20.557708
+[INFO] [1795780567.106348128] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.001740 0.000366 0.021566]
+[INFO] [1795780567.106422538] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.001740 0.000366 0.021566]
+[INFO] [1795780567.128812953] [CLaserOdometry2D]: execution time (ms): 22.342615
+[INFO] [1795780567.129021947] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.002126 0.000351 0.017104]
+[INFO] [1795780567.129056105] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.002126 0.000351 0.017104]
+[INFO] [1795780567.155581073] [CLaserOdometry2D]: execution time (ms): 26.483812
+[INFO] [1795780567.155769771] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.002030 0.000223 0.011034]
+[INFO] [1795780567.155801955] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.002030 0.000223 0.011034]
+[INFO] [1795780567.169518948] [CLaserOdometry2D]: execution time (ms): 13.672771
+[INFO] [1795780567.169736102] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.002285 0.000815 0.006019]
+[INFO] [1795780567.169767682] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.002285 0.000815 0.006019]
+[INFO] [1795780567.176135326] [CLaserOdometry2D]: execution time (ms): 6.313138
+[INFO] [1795780567.176334293] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.000822 -0.000126 0.010060]
+[INFO] [1795780567.176360343] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.000822 -0.000126 0.010060]
+[INFO] [1795780567.184793785] [CLaserOdometry2D]: execution time (ms): 8.366727
+[INFO] [1795780567.185059978] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.000573 -0.000468 0.007796]
+[INFO] [1795780567.185097323] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.000573 -0.000468 0.007796]
+[INFO] [1795780567.199967186] [CLaserOdometry2D]: execution time (ms): 14.834507
+[INFO] [1795780567.200271353] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.000633 -0.000478 0.003255]
+[INFO] [1795780567.200313715] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.000633 -0.000478 0.003255]
+[INFO] [1795780567.217788928] [CLaserOdometry2D]: execution time (ms): 16.158781
+[INFO] [1795780567.218151137] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.000674 -0.000419 0.005696]
+[INFO] [1795780567.218231945] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.000674 -0.000419 0.005696]
+[INFO] [1795780567.228624242] [CLaserOdometry2D]: execution time (ms): 10.342788
+[INFO] [1795780567.228820399] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.000487 -0.000538 0.005696]
+[INFO] [1795780567.228893963] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.000487 -0.000538 0.005696]
+[INFO] [1795780567.242343432] [CLaserOdometry2D]: execution time (ms): 13.333135
+[INFO] [1795780567.242525413] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.002141 0.000077 0.002647]
+[INFO] [1795780567.242549257] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.002141 0.000077 0.002647]
+[INFO] [1795780567.257604407] [CLaserOdometry2D]: execution time (ms): 14.963297
+[INFO] [1795780567.257926271] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.002935 0.000664 0.007803]
+[INFO] [1795780567.257973217] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.002935 0.000664 0.007803]
+[INFO] [1795780567.270109672] [CLaserOdometry2D]: execution time (ms): 12.044515
+[INFO] [1795780567.270362275] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.002722 0.000763 0.013051]
+[INFO] [1795780567.270405553] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.002722 0.000763 0.013051]
+[INFO] [1795780567.282418407] [CLaserOdometry2D]: execution time (ms): 11.144123
+[INFO] [1795780567.282632532] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.003084 0.001099 0.014388]
+[INFO] [1795780567.282675920] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.003084 0.001099 0.014388]
+[WARN] [1795780567.286282289] [CLaserOdometry2D]: Rejecting RF2O scan match because its normal system or residual is invalid.
+[INFO] [1795780567.303802341] [CLaserOdometry2D]: execution time (ms): 14.871400
+[INFO] [1795780567.304027588] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.003263 0.001294 0.016148]
+[INFO] [1795780567.304064596] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.003263 0.001294 0.016148]
+[INFO] [1795780567.318087973] [CLaserOdometry2D]: execution time (ms): 13.981063
+[INFO] [1795780567.318441586] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.003353 0.001380 0.019350]
+[INFO] [1795780567.318510378] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.003353 0.001380 0.019350]
+[INFO] [1795780567.331731144] [CLaserOdometry2D]: execution time (ms): 13.133047
+[INFO] [1795780567.332136595] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.003140 0.001242 0.025901]
+[INFO] [1795780567.332277284] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.003140 0.001242 0.025901]
+[INFO] [1795780567.342583715] [CLaserOdometry2D]: execution time (ms): 10.238583
+[INFO] [1795780567.342771213] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.003025 0.001156 0.030917]
+[INFO] [1795780567.342802698] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.003025 0.001156 0.030917]
+[INFO] [1795780567.355699744] [CLaserOdometry2D]: execution time (ms): 12.857948
+[INFO] [1795780567.356044143] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.002864 0.000679 0.027464]
+[INFO] [1795780567.356111684] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.002864 0.000679 0.027464]
+[INFO] [1795780567.372755634] [CLaserOdometry2D]: execution time (ms): 16.571979
+[INFO] [1795780567.373132010] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.002636 0.000436 0.032236]
+[INFO] [1795780567.373209742] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.002636 0.000436 0.032236]
+[INFO] [1795780567.388600552] [CLaserOdometry2D]: execution time (ms): 15.271087
+[INFO] [1795780567.389047557] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.002642 0.000332 0.037640]
+[INFO] [1795780567.389164984] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.002642 0.000332 0.037640]
+[INFO] [1795780567.415489056] [CLaserOdometry2D]: execution time (ms): 26.267657
+[INFO] [1795780567.417631954] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.002597 0.000624 0.043509]
+[INFO] [1795780567.418581785] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.002597 0.000624 0.043509]
+[INFO] [1795780567.441709019] [CLaserOdometry2D]: execution time (ms): 23.037107
+[INFO] [1795780567.441948002] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.002582 0.000549 0.049287]
+[INFO] [1795780567.441996315] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.002582 0.000549 0.049287]
+[INFO] [1795780567.461239660] [CLaserOdometry2D]: execution time (ms): 19.160021
+[INFO] [1795780567.461498781] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.002482 0.000313 0.053627]
+[INFO] [1795780567.461548265] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.002482 0.000313 0.053627]
+[INFO] [1795780567.485488956] [CLaserOdometry2D]: execution time (ms): 23.892469
+[INFO] [1795780567.485726465] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.002175 0.000387 0.058129]
+[INFO] [1795780567.485783051] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.002175 0.000387 0.058129]
+[INFO] [1795780567.509976063] [CLaserOdometry2D]: execution time (ms): 24.075936
+[INFO] [1795780567.510229161] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.001949 0.000199 0.053344]
+[INFO] [1795780567.510308610] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.001949 0.000199 0.053344]
+[INFO] [1795780567.537725637] [CLaserOdometry2D]: execution time (ms): 27.366180
+[INFO] [1795780567.537888826] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.001952 0.000296 0.049642]
+[INFO] [1795780567.537931458] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.001952 0.000296 0.049642]
+[INFO] [1795780567.562443232] [CLaserOdometry2D]: execution time (ms): 17.391157
+[INFO] [1795780567.562697831] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.002127 0.000602 0.046004]
+[INFO] [1795780567.562742296] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.002127 0.000602 0.046004]
+[INFO] [1795780567.588887844] [CLaserOdometry2D]: execution time (ms): 26.104699
+[INFO] [1795780567.589104108] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.002452 0.001275 0.064501]
+[INFO] [1795780567.589138187] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.002452 0.001275 0.064501]
+[INFO] [1795780567.609269018] [CLaserOdometry2D]: execution time (ms): 20.082455
+[INFO] [1795780567.609507704] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.002335 0.001056 0.061066]
+[INFO] [1795780567.609553037] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.002335 0.001056 0.061066]
+[INFO] [1795780567.628364482] [CLaserOdometry2D]: execution time (ms): 16.312718
+[INFO] [1795780567.628589532] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.002414 0.001132 0.053906]
+[INFO] [1795780567.628641259] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.002414 0.001132 0.053906]
+[INFO] [1795780567.646611189] [CLaserOdometry2D]: execution time (ms): 17.919446
+[INFO] [1795780567.646824084] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.002019 0.001008 0.047663]
+[INFO] [1795780567.646865843] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.002019 0.001008 0.047663]
+[INFO] [1795780567.678415174] [CLaserOdometry2D]: execution time (ms): 26.703926
+[INFO] [1795780567.678780442] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.002141 0.001023 0.040986]
+[INFO] [1795780567.678856746] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.002141 0.001023 0.040986]
+[INFO] [1795780567.704046814] [CLaserOdometry2D]: execution time (ms): 25.136332
+[INFO] [1795780567.704288307] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[-0.001870 -0.001695 0.048178]
+[INFO] [1795780567.704319470] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[-0.001870 -0.001695 0.048178]
+[INFO] [1795780567.728400444] [CLaserOdometry2D]: execution time (ms): 24.033051
+[INFO] [1795780567.728692603] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[-0.000271 -0.000300 0.049761]
+[INFO] [1795780567.728740159] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[-0.000271 -0.000300 0.049761]
+[INFO] [1795780567.759233051] [CLaserOdometry2D]: execution time (ms): 30.434883
+[INFO] [1795780567.759456251] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[-0.000770 -0.001062 0.052670]
+[INFO] [1795780567.759496897] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[-0.000770 -0.001062 0.052670]
+[INFO] [1795780567.766473628] [CLaserOdometry2D]: execution time (ms): 6.933517
+[INFO] [1795780567.766621198] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[-0.000095 -0.000494 0.054798]
+[INFO] [1795780567.766645914] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[-0.000095 -0.000494 0.054798]
+[INFO] [1795780567.775282239] [CLaserOdometry2D]: execution time (ms): 8.601004
+[INFO] [1795780567.775494617] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[-0.000380 -0.000842 0.057382]
+[INFO] [1795780567.775519346] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[-0.000380 -0.000842 0.057382]
+[INFO] [1795780567.787860029] [CLaserOdometry2D]: execution time (ms): 10.355040
+[INFO] [1795780567.788027826] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[-0.000458 -0.000540 0.064698]
+[INFO] [1795780567.788054984] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[-0.000458 -0.000540 0.064698]
+[INFO] [1795780567.801533127] [CLaserOdometry2D]: execution time (ms): 13.444042
+[INFO] [1795780567.801756974] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[-0.000228 -0.000656 0.070568]
+[INFO] [1795780567.801815604] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[-0.000228 -0.000656 0.070568]
+[INFO] [1795780567.816629986] [CLaserOdometry2D]: execution time (ms): 14.750547
+[INFO] [1795780567.816890274] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[-0.000559 -0.000795 0.078724]
+[INFO] [1795780567.816970187] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[-0.000559 -0.000795 0.078724]
+[INFO] [1795780567.825654094] [CLaserOdometry2D]: execution time (ms): 8.629708
+[INFO] [1795780567.825880021] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.001566 0.000102 0.067066]
+[INFO] [1795780567.825939211] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.001566 0.000102 0.067066]
+[INFO] [1795780567.841026587] [CLaserOdometry2D]: execution time (ms): 15.035170
+[INFO] [1795780567.843614476] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.001866 0.000634 0.070801]
+[INFO] [1795780567.843743638] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.001866 0.000634 0.070801]
+[INFO] [1795780567.857222038] [CLaserOdometry2D]: execution time (ms): 13.423728
+[INFO] [1795780567.858827116] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.001844 0.000604 0.076116]
+[INFO] [1795780567.858987403] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.001844 0.000604 0.076116]
+[INFO] [1795780567.868102792] [CLaserOdometry2D]: execution time (ms): 9.053614
+[INFO] [1795780567.868309449] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.001318 0.000952 0.083569]
+[INFO] [1795780567.868339935] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.001318 0.000952 0.083569]
+[INFO] [1795780567.881397915] [CLaserOdometry2D]: execution time (ms): 13.012876
+[INFO] [1795780567.881604643] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.001283 0.001172 0.088995]
+[INFO] [1795780567.881663529] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.001283 0.001172 0.088995]
+[INFO] [1795780567.893181745] [CLaserOdometry2D]: execution time (ms): 11.440901
+[INFO] [1795780567.893445088] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[-0.000022 0.000033 0.088507]
+[INFO] [1795780567.893503685] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[-0.000022 0.000033 0.088507]
+[INFO] [1795780567.912272518] [CLaserOdometry2D]: execution time (ms): 18.709684
+[INFO] [1795780567.912557042] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.002673 0.002171 0.087661]
+[INFO] [1795780567.912595401] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.002673 0.002171 0.087661]
+[INFO] [1795780567.926137144] [CLaserOdometry2D]: execution time (ms): 13.495190
+[INFO] [1795780567.926377020] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.002999 0.002421 0.097536]
+[INFO] [1795780567.926490102] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.002999 0.002421 0.097536]
+[INFO] [1795780567.939197650] [CLaserOdometry2D]: execution time (ms): 12.648929
+[INFO] [1795780567.939430662] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.002845 0.002617 0.103674]
+[INFO] [1795780567.939503818] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.002845 0.002617 0.103674]
+[INFO] [1795780567.952686281] [CLaserOdometry2D]: execution time (ms): 13.131047
+[INFO] [1795780567.952903089] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.003425 0.001774 0.095189]
+[INFO] [1795780567.953077950] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.003425 0.001774 0.095189]
+[INFO] [1795780567.964725577] [CLaserOdometry2D]: execution time (ms): 11.593496
+[INFO] [1795780567.964892386] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.004007 0.002487 0.105466]
+[INFO] [1795780567.964941193] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.004007 0.002487 0.105466]
+[INFO] [1795780567.975641645] [CLaserOdometry2D]: execution time (ms): 10.662674
+[INFO] [1795780567.975876622] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.003031 0.001761 0.094203]
+[INFO] [1795780567.978942607] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.003031 0.001761 0.094203]
+[INFO] [1795780567.995241386] [CLaserOdometry2D]: execution time (ms): 15.377449
+[INFO] [1795780567.995823298] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.004285 0.003014 0.103564]
+[INFO] [1795780567.995868945] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.004285 0.003014 0.103564]
+[INFO] [1795780568.016192093] [CLaserOdometry2D]: execution time (ms): 20.255786
+[INFO] [1795780568.016461118] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.003009 0.002205 0.093823]
+[INFO] [1795780568.016514645] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.003009 0.002205 0.093823]
+[INFO] [1795780568.026703603] [CLaserOdometry2D]: execution time (ms): 10.140903
+[INFO] [1795780568.027001920] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.004137 0.002852 0.105703]
+[INFO] [1795780568.027067281] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.004137 0.002852 0.105703]
+[INFO] [1795780568.037438330] [CLaserOdometry2D]: execution time (ms): 10.318089
+[INFO] [1795780568.037651283] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.002589 0.001504 0.093173]
+[INFO] [1795780568.037679965] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.002589 0.001504 0.093173]
+[INFO] [1795780568.049959076] [CLaserOdometry2D]: execution time (ms): 12.237155
+[INFO] [1795780568.050147949] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.003092 0.001765 0.102236]
+[INFO] [1795780568.050224015] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.003092 0.001765 0.102236]
+[INFO] [1795780568.061619860] [CLaserOdometry2D]: execution time (ms): 11.341116
+[INFO] [1795780568.061831530] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.001569 0.000627 0.093121]
+[INFO] [1795780568.061882255] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.001569 0.000627 0.093121]
+[INFO] [1795780568.074141090] [CLaserOdometry2D]: execution time (ms): 12.181310
+[INFO] [1795780568.075494678] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.002524 0.001459 0.099393]
+[INFO] [1795780568.075614784] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.002524 0.001459 0.099393]
+[INFO] [1795780568.086842150] [CLaserOdometry2D]: execution time (ms): 11.169556
+[INFO] [1795780568.087684057] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.002347 0.001201 0.104139]
+[INFO] [1795780568.087766578] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.002347 0.001201 0.104139]
+[INFO] [1795780568.110872262] [CLaserOdometry2D]: execution time (ms): 23.056849
+[INFO] [1795780568.111120223] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.002356 0.001053 0.105336]
+[INFO] [1795780568.111181287] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.002356 0.001053 0.105336]
+[INFO] [1795780568.124807741] [CLaserOdometry2D]: execution time (ms): 13.548952
+[INFO] [1795780568.126296614] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.002238 0.000991 0.103444]
+[INFO] [1795780568.126426274] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.002238 0.000991 0.103444]
+[INFO] [1795780568.134635733] [CLaserOdometry2D]: execution time (ms): 8.129876
+[INFO] [1795780568.134841156] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.002667 0.000980 0.103444]
+[INFO] [1795780568.134872413] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.002667 0.000980 0.103444]
+[INFO] [1795780568.145748198] [CLaserOdometry2D]: execution time (ms): 10.818260
+[INFO] [1795780568.145956394] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.002922 0.001184 0.105487]
+[INFO] [1795780568.146003249] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.002922 0.001184 0.105487]
+[INFO] [1795780568.156302930] [CLaserOdometry2D]: execution time (ms): 10.244502
+[INFO] [1795780568.156588996] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.002499 0.001159 0.109799]
+[INFO] [1795780568.156659356] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.002499 0.001159 0.109799]
+[INFO] [1795780568.175557440] [CLaserOdometry2D]: execution time (ms): 12.629798
+[INFO] [1795780568.175844868] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.005488 0.002315 0.101099]
+[INFO] [1795780568.175925377] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.005488 0.002315 0.101099]
+[INFO] [1795780568.185979694] [CLaserOdometry2D]: execution time (ms): 10.003577
+[INFO] [1795780568.186217630] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.005913 0.002625 0.111365]
+[INFO] [1795780568.186333623] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.005913 0.002625 0.111365]
+[INFO] [1795780568.203623279] [CLaserOdometry2D]: execution time (ms): 17.207846
+[INFO] [1795780568.204071816] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.005735 0.002402 0.099384]
+[INFO] [1795780568.204144779] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.005735 0.002402 0.099384]
+[INFO] [1795780568.220054830] [CLaserOdometry2D]: execution time (ms): 15.860515
+[INFO] [1795780568.220563100] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.005839 0.003073 0.115005]
+[INFO] [1795780568.220679575] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.005839 0.003073 0.115005]
+[INFO] [1795780568.229636599] [CLaserOdometry2D]: execution time (ms): 8.864922
+[INFO] [1795780568.229858896] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.006194 0.002627 0.103317]
+[INFO] [1795780568.229897785] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.006194 0.002627 0.103317]
+[INFO] [1795780568.246100735] [CLaserOdometry2D]: execution time (ms): 16.136431
+[INFO] [1795780568.246340126] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.005170 0.001545 0.095960]
+[INFO] [1795780568.246383184] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.005170 0.001545 0.095960]
+[INFO] [1795780568.255113695] [CLaserOdometry2D]: execution time (ms): 8.679985
+[INFO] [1795780568.255316767] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.007194 0.003517 0.107572]
+[INFO] [1795780568.255359966] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.007194 0.003517 0.107572]
+[INFO] [1795780568.277221416] [CLaserOdometry2D]: execution time (ms): 14.767708
+[INFO] [1795780568.278016351] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.005680 0.002484 0.106028]
+[INFO] [1795780568.278106267] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.005680 0.002484 0.106028]
+[INFO] [1795780568.294571094] [CLaserOdometry2D]: execution time (ms): 13.791610
+[INFO] [1795780568.294959945] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.005882 0.003012 0.114096]
+[INFO] [1795780568.295210389] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.005882 0.003012 0.114096]
+[INFO] [1795780568.305959268] [CLaserOdometry2D]: execution time (ms): 10.684578
+[INFO] [1795780568.306296493] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.005824 0.002396 0.100485]
+[INFO] [1795780568.306381086] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.005824 0.002396 0.100485]
+[INFO] [1795780568.314482246] [CLaserOdometry2D]: execution time (ms): 7.995961
+[INFO] [1795780568.314787348] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.005865 0.001680 0.106200]
+[INFO] [1795780568.314899987] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.005865 0.001680 0.106200]
+[INFO] [1795780568.328476275] [CLaserOdometry2D]: execution time (ms): 13.439112
+[INFO] [1795780568.328725401] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.005409 0.001863 0.111310]
+[INFO] [1795780568.328780691] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.005409 0.001863 0.111310]
+[INFO] [1795780568.342989637] [CLaserOdometry2D]: execution time (ms): 14.078200
+[INFO] [1795780568.343323534] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.006991 0.003526 0.118369]
+[INFO] [1795780568.343492313] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.006991 0.003526 0.118369]
+[INFO] [1795780568.361684488] [CLaserOdometry2D]: execution time (ms): 18.088405
+[INFO] [1795780568.361893759] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.007401 0.002979 0.105631]
+[INFO] [1795780568.361944723] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.007401 0.002979 0.105631]
+[INFO] [1795780568.387871166] [CLaserOdometry2D]: execution time (ms): 25.879104
+[INFO] [1795780568.388062035] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.005862 0.002181 0.100973]
+[INFO] [1795780568.388143365] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.005862 0.002181 0.100973]
+[INFO] [1795780568.406355268] [CLaserOdometry2D]: execution time (ms): 18.142874
+[INFO] [1795780568.406630600] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.006009 0.002110 0.098459]
+[INFO] [1795780568.406664354] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.006009 0.002110 0.098459]
+[INFO] [1795780568.423216054] [CLaserOdometry2D]: execution time (ms): 16.512561
+[INFO] [1795780568.423428156] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.006017 0.001952 0.089364]
+[INFO] [1795780568.423472042] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.006017 0.001952 0.089364]
+[INFO] [1795780568.446344340] [CLaserOdometry2D]: execution time (ms): 22.824692
+[INFO] [1795780568.448279420] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.005964 0.001982 0.085107]
+[INFO] [1795780568.448614091] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.005964 0.001982 0.085107]
+[INFO] [1795780568.470628539] [CLaserOdometry2D]: execution time (ms): 21.849861
+[INFO] [1795780568.470841968] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.006161 0.002427 0.079217]
+[INFO] [1795780568.470891148] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.006161 0.002427 0.079217]
+[INFO] [1795780568.499982205] [CLaserOdometry2D]: execution time (ms): 29.026103
+[INFO] [1795780568.502639867] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.004589 0.001360 0.082207]
+[INFO] [1795780568.502798142] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.004589 0.001360 0.082207]
+[INFO] [1795780568.522813788] [CLaserOdometry2D]: execution time (ms): 19.833724
+[INFO] [1795780568.526678975] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.005762 0.002729 0.084001]
+[INFO] [1795780568.528198010] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.005762 0.002729 0.084001]
+[INFO] [1795780568.551678667] [CLaserOdometry2D]: execution time (ms): 23.274640
+[INFO] [1795780568.551834693] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.005927 0.002956 0.084978]
+[INFO] [1795780568.551857619] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.005927 0.002956 0.084978]
+[INFO] [1795780568.576207380] [CLaserOdometry2D]: execution time (ms): 24.314024
+[INFO] [1795780568.576461676] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.005899 0.002927 0.087968]
+[INFO] [1795780568.576621354] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.005899 0.002927 0.087968]
+[INFO] [1795780568.589537955] [CLaserOdometry2D]: execution time (ms): 12.750935
+[INFO] [1795780568.590536485] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.005694 0.002644 0.089260]
+[INFO] [1795780568.590654937] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.005694 0.002644 0.089260]
+[INFO] [1795780568.608796439] [CLaserOdometry2D]: execution time (ms): 17.590495
+[INFO] [1795780568.609053264] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.006185 0.002145 0.088915]
+[INFO] [1795780568.609136770] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.006185 0.002145 0.088915]
+[INFO] [1795780568.622529467] [CLaserOdometry2D]: execution time (ms): 13.151573
+[INFO] [1795780568.622760105] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.006287 0.002068 0.094012]
+[INFO] [1795780568.622836879] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.006287 0.002068 0.094012]
+[INFO] [1795780568.646818411] [CLaserOdometry2D]: execution time (ms): 23.928859
+[INFO] [1795780568.650456885] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.006291 0.002179 0.099526]
+[INFO] [1795780568.650649983] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.006291 0.002179 0.099526]
+[INFO] [1795780568.677258975] [CLaserOdometry2D]: execution time (ms): 23.251812
+[INFO] [1795780568.678020531] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.006198 0.002012 0.093273]
+[INFO] [1795780568.678149268] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.006198 0.002012 0.093273]
+[INFO] [1795780568.695058216] [CLaserOdometry2D]: execution time (ms): 15.867151
+[INFO] [1795780568.695312591] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.006022 0.001926 0.088246]
+[INFO] [1795780568.695368314] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.006022 0.001926 0.088246]
+[INFO] [1795780568.729257574] [CLaserOdometry2D]: execution time (ms): 33.835991
+[INFO] [1795780568.731942274] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.005882 0.003527 0.105932]
+[INFO] [1795780568.732099022] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.005882 0.003527 0.105932]
+[INFO] [1795780568.751989668] [CLaserOdometry2D]: execution time (ms): 19.804436
+[INFO] [1795780568.752279763] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.005894 0.003661 0.103861]
+[INFO] [1795780568.752336699] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.005894 0.003661 0.103861]
+[INFO] [1795780568.796404013] [CLaserOdometry2D]: execution time (ms): 44.006172
+[INFO] [1795780568.799186886] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.006029 0.003339 0.096171]
+[INFO] [1795780568.803506689] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.006029 0.003339 0.096171]
+[INFO] [1795780568.863594797] [CLaserOdometry2D]: execution time (ms): 59.893146
+[INFO] [1795780568.865164891] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.006076 0.003175 0.091500]
+[INFO] [1795780568.865397803] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.006076 0.003175 0.091500]
+[INFO] [1795780568.909512404] [CLaserOdometry2D]: execution time (ms): 44.062951
+[INFO] [1795780568.909922705] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.006174 0.003473 0.085933]
+[INFO] [1795780568.909990160] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.006174 0.003473 0.085933]
+[INFO] [1795780568.941949094] [CLaserOdometry2D]: execution time (ms): 30.623070
+[INFO] [1795780568.942283411] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.006410 0.003814 0.087314]
+[INFO] [1795780568.943758034] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.006410 0.003814 0.087314]
+[INFO] [1795780568.987449401] [CLaserOdometry2D]: execution time (ms): 43.486115
+[INFO] [1795780568.987757308] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.006474 0.003783 0.092806]
+[INFO] [1795780568.987835084] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.006474 0.003783 0.092806]
+[INFO] [1795780569.024881088] [CLaserOdometry2D]: execution time (ms): 36.985577
+[INFO] [1795780569.025225887] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.006496 0.003855 0.098614]
+[INFO] [1795780569.025283358] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.006496 0.003855 0.098614]
+[INFO] [1795780569.076896499] [CLaserOdometry2D]: execution time (ms): 51.568443
+[INFO] [1795780569.077200666] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.004922 0.001817 0.086599]
+[INFO] [1795780569.077273191] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.004922 0.001817 0.086599]
+[INFO] [1795780569.110833987] [CLaserOdometry2D]: execution time (ms): 33.484810
+[INFO] [1795780569.111163549] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.006411 0.003365 0.090814]
+[INFO] [1795780569.111229869] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.006411 0.003365 0.090814]
+[INFO] [1795780569.153695431] [CLaserOdometry2D]: execution time (ms): 42.419349
+[INFO] [1795780569.154206289] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.006559 0.003525 0.097255]
+[INFO] [1795780569.154301633] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.006559 0.003525 0.097255]
+[INFO] [1795780569.193443018] [CLaserOdometry2D]: execution time (ms): 39.090416
+[INFO] [1795780569.193779825] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.006235 0.003350 0.085695]
+[INFO] [1795780569.195203479] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.006235 0.003350 0.085695]
+[INFO] [1795780569.228612719] [CLaserOdometry2D]: execution time (ms): 33.296203
+[INFO] [1795780569.231382161] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.005788 0.003610 0.095131]
+[INFO] [1795780569.231566290] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.005788 0.003610 0.095131]
+[INFO] [1795780569.260774157] [CLaserOdometry2D]: execution time (ms): 29.137928
+[INFO] [1795780569.262588069] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.006294 0.003945 0.085286]
+[INFO] [1795780569.262709973] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.006294 0.003945 0.085286]
+[INFO] [1795780569.324581891] [CLaserOdometry2D]: execution time (ms): 61.758663
+[INFO] [1795780569.325075060] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.005904 0.003660 0.080404]
+[INFO] [1795780569.325464103] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.005904 0.003660 0.080404]
+[INFO] [1795780569.352276077] [CLaserOdometry2D]: execution time (ms): 26.580807
+[INFO] [1795780569.353513135] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.006253 0.004208 0.074160]
+[INFO] [1795780569.353699144] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.006253 0.004208 0.074160]
+[INFO] [1795780569.401821475] [CLaserOdometry2D]: execution time (ms): 47.439796
+[INFO] [1795780569.402097776] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.008264 0.006326 0.086879]
+[INFO] [1795780569.402129213] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.008264 0.006326 0.086879]
+[INFO] [1795780569.446573250] [CLaserOdometry2D]: execution time (ms): 41.116929
+[INFO] [1795780569.446735718] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.007642 0.005695 0.082765]
+[INFO] [1795780569.446761537] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.007642 0.005695 0.082765]
+[INFO] [1795780569.479718634] [CLaserOdometry2D]: execution time (ms): 32.920934
+[INFO] [1795780569.481526348] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.006373 0.004522 0.077574]
+[INFO] [1795780569.481678532] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.006373 0.004522 0.077574]
+[INFO] [1795780569.518567137] [CLaserOdometry2D]: execution time (ms): 36.804658
+[INFO] [1795780569.519141293] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.007552 0.006006 0.088432]
+[INFO] [1795780569.519253004] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.007552 0.006006 0.088432]
+[INFO] [1795780569.556629276] [CLaserOdometry2D]: execution time (ms): 37.294341
+[INFO] [1795780569.562038002] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.007696 0.005598 0.075888]
+[INFO] [1795780569.562161930] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.007696 0.005598 0.075888]
+[INFO] [1795780569.593775457] [CLaserOdometry2D]: execution time (ms): 31.554609
+[INFO] [1795780569.594177063] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.007338 0.005355 0.081203]
+[INFO] [1795780569.595676116] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.007338 0.005355 0.081203]
+[INFO] [1795780569.644143812] [CLaserOdometry2D]: execution time (ms): 40.307701
+[INFO] [1795780569.644383929] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.007400 0.005792 0.089337]
+[INFO] [1795780569.644524575] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.007400 0.005792 0.089337]
+[INFO] [1795780569.693986729] [CLaserOdometry2D]: execution time (ms): 49.406503
+[INFO] [1795780569.697568829] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.005302 0.003648 0.088849]
+[INFO] [1795780569.697705230] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.005302 0.003648 0.088849]
+[INFO] [1795780569.748431418] [CLaserOdometry2D]: execution time (ms): 50.646282
+[INFO] [1795780569.748755435] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.007747 0.005277 0.084852]
+[INFO] [1795780569.748829757] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.007747 0.005277 0.084852]
+[INFO] [1795780569.799453051] [CLaserOdometry2D]: execution time (ms): 50.467717
+[INFO] [1795780569.799811072] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.008253 0.005560 0.093836]
+[INFO] [1795780569.800215984] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.008253 0.005560 0.093836]
+[INFO] [1795780569.827066123] [CLaserOdometry2D]: execution time (ms): 26.738368
+[INFO] [1795780569.828891399] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.007935 0.005680 0.099095]
+[INFO] [1795780569.829017531] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.007935 0.005680 0.099095]
+[INFO] [1795780569.852829787] [CLaserOdometry2D]: execution time (ms): 20.377263
+[INFO] [1795780569.853106777] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.006674 0.005272 0.110040]
+[INFO] [1795780569.853329335] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.006674 0.005272 0.110040]
+[INFO] [1795780569.870964197] [CLaserOdometry2D]: execution time (ms): 17.587797
+[INFO] [1795780569.871320558] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.008338 0.006147 0.102259]
+[INFO] [1795780569.871386210] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.008338 0.006147 0.102259]
+[INFO] [1795780569.914825074] [CLaserOdometry2D]: execution time (ms): 39.212731
+[INFO] [1795780569.916300948] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.010083 0.007286 0.094569]
+[INFO] [1795780569.916355650] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.010083 0.007286 0.094569]
+[INFO] [1795780569.948261733] [CLaserOdometry2D]: execution time (ms): 31.863333
+[INFO] [1795780569.948499612] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.009406 0.007500 0.107950]
+[INFO] [1795780569.948528811] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.009406 0.007500 0.107950]
+[INFO] [1795780570.002811976] [CLaserOdometry2D]: execution time (ms): 54.246984
+[INFO] [1795780570.003972753] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.010393 0.007671 0.093457]
+[INFO] [1795780570.005373125] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.010393 0.007671 0.093457]
+[INFO] [1795780570.074830697] [CLaserOdometry2D]: execution time (ms): 66.750358
+[INFO] [1795780570.075365445] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.010869 0.008296 0.104955]
+[INFO] [1795780570.075492485] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.010869 0.008296 0.104955]
+[INFO] [1795780570.113732574] [CLaserOdometry2D]: execution time (ms): 38.178856
+[INFO] [1795780570.113964487] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.010809 0.008072 0.093308]
+[INFO] [1795780570.114023524] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.010809 0.008072 0.093308]
+[INFO] [1795780570.143560377] [CLaserOdometry2D]: execution time (ms): 29.358881
+[INFO] [1795780570.143845665] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.006357 0.003935 0.090181]
+[INFO] [1795780570.143900190] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.006357 0.003935 0.090181]
+[INFO] [1795780570.157511699] [CLaserOdometry2D]: execution time (ms): 12.333874
+[INFO] [1795780570.157810419] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.010522 0.007308 0.096631]
+[INFO] [1795780570.157894440] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.010522 0.007308 0.096631]
+[INFO] [1795780570.170193322] [CLaserOdometry2D]: execution time (ms): 10.441337
+[INFO] [1795780570.170385961] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.010208 0.006613 0.086976]
+[INFO] [1795780570.170416332] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.010208 0.006613 0.086976]
+[INFO] [1795780570.203322130] [CLaserOdometry2D]: execution time (ms): 32.862369
+[INFO] [1795780570.203547809] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.009171 0.006076 0.081843]
+[INFO] [1795780570.203609802] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.009171 0.006076 0.081843]
+[INFO] [1795780570.221160314] [CLaserOdometry2D]: execution time (ms): 17.494452
+[INFO] [1795780570.221429271] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.011372 0.007870 0.093898]
+[INFO] [1795780570.221505856] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.011372 0.007870 0.093898]
+[INFO] [1795780570.229098367] [CLaserOdometry2D]: execution time (ms): 7.537289
+[INFO] [1795780570.229333895] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.010973 0.007745 0.081735]
+[INFO] [1795780570.229378342] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.010973 0.007745 0.081735]
+[INFO] [1795780570.264513267] [CLaserOdometry2D]: execution time (ms): 35.076321
+[INFO] [1795780570.264839322] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.011349 0.008238 0.089654]
+[INFO] [1795780570.267142077] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.011349 0.008238 0.089654]
+[INFO] [1795780570.290962732] [CLaserOdometry2D]: execution time (ms): 23.616883
+[INFO] [1795780570.292156975] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.012243 0.008052 0.077783]
+[INFO] [1795780570.292297997] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.012243 0.008052 0.077783]
+[INFO] [1795780570.305831916] [CLaserOdometry2D]: execution time (ms): 13.446084
+[INFO] [1795780570.306128928] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.010592 0.007050 0.072248]
+[INFO] [1795780570.306183976] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.010592 0.007050 0.072248]
+[INFO] [1795780570.315869639] [CLaserOdometry2D]: execution time (ms): 9.641815
+[INFO] [1795780570.316098722] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.011988 0.008779 0.083526]
+[INFO] [1795780570.316132144] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.011988 0.008779 0.083526]
+[INFO] [1795780570.339738466] [CLaserOdometry2D]: execution time (ms): 23.567721
+[INFO] [1795780570.340058118] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.012702 0.008684 0.081289]
+[INFO] [1795780570.340151358] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.012702 0.008684 0.081289]
+[INFO] [1795780570.372106734] [CLaserOdometry2D]: execution time (ms): 28.847342
+[INFO] [1795780570.372392684] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.011145 0.007792 0.076053]
+[INFO] [1795780570.372494356] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.011145 0.007792 0.076053]
+[INFO] [1795780570.410261883] [CLaserOdometry2D]: execution time (ms): 37.579247
+[INFO] [1795780570.410593672] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.011400 0.007631 0.084425]
+[INFO] [1795780570.410661416] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.011400 0.007631 0.084425]
+[INFO] [1795780570.426380855] [CLaserOdometry2D]: execution time (ms): 15.639526
+[INFO] [1795780570.428340976] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.011324 0.007749 0.090425]
+[INFO] [1795780570.431140402] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.011324 0.007749 0.090425]
+[INFO] [1795780570.454879653] [CLaserOdometry2D]: execution time (ms): 23.594693
+[INFO] [1795780570.455105913] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.010434 0.005155 0.077876]
+[INFO] [1795780570.455132473] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.010434 0.005155 0.077876]
+[INFO] [1795780570.469060670] [CLaserOdometry2D]: execution time (ms): 13.883757
+[INFO] [1795780570.469400874] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.011910 0.006958 0.086739]
+[INFO] [1795780570.469576122] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.011910 0.006958 0.086739]
+[INFO] [1795780570.513139389] [CLaserOdometry2D]: execution time (ms): 43.464073
+[INFO] [1795780570.513482500] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.012013 0.007203 0.092296]
+[INFO] [1795780570.513568711] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.012013 0.007203 0.092296]
+[INFO] [1795780570.530966406] [CLaserOdometry2D]: execution time (ms): 17.338981
+[INFO] [1795780570.532417003] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.011742 0.007016 0.083589]
+[INFO] [1795780570.532593554] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.011742 0.007016 0.083589]
+[INFO] [1795780570.546188321] [CLaserOdometry2D]: execution time (ms): 13.401657
+[INFO] [1795780570.546581814] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.012245 0.007623 0.093684]
+[INFO] [1795780570.546698500] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.012245 0.007623 0.093684]
+[INFO] [1795780570.566726813] [CLaserOdometry2D]: execution time (ms): 19.966436
+[INFO] [1795780570.567010940] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.011609 0.006928 0.082870]
+[INFO] [1795780570.567082723] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.011609 0.006928 0.082870]
+[INFO] [1795780570.592595054] [CLaserOdometry2D]: execution time (ms): 25.461645
+[INFO] [1795780570.593787156] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.010614 0.006710 0.077292]
+[INFO] [1795780570.593993901] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.010614 0.006710 0.077292]
+[INFO] [1795780570.622150913] [CLaserOdometry2D]: execution time (ms): 27.113860
+[INFO] [1795780570.622424719] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.011643 0.007823 0.091616]
+[INFO] [1795780570.622490526] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.011643 0.007823 0.091616]
+[INFO] [1795780570.638619606] [CLaserOdometry2D]: execution time (ms): 16.058112
+[INFO] [1795780570.638864669] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.012549 0.007874 0.092708]
+[INFO] [1795780570.638965812] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.012549 0.007874 0.092708]
+[INFO] [1795780570.662518305] [CLaserOdometry2D]: execution time (ms): 23.468060
+[INFO] [1795780570.662867664] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.012035 0.008282 0.094252]
+[INFO] [1795780570.663047091] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.012035 0.008282 0.094252]
+[INFO] [1795780570.689205724] [CLaserOdometry2D]: execution time (ms): 26.075231
+[INFO] [1795780570.689390554] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.011539 0.008352 0.098753]
+[INFO] [1795780570.689416491] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.011539 0.008352 0.098753]
+[INFO] [1795780570.708113326] [CLaserOdometry2D]: execution time (ms): 18.658784
+[INFO] [1795780570.708380692] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.011762 0.007835 0.103721]
+[INFO] [1795780570.708414752] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.011762 0.007835 0.103721]
+[INFO] [1795780570.720899604] [CLaserOdometry2D]: execution time (ms): 12.412106
+[INFO] [1795780570.721247988] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.011781 0.007959 0.109955]
+[INFO] [1795780570.721309063] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.011781 0.007959 0.109955]
+[INFO] [1795780570.755666140] [CLaserOdometry2D]: execution time (ms): 34.302734
+[INFO] [1795780570.756027745] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.012367 0.008395 0.113996]
+[INFO] [1795780570.756165484] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.012367 0.008395 0.113996]
+[INFO] [1795780570.781087949] [CLaserOdometry2D]: execution time (ms): 21.593791
+[INFO] [1795780570.781376451] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.012460 0.008467 0.112615]
+[INFO] [1795780570.781425826] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.012460 0.008467 0.112615]
+[INFO] [1795780570.805033293] [CLaserOdometry2D]: execution time (ms): 23.559817
+[INFO] [1795780570.805388478] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.012183 0.008720 0.110996]
+[INFO] [1795780570.805555440] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.012183 0.008720 0.110996]
+[INFO] [1795780570.827037143] [CLaserOdometry2D]: execution time (ms): 21.423501
+[INFO] [1795780570.827421349] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.011845 0.007992 0.116906]
+[INFO] [1795780570.827584226] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.011845 0.007992 0.116906]
+[INFO] [1795780570.843783088] [CLaserOdometry2D]: execution time (ms): 16.118313
+[INFO] [1795780570.844277380] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.008410 0.005376 0.109349]
+[INFO] [1795780570.844419611] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.008410 0.005376 0.109349]
+[INFO] [1795780570.853589393] [CLaserOdometry2D]: execution time (ms): 9.059526
+[INFO] [1795780570.853862869] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.008692 0.005515 0.114631]
+[INFO] [1795780570.853951738] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.008692 0.005515 0.114631]
+[INFO] [1795780570.866289475] [CLaserOdometry2D]: execution time (ms): 12.247535
+[INFO] [1795780570.866653817] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.010950 0.007241 0.121109]
+[INFO] [1795780570.866829417] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.010950 0.007241 0.121109]
+[INFO] [1795780570.875257743] [CLaserOdometry2D]: execution time (ms): 8.254295
+[INFO] [1795780570.875599020] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.008604 0.005603 0.112360]
+[INFO] [1795780570.875698963] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.008604 0.005603 0.112360]
+[INFO] [1795780570.889890072] [CLaserOdometry2D]: execution time (ms): 14.093392
+[INFO] [1795780570.890328158] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.009296 0.005875 0.118517]
+[INFO] [1795780570.890437180] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.009296 0.005875 0.118517]
+[INFO] [1795780570.906122241] [CLaserOdometry2D]: execution time (ms): 15.628286
+[INFO] [1795780570.906561314] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.010018 0.006421 0.123965]
+[INFO] [1795780570.906797741] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.010018 0.006421 0.123965]
+[INFO] [1795780570.923139424] [CLaserOdometry2D]: execution time (ms): 16.237273
+[INFO] [1795780570.924392343] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.007842 0.005138 0.114643]
+[INFO] [1795780570.924643164] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.007842 0.005138 0.114643]
+[INFO] [1795780570.933035891] [CLaserOdometry2D]: execution time (ms): 8.269414
+[INFO] [1795780570.933484586] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.009328 0.005932 0.120482]
+[INFO] [1795780570.933591956] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.009328 0.005932 0.120482]
+[INFO] [1795780570.943842967] [CLaserOdometry2D]: execution time (ms): 10.165475
+[INFO] [1795780570.944714391] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.008739 0.005580 0.123432]
+[INFO] [1795780570.944815470] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.008739 0.005580 0.123432]
+[INFO] [1795780570.955286361] [CLaserOdometry2D]: execution time (ms): 10.420843
+[INFO] [1795780570.956230362] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.008172 0.005073 0.114996]
+[INFO] [1795780570.956415967] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.008172 0.005073 0.114996]
+[INFO] [1795780570.977451071] [CLaserOdometry2D]: execution time (ms): 20.820411
+[INFO] [1795780570.977749618] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.011188 0.007727 0.127349]
+[INFO] [1795780570.977798440] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.011188 0.007727 0.127349]
+[INFO] [1795780571.006166144] [CLaserOdometry2D]: execution time (ms): 28.230103
+[INFO] [1795780571.006486163] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.009367 0.007219 0.132851]
+[INFO] [1795780571.006550516] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.009367 0.007219 0.132851]
+[INFO] [1795780571.021780636] [CLaserOdometry2D]: execution time (ms): 15.147909
+[INFO] [1795780571.022273904] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.010904 0.008145 0.132006]
+[INFO] [1795780571.022476700] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.010904 0.008145 0.132006]
+[INFO] [1795780571.032226255] [CLaserOdometry2D]: execution time (ms): 9.643802
+[INFO] [1795780571.032518560] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.010942 0.008225 0.132351]
+[INFO] [1795780571.032601955] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.010942 0.008225 0.132351]
+[INFO] [1795780571.048116765] [CLaserOdometry2D]: execution time (ms): 15.372611
+[INFO] [1795780571.048533994] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.010764 0.008043 0.133856]
+[INFO] [1795780571.048595706] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.010764 0.008043 0.133856]
+[INFO] [1795780571.065954360] [CLaserOdometry2D]: execution time (ms): 17.310074
+[INFO] [1795780571.066301732] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.010531 0.008068 0.139592]
+[INFO] [1795780571.066894809] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.010531 0.008068 0.139592]
+[INFO] [1795780571.083186478] [CLaserOdometry2D]: execution time (ms): 16.143843
+[INFO] [1795780571.084412437] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.010776 0.008158 0.144607]
+[INFO] [1795780571.084672293] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.010776 0.008158 0.144607]
+[INFO] [1795780571.093863272] [CLaserOdometry2D]: execution time (ms): 8.974500
+[INFO] [1795780571.094392262] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.009453 0.008292 0.149453]
+[INFO] [1795780571.094472770] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.009453 0.008292 0.149453]
+[INFO] [1795780571.111175611] [CLaserOdometry2D]: execution time (ms): 16.638822
+[INFO] [1795780571.111564675] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.010488 0.008452 0.139792]
+[INFO] [1795780571.111766633] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.010488 0.008452 0.139792]
+[INFO] [1795780571.122378744] [CLaserOdometry2D]: execution time (ms): 9.529507
+[INFO] [1795780571.122956766] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.010431 0.008254 0.132699]
+[INFO] [1795780571.123150173] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.010431 0.008254 0.132699]
+[INFO] [1795780571.132592630] [CLaserOdometry2D]: execution time (ms): 9.385188
+[INFO] [1795780571.132843160] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.010704 0.008764 0.140404]
+[INFO] [1795780571.132890978] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.010704 0.008764 0.140404]
+[INFO] [1795780571.143144482] [CLaserOdometry2D]: execution time (ms): 10.187683
+[INFO] [1795780571.143686149] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.011201 0.009202 0.129746]
+[INFO] [1795780571.143817313] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.011201 0.009202 0.129746]
+[INFO] [1795780571.154417413] [CLaserOdometry2D]: execution time (ms): 10.466895
+[INFO] [1795780571.154776856] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.009578 0.008314 0.125916]
+[INFO] [1795780571.155028678] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.009578 0.008314 0.125916]
+[INFO] [1795780571.165951645] [CLaserOdometry2D]: execution time (ms): 10.816208
+[INFO] [1795780571.166267653] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.011836 0.010257 0.136960]
+[INFO] [1795780571.166442269] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.011836 0.010257 0.136960]
+[INFO] [1795780571.174376293] [CLaserOdometry2D]: execution time (ms): 7.833440
+[INFO] [1795780571.175055046] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.012198 0.010212 0.132089]
+[INFO] [1795780571.175382945] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.012198 0.010212 0.132089]
+[INFO] [1795780571.186776749] [CLaserOdometry2D]: execution time (ms): 11.183388
+[INFO] [1795780571.187141564] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.011895 0.010184 0.124532]
+[INFO] [1795780571.187237195] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.011895 0.010184 0.124532]
+[INFO] [1795780571.198584732] [CLaserOdometry2D]: execution time (ms): 10.542241
+[INFO] [1795780571.199012042] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.011479 0.010262 0.117265]
+[INFO] [1795780571.199072379] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.011479 0.010262 0.117265]
+[INFO] [1795780571.212345953] [CLaserOdometry2D]: execution time (ms): 13.221210
+[INFO] [1795780571.212710806] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.010474 0.009714 0.118770]
+[INFO] [1795780571.212844690] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.010474 0.009714 0.118770]
+[INFO] [1795780571.234627530] [CLaserOdometry2D]: execution time (ms): 21.646678
+[INFO] [1795780571.235093608] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.013684 0.011290 0.116787]
+[INFO] [1795780571.235144388] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.013684 0.011290 0.116787]
+[INFO] [1795780571.253513250] [CLaserOdometry2D]: execution time (ms): 18.326525
+[INFO] [1795780571.253755670] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.013581 0.011897 0.110411]
+[INFO] [1795780571.254291228] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.013581 0.011897 0.110411]
+[INFO] [1795780571.271694024] [CLaserOdometry2D]: execution time (ms): 16.981884
+[INFO] [1795780571.273353252] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.013157 0.011487 0.109030]
+[INFO] [1795780571.273545473] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.013157 0.011487 0.109030]
+[INFO] [1795780571.289470939] [CLaserOdometry2D]: execution time (ms): 15.844527
+[INFO] [1795780571.289971871] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.013375 0.011673 0.110791]
+[INFO] [1795780571.291016703] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.013375 0.011673 0.110791]
+[INFO] [1795780571.305439635] [CLaserOdometry2D]: execution time (ms): 14.242106
+[INFO] [1795780571.305660603] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.012972 0.012431 0.117807]
+[INFO] [1795780571.305704817] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.012972 0.012431 0.117807]
+[INFO] [1795780571.328630289] [CLaserOdometry2D]: execution time (ms): 22.876447
+[INFO] [1795780571.328892245] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.013040 0.012157 0.122008]
+[INFO] [1795780571.328942461] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.013040 0.012157 0.122008]
+[INFO] [1795780571.344196685] [CLaserOdometry2D]: execution time (ms): 15.192286
+[INFO] [1795780571.347189490] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.012422 0.011506 0.121662]
+[INFO] [1795780571.347310824] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.012422 0.011506 0.121662]
+[INFO] [1795780571.358010535] [CLaserOdometry2D]: execution time (ms): 10.649710
+[INFO] [1795780571.359689698] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.013185 0.011728 0.114697]
+[INFO] [1795780571.359787476] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.013185 0.011728 0.114697]
+[INFO] [1795780571.378126598] [CLaserOdometry2D]: execution time (ms): 17.481222
+[INFO] [1795780571.378559688] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.009922 0.009452 0.114209]
+[INFO] [1795780571.378661192] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.009922 0.009452 0.114209]
+[INFO] [1795780571.399737194] [CLaserOdometry2D]: execution time (ms): 21.002619
+[INFO] [1795780571.400381205] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.014020 0.012175 0.118145]
+[INFO] [1795780571.400926443] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.014020 0.012175 0.118145]
+[INFO] [1795780571.421509529] [CLaserOdometry2D]: execution time (ms): 20.472556
+[INFO] [1795780571.422369258] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.014181 0.012919 0.113190]
+[INFO] [1795780571.422827922] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.014181 0.012919 0.113190]
+[INFO] [1795780571.447053704] [CLaserOdometry2D]: execution time (ms): 24.146223
+[INFO] [1795780571.447299751] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.013404 0.012384 0.106684]
+[INFO] [1795780571.447344850] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.013404 0.012384 0.106684]
+[INFO] [1795780571.465461878] [CLaserOdometry2D]: execution time (ms): 18.074355
+[INFO] [1795780571.465719743] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.012810 0.012349 0.103130]
+[INFO] [1795780571.465772971] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.012810 0.012349 0.103130]
+[INFO] [1795780571.486465371] [CLaserOdometry2D]: execution time (ms): 20.625409
+[INFO] [1795780571.486676376] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.013913 0.013342 0.108718]
+[INFO] [1795780571.486729371] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.013913 0.013342 0.108718]
+[INFO] [1795780571.514378012] [CLaserOdometry2D]: execution time (ms): 22.917451
+[INFO] [1795780571.518007579] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.011520 0.012219 0.098783]
+[INFO] [1795780571.518131824] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.011520 0.012219 0.098783]
+[INFO] [1795780571.541152030] [CLaserOdometry2D]: execution time (ms): 22.963051
+[INFO] [1795780571.549096301] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.011799 0.012004 0.111232]
+[INFO] [1795780571.549292179] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.011799 0.012004 0.111232]
+[INFO] [1795780571.578237896] [CLaserOdometry2D]: execution time (ms): 28.851914
+[INFO] [1795780571.578591925] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.011865 0.011872 0.121209]
+[INFO] [1795780571.578691274] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.011865 0.011872 0.121209]
+[INFO] [1795780571.602232643] [CLaserOdometry2D]: execution time (ms): 23.369495
+[INFO] [1795780571.604232474] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.009762 0.010473 0.115927]
+[INFO] [1795780571.604355928] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.009762 0.010473 0.115927]
+[INFO] [1795780571.630066124] [CLaserOdometry2D]: execution time (ms): 25.507757
+[INFO] [1795780571.633067335] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.011263 0.011428 0.121527]
+[INFO] [1795780571.633225950] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.011263 0.011428 0.121527]
+[INFO] [1795780571.663862036] [CLaserOdometry2D]: execution time (ms): 29.975111
+[INFO] [1795780571.664086606] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.010508 0.009980 0.126311]
+[INFO] [1795780571.664116307] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.010508 0.009980 0.126311]
+[INFO] [1795780571.692145927] [CLaserOdometry2D]: execution time (ms): 27.958640
+[INFO] [1795780571.692495929] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.008385 0.008775 0.116576]
+[INFO] [1795780571.692570677] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.008385 0.008775 0.116576]
+[INFO] [1795780571.720615192] [CLaserOdometry2D]: execution time (ms): 27.963080
+[INFO] [1795780571.724929422] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.008981 0.009006 0.127769]
+[INFO] [1795780571.725094559] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.008981 0.009006 0.127769]
+[INFO] [1795780571.753857950] [CLaserOdometry2D]: execution time (ms): 28.587903
+[INFO] [1795780571.754112502] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.007853 0.008177 0.113740]
+[INFO] [1795780571.754157950] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.007853 0.008177 0.113740]
+[INFO] [1795780571.775719238] [CLaserOdometry2D]: execution time (ms): 21.507833
+[INFO] [1795780571.776034458] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.008814 0.008344 0.125680]
+[INFO] [1795780571.776112218] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.008814 0.008344 0.125680]
+[INFO] [1795780571.815578351] [CLaserOdometry2D]: execution time (ms): 39.408155
+[INFO] [1795780571.817991289] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.008518 0.008809 0.116250]
+[INFO] [1795780571.818228571] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.008518 0.008809 0.116250]
+[INFO] [1795780571.848362773] [CLaserOdometry2D]: execution time (ms): 30.042548
+[INFO] [1795780571.851018482] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.011408 0.010102 0.127696]
+[INFO] [1795780571.851197760] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.011408 0.010102 0.127696]
+[INFO] [1795780571.880992510] [CLaserOdometry2D]: execution time (ms): 29.744182
+[INFO] [1795780571.881325382] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.011607 0.010433 0.123051]
+[INFO] [1795780571.881379556] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.011607 0.010433 0.123051]
+[INFO] [1795780571.897172881] [CLaserOdometry2D]: execution time (ms): 15.735536
+[INFO] [1795780571.897732190] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.011465 0.010510 0.126705]
+[INFO] [1795780571.897815771] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.011465 0.010510 0.126705]
+[INFO] [1795780571.940002725] [CLaserOdometry2D]: execution time (ms): 34.031748
+[INFO] [1795780571.940186962] [CLaserOdometry2D]: RF2O match metrics: min_support=7 min_angular_sectors=6 max_scaled_condition=1.63626e+06 residual_rms=0.000854386
+[INFO] [1795780571.942397962] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.011722 0.010245 0.130657]
+[INFO] [1795780571.942513624] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.011722 0.010245 0.130657]
+[INFO] [1795780571.955309494] [CLaserOdometry2D]: execution time (ms): 11.327457
+[INFO] [1795780571.955585828] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.011717 0.010565 0.123691]
+[INFO] [1795780571.955677051] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.011717 0.010565 0.123691]
+[INFO] [1795780571.972110031] [CLaserOdometry2D]: execution time (ms): 16.374808
+[INFO] [1795780571.972539664] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.011288 0.009939 0.117771]
+[INFO] [1795780571.972973534] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.011288 0.009939 0.117771]
+[INFO] [1795780571.993827920] [CLaserOdometry2D]: execution time (ms): 20.424963
+[INFO] [1795780571.994104737] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.012487 0.010628 0.123840]
+[INFO] [1795780571.994249114] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.012487 0.010628 0.123840]
+[INFO] [1795780572.009712324] [CLaserOdometry2D]: execution time (ms): 13.688494
+[INFO] [1795780572.009927042] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.013516 0.010576 0.129880]
+[INFO] [1795780572.009956822] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.013516 0.010576 0.129880]
+[INFO] [1795780572.034432282] [CLaserOdometry2D]: execution time (ms): 24.435775
+[INFO] [1795780572.034743521] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.011085 0.009173 0.120539]
+[INFO] [1795780572.034816634] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.011085 0.009173 0.120539]
+[INFO] [1795780572.053481473] [CLaserOdometry2D]: execution time (ms): 17.362556
+[INFO] [1795780572.053664252] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.014789 0.013205 0.131298]
+[INFO] [1795780572.053695528] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.014789 0.013205 0.131298]
+[INFO] [1795780572.068479502] [CLaserOdometry2D]: execution time (ms): 14.740283
+[INFO] [1795780572.069457379] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.012298 0.010820 0.122770]
+[INFO] [1795780572.069646754] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.012298 0.010820 0.122770]
+[INFO] [1795780572.087922131] [CLaserOdometry2D]: execution time (ms): 18.150263
+[INFO] [1795780572.088114624] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.013859 0.011664 0.132669]
+[INFO] [1795780572.088226826] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.013859 0.011664 0.132669]
+[INFO] [1795780572.099804789] [CLaserOdometry2D]: execution time (ms): 11.525188
+[INFO] [1795780572.100024254] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.012098 0.010950 0.121503]
+[INFO] [1795780572.100056750] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.012098 0.010950 0.121503]
+[INFO] [1795780572.107268129] [CLaserOdometry2D]: execution time (ms): 7.174317
+[INFO] [1795780572.107486371] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.012701 0.011171 0.133181]
+[INFO] [1795780572.107539382] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.012701 0.011171 0.133181]
+[INFO] [1795780572.117684155] [CLaserOdometry2D]: execution time (ms): 10.097628
+[INFO] [1795780572.117921002] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.013358 0.011769 0.139491]
+[INFO] [1795780572.117983243] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.013358 0.011769 0.139491]
+[INFO] [1795780572.128704053] [CLaserOdometry2D]: execution time (ms): 10.641013
+[INFO] [1795780572.128920386] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.011288 0.010603 0.130942]
+[INFO] [1795780572.128960022] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.011288 0.010603 0.130942]
+[INFO] [1795780572.136307038] [CLaserOdometry2D]: execution time (ms): 7.300141
+[INFO] [1795780572.136528314] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.014698 0.013386 0.141289]
+[INFO] [1795780572.136571415] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.014698 0.013386 0.141289]
+[INFO] [1795780572.149511949] [CLaserOdometry2D]: execution time (ms): 12.120724
+[INFO] [1795780572.149776554] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.016797 0.015190 0.149539]
+[INFO] [1795780572.149801349] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.016797 0.015190 0.149539]
+[INFO] [1795780572.159199826] [CLaserOdometry2D]: execution time (ms): 9.362178
+[INFO] [1795780572.159401845] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.015015 0.012902 0.144668]
+[INFO] [1795780572.159453172] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.015015 0.012902 0.144668]
+[INFO] [1795780572.166316970] [CLaserOdometry2D]: execution time (ms): 6.808395
+[INFO] [1795780572.166539521] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.014969 0.013785 0.139048]
+[INFO] [1795780572.166577040] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.014969 0.013785 0.139048]
+[INFO] [1795780572.176466564] [CLaserOdometry2D]: execution time (ms): 9.128753
+[INFO] [1795780572.176749811] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.015212 0.013984 0.141148]
+[INFO] [1795780572.176805423] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.015212 0.013984 0.141148]
+[INFO] [1795780572.192445211] [CLaserOdometry2D]: execution time (ms): 13.248798
+[INFO] [1795780572.192841770] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.015100 0.014027 0.133848]
+[INFO] [1795780572.192942023] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.015100 0.014027 0.133848]
+[INFO] [1795780572.212215852] [CLaserOdometry2D]: execution time (ms): 19.215069
+[INFO] [1795780572.212748048] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.015866 0.014508 0.126952]
+[INFO] [1795780572.217063673] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.015866 0.014508 0.126952]
+[INFO] [1795780572.231207880] [CLaserOdometry2D]: execution time (ms): 14.026141
+[INFO] [1795780572.231512855] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.015729 0.014775 0.121996]
+[INFO] [1795780572.231608179] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.015729 0.014775 0.121996]
+[INFO] [1795780572.241217273] [CLaserOdometry2D]: execution time (ms): 9.515826
+[INFO] [1795780572.241471091] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.018594 0.017515 0.137617]
+[INFO] [1795780572.241521895] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.018594 0.017515 0.137617]
+[INFO] [1795780572.250185372] [CLaserOdometry2D]: execution time (ms): 8.601917
+[INFO] [1795780572.250415593] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.017491 0.016258 0.130985]
+[INFO] [1795780572.250481033] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.017491 0.016258 0.130985]
+[INFO] [1795780572.260335686] [CLaserOdometry2D]: execution time (ms): 9.796540
+[INFO] [1795780572.260631108] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.017733 0.015820 0.126577]
+[INFO] [1795780572.260686238] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.017733 0.015820 0.126577]
+[INFO] [1795780572.269947887] [CLaserOdometry2D]: execution time (ms): 9.205014
+[INFO] [1795780572.270213895] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.017402 0.016479 0.121273]
+[INFO] [1795780572.270255524] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.017402 0.016479 0.121273]
+[INFO] [1795780572.285582496] [CLaserOdometry2D]: execution time (ms): 15.268745
+[INFO] [1795780572.285959860] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.017575 0.016878 0.115913]
+[INFO] [1795780572.286052561] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.017575 0.016878 0.115913]
+[INFO] [1795780572.299964571] [CLaserOdometry2D]: execution time (ms): 13.831998
+[INFO] [1795780572.300178421] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.017113 0.017066 0.115568]
+[INFO] [1795780572.300233765] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.017113 0.017066 0.115568]
+[INFO] [1795780572.309102743] [CLaserOdometry2D]: execution time (ms): 8.816058
+[INFO] [1795780572.309408214] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.017588 0.017218 0.121830]
+[INFO] [1795780572.309706257] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.017588 0.017218 0.121830]
+[WARN] [1795780572.310604383] [CLaserOdometry2D]: Rejecting RF2O scan match because its normal system or residual is invalid.
+[INFO] [1795780572.322864487] [CLaserOdometry2D]: execution time (ms): 10.533223
+[INFO] [1795780572.323213814] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.017197 0.016633 0.128804]
+[INFO] [1795780572.323303182] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.017197 0.016633 0.128804]
+[INFO] [1795780572.330745183] [CLaserOdometry2D]: execution time (ms): 7.380671
+[INFO] [1795780572.330923807] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.016680 0.016176 0.124913]
+[INFO] [1795780572.330967895] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.016680 0.016176 0.124913]
+[INFO] [1795780572.339751823] [CLaserOdometry2D]: execution time (ms): 8.695668
+[INFO] [1795780572.339966082] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.019177 0.016625 0.124223]
+[INFO] [1795780572.339999586] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.019177 0.016625 0.124223]
+[INFO] [1795780572.351857833] [CLaserOdometry2D]: execution time (ms): 10.901888
+[INFO] [1795780572.352298969] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.019350 0.017131 0.118497]
+[INFO] [1795780572.352368827] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.019350 0.017131 0.118497]
+[INFO] [1795780572.365085182] [CLaserOdometry2D]: execution time (ms): 12.646671
+[INFO] [1795780572.365355974] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.019096 0.017003 0.113814]
+[INFO] [1795780572.365408407] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.019096 0.017003 0.113814]
+[INFO] [1795780572.381900079] [CLaserOdometry2D]: execution time (ms): 14.969957
+[INFO] [1795780572.382161401] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.019157 0.017324 0.108279]
+[INFO] [1795780572.382222315] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.019157 0.017324 0.108279]
+[INFO] [1795780572.390418665] [CLaserOdometry2D]: execution time (ms): 8.146386
+[INFO] [1795780572.390789880] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.021729 0.020145 0.120885]
+[INFO] [1795780572.390833022] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.021729 0.020145 0.120885]
+[INFO] [1795780572.398724618] [CLaserOdometry2D]: execution time (ms): 7.855595
+[INFO] [1795780572.398888414] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.021324 0.019691 0.111254]
+[INFO] [1795780572.398926931] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.021324 0.019691 0.111254]
+[INFO] [1795780572.405769340] [CLaserOdometry2D]: execution time (ms): 6.733162
+[INFO] [1795780572.406043949] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.020432 0.019567 0.104045]
+[INFO] [1795780572.406110621] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.020432 0.019567 0.104045]
+[INFO] [1795780572.415453536] [CLaserOdometry2D]: execution time (ms): 9.287279
+[INFO] [1795780572.415991300] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.022359 0.021209 0.115819]
+[INFO] [1795780572.416081823] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.022359 0.021209 0.115819]
+[INFO] [1795780572.425357886] [CLaserOdometry2D]: execution time (ms): 9.224529
+[INFO] [1795780572.425599530] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.021981 0.020468 0.107722]
+[INFO] [1795780572.425639031] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.021981 0.020468 0.107722]
+[INFO] [1795780572.434615161] [CLaserOdometry2D]: execution time (ms): 8.924127
+[INFO] [1795780572.434861842] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.021928 0.021458 0.102340]
+[INFO] [1795780572.434945439] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.021928 0.021458 0.102340]
+[INFO] [1795780572.443764662] [CLaserOdometry2D]: execution time (ms): 8.769288
+[INFO] [1795780572.444032617] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.022037 0.021438 0.097058]
+[INFO] [1795780572.444097905] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.022037 0.021438 0.097058]
+[INFO] [1795780572.461244663] [CLaserOdometry2D]: execution time (ms): 17.094520
+[INFO] [1795780572.461524265] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.021617 0.021535 0.095913]
+[INFO] [1795780572.461577402] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.021617 0.021535 0.095913]
+[INFO] [1795780572.477983322] [CLaserOdometry2D]: execution time (ms): 16.364868
+[INFO] [1795780572.478284280] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.022022 0.020635 0.102819]
+[INFO] [1795780572.479120505] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.022022 0.020635 0.102819]
+[INFO] [1795780572.489185881] [CLaserOdometry2D]: execution time (ms): 9.986959
+[INFO] [1795780572.489735610] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.022405 0.021039 0.107425]
+[INFO] [1795780572.489861357] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.022405 0.021039 0.107425]
+[INFO] [1795780572.500065137] [CLaserOdometry2D]: execution time (ms): 10.133696
+[INFO] [1795780572.500611912] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.022812 0.022345 0.094529]
+[INFO] [1795780572.500667108] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.022812 0.022345 0.094529]
+[INFO] [1795780572.509468927] [CLaserOdometry2D]: execution time (ms): 8.730394
+[INFO] [1795780572.509742276] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.022357 0.020724 0.100244]
+[INFO] [1795780572.509791052] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.022357 0.020724 0.100244]
+[INFO] [1795780572.527265173] [CLaserOdometry2D]: execution time (ms): 17.422382
+[INFO] [1795780572.527496375] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.023086 0.022151 0.090178]
+[INFO] [1795780572.527550410] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.023086 0.022151 0.090178]
+[INFO] [1795780572.535636742] [CLaserOdometry2D]: execution time (ms): 7.971479
+[INFO] [1795780572.536025049] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.024124 0.022375 0.097412]
+[INFO] [1795780572.536214708] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.024124 0.022375 0.097412]
+[INFO] [1795780572.547346565] [CLaserOdometry2D]: execution time (ms): 11.084513
+[INFO] [1795780572.547664240] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.021909 0.019313 0.092153]
+[INFO] [1795780572.547755291] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.021909 0.019313 0.092153]
+[INFO] [1795780572.554539131] [CLaserOdometry2D]: execution time (ms): 6.715163
+[INFO] [1795780572.554732741] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.021403 0.019637 0.087639]
+[INFO] [1795780572.554761854] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.021403 0.019637 0.087639]
+[INFO] [1795780572.564475747] [CLaserOdometry2D]: execution time (ms): 9.676444
+[INFO] [1795780572.564669889] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.025204 0.021658 0.100083]
+[INFO] [1795780572.564696886] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.025204 0.021658 0.100083]
+[INFO] [1795780572.572848031] [CLaserOdometry2D]: execution time (ms): 7.871916
+[INFO] [1795780572.573064775] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.021790 0.019096 0.096316]
+[INFO] [1795780572.573098706] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.021790 0.019096 0.096316]
+[INFO] [1795780572.585624986] [CLaserOdometry2D]: execution time (ms): 12.456462
+[INFO] [1795780572.585785703] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.022199 0.019683 0.087366]
+[INFO] [1795780572.585849866] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.022199 0.019683 0.087366]
+[INFO] [1795780572.600152928] [CLaserOdometry2D]: execution time (ms): 14.246315
+[INFO] [1795780572.600330482] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.022010 0.018924 0.100906]
+[INFO] [1795780572.600361503] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.022010 0.018924 0.100906]
+[INFO] [1795780572.614190678] [CLaserOdometry2D]: execution time (ms): 13.791473
+[INFO] [1795780572.614900530] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.022659 0.020722 0.092642]
+[INFO] [1795780572.615057939] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.022659 0.020722 0.092642]
+[INFO] [1795780572.628163414] [CLaserOdometry2D]: execution time (ms): 13.032238
+[INFO] [1795780572.628391073] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.023877 0.020940 0.105933]
+[INFO] [1795780572.628433735] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.023877 0.020940 0.105933]
+[INFO] [1795780572.636498127] [CLaserOdometry2D]: execution time (ms): 8.020960
+[INFO] [1795780572.636674273] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.022724 0.020039 0.093809]
+[INFO] [1795780572.636703045] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.022724 0.020039 0.093809]
+[INFO] [1795780572.648137838] [CLaserOdometry2D]: execution time (ms): 11.394627
+[INFO] [1795780572.648390034] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.022700 0.020692 0.088988]
+[INFO] [1795780572.648471672] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.022700 0.020692 0.088988]
+[INFO] [1795780572.662734683] [CLaserOdometry2D]: execution time (ms): 14.215621
+[INFO] [1795780572.662900170] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.020723 0.018596 0.095048]
+[INFO] [1795780572.662951118] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.020723 0.018596 0.095048]
+[INFO] [1795780572.675357865] [CLaserOdometry2D]: execution time (ms): 12.367985
+[INFO] [1795780572.675592678] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.019809 0.018238 0.088185]
+[INFO] [1795780572.675641401] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.019809 0.018238 0.088185]
+[INFO] [1795780572.687191004] [CLaserOdometry2D]: execution time (ms): 11.509385
+[INFO] [1795780572.687430479] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.019839 0.018420 0.081152]
+[INFO] [1795780572.687466138] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.019839 0.018420 0.081152]
+[INFO] [1795780572.694434783] [CLaserOdometry2D]: execution time (ms): 6.910198
+[INFO] [1795780572.694614331] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.019786 0.019062 0.075458]
+[INFO] [1795780572.694642588] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.019786 0.019062 0.075458]
+[INFO] [1795780572.710674964] [CLaserOdometry2D]: execution time (ms): 15.995759
+[INFO] [1795780572.710884377] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.020219 0.019114 0.069670]
+[INFO] [1795780572.710940074] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.020219 0.019114 0.069670]
+[INFO] [1795780572.729425107] [CLaserOdometry2D]: execution time (ms): 18.437820
+[INFO] [1795780572.729624044] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.020821 0.018952 0.066995]
+[INFO] [1795780572.729662224] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.020821 0.018952 0.066995]
+[INFO] [1795780572.745713119] [CLaserOdometry2D]: execution time (ms): 15.981424
+[INFO] [1795780572.746003976] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.019695 0.018633 0.068333]
+[INFO] [1795780572.746108619] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.019695 0.018633 0.068333]
+[INFO] [1795780572.755527057] [CLaserOdometry2D]: execution time (ms): 9.374141
+[INFO] [1795780572.755730995] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.019811 0.018561 0.069915]
+[INFO] [1795780572.755755196] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.019811 0.018561 0.069915]
+[INFO] [1795780572.766429087] [CLaserOdometry2D]: execution time (ms): 10.633632
+[INFO] [1795780572.766641968] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.019248 0.018162 0.071497]
+[INFO] [1795780572.766699082] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.019248 0.018162 0.071497]
+[INFO] [1795780572.775976458] [CLaserOdometry2D]: execution time (ms): 8.230373
+[INFO] [1795780572.776280394] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.020044 0.018569 0.074467]
+[INFO] [1795780572.776326456] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.020044 0.018569 0.074467]
+[INFO] [1795780572.788366875] [CLaserOdometry2D]: execution time (ms): 11.870767
+[INFO] [1795780572.788601036] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.021197 0.018995 0.070813]
+[INFO] [1795780572.788655384] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.021197 0.018995 0.070813]
+[INFO] [1795780572.802392844] [CLaserOdometry2D]: execution time (ms): 13.690915
+[INFO] [1795780572.803066333] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.016408 0.016109 0.063882]
+[INFO] [1795780572.803118874] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.016408 0.016109 0.063882]
+[INFO] [1795780572.812012121] [CLaserOdometry2D]: execution time (ms): 8.854302
+[INFO] [1795780572.812258135] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.017034 0.017097 0.058657]
+[INFO] [1795780572.812307841] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.017034 0.017097 0.058657]
+[INFO] [1795780572.823341026] [CLaserOdometry2D]: execution time (ms): 10.979423
+[INFO] [1795780572.823574050] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.016881 0.015900 0.066857]
+[INFO] [1795780572.823630303] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.016881 0.015900 0.066857]
+[INFO] [1795780572.841469231] [CLaserOdometry2D]: execution time (ms): 17.789517
+[INFO] [1795780572.841942979] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.017788 0.017160 0.059340]
+[INFO] [1795780572.841993342] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.017788 0.017160 0.059340]
+[INFO] [1795780572.849357879] [CLaserOdometry2D]: execution time (ms): 7.186753
+[INFO] [1795780572.849550316] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.016901 0.015748 0.067853]
+[INFO] [1795780572.849579190] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.016901 0.015748 0.067853]
+[INFO] [1795780572.860833191] [CLaserOdometry2D]: execution time (ms): 11.199933
+[INFO] [1795780572.861103681] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.017288 0.016746 0.058442]
+[INFO] [1795780572.861205056] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.017288 0.016746 0.058442]
+[INFO] [1795780572.873371609] [CLaserOdometry2D]: execution time (ms): 12.106399
+[INFO] [1795780572.873990465] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.016370 0.014641 0.059534]
+[INFO] [1795780572.874082160] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.016370 0.014641 0.059534]
+[INFO] [1795780572.887030786] [CLaserOdometry2D]: execution time (ms): 12.885046
+[INFO] [1795780572.887235950] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.014159 0.013355 0.050617]
+[INFO] [1795780572.887266541] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.014159 0.013355 0.050617]
+[INFO] [1795780572.899567646] [CLaserOdometry2D]: execution time (ms): 12.264843
+[INFO] [1795780572.899740915] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.014549 0.013235 0.043798]
+[INFO] [1795780572.899770071] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.014549 0.013235 0.043798]
+[INFO] [1795780572.922473638] [CLaserOdometry2D]: execution time (ms): 22.663273
+[INFO] [1795780572.922979389] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.014308 0.012729 0.056194]
+[INFO] [1795780572.923058724] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.014308 0.012729 0.056194]
+[INFO] [1795780572.933782722] [CLaserOdometry2D]: execution time (ms): 10.670453
+[INFO] [1795780572.934107007] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.014687 0.013286 0.046847]
+[INFO] [1795780572.934182588] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.014687 0.013286 0.046847]
+[INFO] [1795780572.945550342] [CLaserOdometry2D]: execution time (ms): 11.310055
+[INFO] [1795780572.945757316] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.014614 0.013713 0.041420]
+[INFO] [1795780572.945791664] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.014614 0.013713 0.041420]
+[INFO] [1795780572.967225855] [CLaserOdometry2D]: execution time (ms): 21.384107
+[INFO] [1795780572.967427730] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.015128 0.013762 0.036105]
+[INFO] [1795780572.967461388] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.015128 0.013762 0.036105]
+[INFO] [1795780573.001860678] [CLaserOdometry2D]: execution time (ms): 28.548517
+[INFO] [1795780573.002072587] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.015802 0.013395 0.029600]
+[INFO] [1795780573.002101172] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.015802 0.013395 0.029600]
+[INFO] [1795780573.012356612] [CLaserOdometry2D]: execution time (ms): 10.207597
+[INFO] [1795780573.012847482] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.014891 0.013042 0.043012]
+[INFO] [1795780573.012932437] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.014891 0.013042 0.043012]
+[INFO] [1795780573.036858937] [CLaserOdometry2D]: execution time (ms): 23.871611
+[INFO] [1795780573.037145684] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.014409 0.012581 0.034512]
+[INFO] [1795780573.037292334] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.014409 0.012581 0.034512]
+[INFO] [1795780573.050794262] [CLaserOdometry2D]: execution time (ms): 13.402397
+[INFO] [1795780573.052333647] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.014561 0.013423 0.026069]
+[INFO] [1795780573.052426363] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.014561 0.013423 0.026069]
+[INFO] [1795780573.072050382] [CLaserOdometry2D]: execution time (ms): 19.572966
+[INFO] [1795780573.072304710] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.013212 0.011166 0.036300]
+[INFO] [1795780573.072345387] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.013212 0.011166 0.036300]
+[INFO] [1795780573.082862478] [CLaserOdometry2D]: execution time (ms): 10.472020
+[INFO] [1795780573.083121987] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.012468 0.010958 0.025936]
+[INFO] [1795780573.083181915] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.012468 0.010958 0.025936]
+[INFO] [1795780573.098322278] [CLaserOdometry2D]: execution time (ms): 14.060807
+[INFO] [1795780573.098661745] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.011007 0.009406 0.035404]
+[INFO] [1795780573.098722703] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.011007 0.009406 0.035404]
+[INFO] [1795780573.111970177] [CLaserOdometry2D]: execution time (ms): 13.194386
+[INFO] [1795780573.112215209] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.010843 0.009305 0.028154]
+[INFO] [1795780573.114544879] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.010843 0.009305 0.028154]
+[INFO] [1795780573.135676065] [CLaserOdometry2D]: execution time (ms): 20.965548
+[INFO] [1795780573.135889726] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.010861 0.009027 0.021557]
+[INFO] [1795780573.135943026] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.010861 0.009027 0.021557]
+[INFO] [1795780573.148074919] [CLaserOdometry2D]: execution time (ms): 12.084134
+[INFO] [1795780573.148348403] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.011431 0.009556 0.016390]
+[INFO] [1795780573.148420943] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.011431 0.009556 0.016390]
+[INFO] [1795780573.159440006] [CLaserOdometry2D]: execution time (ms): 10.918173
+[INFO] [1795780573.159692025] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.011822 0.009770 0.020203]
+[INFO] [1795780573.159744441] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.011822 0.009770 0.020203]
+[INFO] [1795780573.172187990] [CLaserOdometry2D]: execution time (ms): 12.391392
+[INFO] [1795780573.172458945] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.011833 0.009671 0.025440]
+[INFO] [1795780573.172588356] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.011833 0.009671 0.025440]
+[INFO] [1795780573.181391812] [CLaserOdometry2D]: execution time (ms): 8.751216
+[INFO] [1795780573.181604243] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.012011 0.009925 0.031645]
+[INFO] [1795780573.181637569] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.012011 0.009925 0.031645]
+[INFO] [1795780573.192130963] [CLaserOdometry2D]: execution time (ms): 10.446916
+[INFO] [1795780573.192490519] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.011435 0.009670 0.018680]
+[INFO] [1795780573.192549368] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.011435 0.009670 0.018680]
+[INFO] [1795780573.206369805] [CLaserOdometry2D]: execution time (ms): 13.759507
+[INFO] [1795780573.206650907] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.011424 0.009633 0.031608]
+[INFO] [1795780573.206715270] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.011424 0.009633 0.031608]
+[INFO] [1795780573.223489414] [CLaserOdometry2D]: execution time (ms): 16.709878
+[INFO] [1795780573.223781758] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.010486 0.009064 0.024243]
+[INFO] [1795780573.223834406] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.010486 0.009064 0.024243]
+[INFO] [1795780573.246055240] [CLaserOdometry2D]: execution time (ms): 22.165329
+[INFO] [1795780573.247687332] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.010404 0.008475 0.016935]
+[INFO] [1795780573.247820647] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.010404 0.008475 0.016935]
+[INFO] [1795780573.261703551] [CLaserOdometry2D]: execution time (ms): 12.922451
+[INFO] [1795780573.262050428] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.009805 0.008719 0.009410]
+[INFO] [1795780573.262106699] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.009805 0.008719 0.009410]
+[INFO] [1795780573.287728816] [CLaserOdometry2D]: execution time (ms): 25.570102
+[INFO] [1795780573.290020837] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.010138 0.009084 0.018539]
+[INFO] [1795780573.290145581] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.010138 0.009084 0.018539]
+[INFO] [1795780573.302333094] [CLaserOdometry2D]: execution time (ms): 12.130162
+[INFO] [1795780573.302893015] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.012502 0.010013 0.026875]
+[INFO] [1795780573.302932882] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.012502 0.010013 0.026875]
+[INFO] [1795780573.310665714] [CLaserOdometry2D]: execution time (ms): 7.676698
+[INFO] [1795780573.311348112] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.010471 0.008999 0.012045]
+[INFO] [1795780573.311669493] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.010471 0.008999 0.012045]
+[INFO] [1795780573.323032270] [CLaserOdometry2D]: execution time (ms): 11.297058
+[INFO] [1795780573.323327895] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.010605 0.008802 0.025791]
+[INFO] [1795780573.323371683] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.010605 0.008802 0.025791]
+[INFO] [1795780573.335652572] [CLaserOdometry2D]: execution time (ms): 12.198901
+[INFO] [1795780573.335858808] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.010644 0.008532 0.010552]
+[INFO] [1795780573.335895963] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.010644 0.008532 0.010552]
+[INFO] [1795780573.345586003] [CLaserOdometry2D]: execution time (ms): 9.629721
+[INFO] [1795780573.345798588] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.011037 0.008886 0.022179]
+[INFO] [1795780573.345842080] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.011037 0.008886 0.022179]
+[INFO] [1795780573.361424262] [CLaserOdometry2D]: execution time (ms): 15.539316
+[INFO] [1795780573.361711288] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.012204 0.008883 0.012077]
+[INFO] [1795780573.361838102] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.012204 0.008883 0.012077]
+[INFO] [1795780573.374273675] [CLaserOdometry2D]: execution time (ms): 12.377039
+[INFO] [1795780573.374614674] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.011791 0.009515 0.023942]
+[INFO] [1795780573.374692750] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.011791 0.009515 0.023942]
+[INFO] [1795780573.389440749] [CLaserOdometry2D]: execution time (ms): 14.695566
+[INFO] [1795780573.389705840] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.011533 0.008801 0.029873]
+[INFO] [1795780573.389752277] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.011533 0.008801 0.029873]
+[INFO] [1795780573.402366595] [CLaserOdometry2D]: execution time (ms): 12.551155
+[INFO] [1795780573.402601273] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.012022 0.009634 0.034387]
+[INFO] [1795780573.402657834] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.012022 0.009634 0.034387]
+[INFO] [1795780573.412744322] [CLaserOdometry2D]: execution time (ms): 10.041085
+[INFO] [1795780573.413798395] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.011980 0.009057 0.038602]
+[INFO] [1795780573.413854050] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.011980 0.009057 0.038602]
+[INFO] [1795780573.430421624] [CLaserOdometry2D]: execution time (ms): 16.520145
+[INFO] [1795780573.430623797] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.008919 0.006378 0.036088]
+[INFO] [1795780573.430655203] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.008919 0.006378 0.036088]
+[INFO] [1795780573.447858138] [CLaserOdometry2D]: execution time (ms): 17.166028
+[INFO] [1795780573.448119642] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.009959 0.007931 0.027940]
+[INFO] [1795780573.448187451] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.009959 0.007931 0.027940]
+[INFO] [1795780573.462420094] [CLaserOdometry2D]: execution time (ms): 13.283877
+[INFO] [1795780573.462659822] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.010614 0.008283 0.040840]
+[INFO] [1795780573.462704312] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.010614 0.008283 0.040840]
+[INFO] [1795780573.481433929] [CLaserOdometry2D]: execution time (ms): 18.683155
+[INFO] [1795780573.481679282] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.009563 0.007049 0.030148]
+[INFO] [1795780573.481843894] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.009563 0.007049 0.030148]
+[INFO] [1795780573.520194713] [CLaserOdometry2D]: execution time (ms): 36.095553
+[INFO] [1795780573.520438686] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.011586 0.008653 0.038598]
+[INFO] [1795780573.520475428] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.011586 0.008653 0.038598]
+[INFO] [1795780573.539602263] [CLaserOdometry2D]: execution time (ms): 19.083734
+[INFO] [1795780573.539819770] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.010619 0.008667 0.030486]
+[INFO] [1795780573.539851351] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.010619 0.008667 0.030486]
+[INFO] [1795780573.551061006] [CLaserOdometry2D]: execution time (ms): 11.022387
+[INFO] [1795780573.551257303] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.010361 0.008526 0.025690]
+[INFO] [1795780573.551298685] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.010361 0.008526 0.025690]
+[INFO] [1795780573.562069482] [CLaserOdometry2D]: execution time (ms): 10.735375
+[INFO] [1795780573.562309326] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.010426 0.009044 0.020363]
+[INFO] [1795780573.562382557] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.010426 0.009044 0.020363]
+[INFO] [1795780573.576097416] [CLaserOdometry2D]: execution time (ms): 13.666167
+[INFO] [1795780573.576500413] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.010769 0.009295 0.016023]
+[INFO] [1795780573.576598621] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.010769 0.009295 0.016023]
+[INFO] [1795780573.592980984] [CLaserOdometry2D]: execution time (ms): 16.330034
+[INFO] [1795780573.593263908] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.010265 0.009214 0.013155]
+[INFO] [1795780573.593328407] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.010265 0.009214 0.013155]
+[INFO] [1795780573.609977625] [CLaserOdometry2D]: execution time (ms): 16.556894
+[INFO] [1795780573.610212489] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.010638 0.008693 0.009808]
+[INFO] [1795780573.610458980] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.010638 0.008693 0.009808]
+[INFO] [1795780573.620794087] [CLaserOdometry2D]: execution time (ms): 10.251801
+[INFO] [1795780573.621151174] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.011445 0.008741 0.008831]
+[INFO] [1795780573.621224486] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.011445 0.008741 0.008831]
+[INFO] [1795780573.632341782] [CLaserOdometry2D]: execution time (ms): 11.059453
+[INFO] [1795780573.632565782] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.010947 0.009377 0.005611]
+[INFO] [1795780573.632600937] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.010947 0.009377 0.005611]
+[INFO] [1795780573.646677023] [CLaserOdometry2D]: execution time (ms): 14.031801
+[INFO] [1795780573.646930872] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.010436 0.009318 -0.003550]
+[INFO] [1795780573.646985427] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.010436 0.009318 -0.003550]
+[INFO] [1795780573.663032681] [CLaserOdometry2D]: execution time (ms): 15.990834
+[INFO] [1795780573.663410513] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.010145 0.009919 0.007412]
+[INFO] [1795780573.663533629] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.010145 0.009919 0.007412]
+[INFO] [1795780573.683485931] [CLaserOdometry2D]: execution time (ms): 19.885346
+[INFO] [1795780573.683702444] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.010613 0.009727 0.012355]
+[INFO] [1795780573.683751419] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.010613 0.009727 0.012355]
+[INFO] [1795780573.692632876] [CLaserOdometry2D]: execution time (ms): 8.839706
+[INFO] [1795780573.693055859] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.010363 0.009664 -0.001247]
+[INFO] [1795780573.693166175] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.010363 0.009664 -0.001247]
+[INFO] [1795780573.705409180] [CLaserOdometry2D]: execution time (ms): 12.185736
+[INFO] [1795780573.705631748] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.010979 0.009591 0.011910]
+[INFO] [1795780573.705683467] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.010979 0.009591 0.011910]
+[INFO] [1795780573.722726686] [CLaserOdometry2D]: execution time (ms): 16.988387
+[INFO] [1795780573.723047831] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.010876 0.010558 0.003403]
+[INFO] [1795780573.723123267] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.010876 0.010558 0.003403]
+[INFO] [1795780573.757216593] [CLaserOdometry2D]: execution time (ms): 34.037777
+[INFO] [1795780573.757469221] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.011305 0.010757 0.008261]
+[INFO] [1795780573.757552896] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.011305 0.010757 0.008261]
+[INFO] [1795780573.772579662] [CLaserOdometry2D]: execution time (ms): 14.976777
+[INFO] [1795780573.772880314] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.011181 0.009661 0.013181]
+[INFO] [1795780573.772934579] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.011181 0.009661 0.013181]
+[INFO] [1795780573.787014458] [CLaserOdometry2D]: execution time (ms): 14.029408
+[INFO] [1795780573.787255041] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.011405 0.010134 0.018769]
+[INFO] [1795780573.787716407] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.011405 0.010134 0.018769]
+[INFO] [1795780573.803194653] [CLaserOdometry2D]: execution time (ms): 15.360666
+[INFO] [1795780573.803406287] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.010775 0.009796 0.022941]
+[INFO] [1795780573.803479378] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.010775 0.009796 0.022941]
+[INFO] [1795780573.822813876] [CLaserOdometry2D]: execution time (ms): 18.964883
+[INFO] [1795780573.823127879] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.010754 0.010151 0.026462]
+[INFO] [1795780573.823167591] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.010754 0.010151 0.026462]
+[INFO] [1795780573.854824478] [CLaserOdometry2D]: execution time (ms): 31.599336
+[INFO] [1795780573.855214745] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.011071 0.010099 0.033104]
+[INFO] [1795780573.855336336] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.011071 0.010099 0.033104]
+[INFO] [1795780573.871736393] [CLaserOdometry2D]: execution time (ms): 16.332217
+[INFO] [1795780573.871966466] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.012331 0.011419 0.020674]
+[INFO] [1795780573.872028603] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.012331 0.011419 0.020674]
+[INFO] [1795780573.886626842] [CLaserOdometry2D]: execution time (ms): 13.239583
+[INFO] [1795780573.886878804] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.012957 0.011427 0.029618]
+[INFO] [1795780573.887049547] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.012957 0.011427 0.029618]
+[INFO] [1795780573.921256590] [CLaserOdometry2D]: execution time (ms): 34.138482
+[INFO] [1795780573.921457684] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.012945 0.011173 0.034922]
+[INFO] [1795780573.921503057] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.012945 0.011173 0.034922]
+[INFO] [1795780573.945829000] [CLaserOdometry2D]: execution time (ms): 24.274274
+[INFO] [1795780573.946316537] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.013193 0.011328 0.023982]
+[INFO] [1795780573.946398244] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.013193 0.011328 0.023982]
+[INFO] [1795780573.966810727] [CLaserOdometry2D]: execution time (ms): 20.333031
+[INFO] [1795780573.967207652] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.016144 0.013073 0.030896]
+[INFO] [1795780573.967259916] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.016144 0.013073 0.030896]
+[INFO] [1795780573.995575768] [CLaserOdometry2D]: execution time (ms): 28.240228
+[INFO] [1795780573.995966526] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.012716 0.010300 0.027495]
+[INFO] [1795780573.996281164] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.012716 0.010300 0.027495]
+[INFO] [1795780574.026564026] [CLaserOdometry2D]: execution time (ms): 30.188203
+[INFO] [1795780574.026782996] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.012413 0.010495 0.019899]
+[INFO] [1795780574.026820073] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.012413 0.010495 0.019899]
+[INFO] [1795780574.059884290] [CLaserOdometry2D]: execution time (ms): 32.205920
+[INFO] [1795780574.060259450] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.012109 0.009613 0.030211]
+[INFO] [1795780574.060335085] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.012109 0.009613 0.030211]
+[INFO] [1795780574.075938103] [CLaserOdometry2D]: execution time (ms): 15.520518
+[INFO] [1795780574.076228615] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.010498 0.007951 0.024918]
+[INFO] [1795780574.076276678] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.010498 0.007951 0.024918]
+[INFO] [1795780574.100681347] [CLaserOdometry2D]: execution time (ms): 24.348709
+[INFO] [1795780574.100900299] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.010163 0.007936 0.017022]
+[INFO] [1795780574.101234416] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.010163 0.007936 0.017022]
+[INFO] [1795780574.113923503] [CLaserOdometry2D]: execution time (ms): 12.588432
+[INFO] [1795780574.114193619] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.010827 0.008554 0.012390]
+[INFO] [1795780574.114234399] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.010827 0.008554 0.012390]
+[INFO] [1795780574.124264926] [CLaserOdometry2D]: execution time (ms): 9.944926
+[INFO] [1795780574.124604487] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.009307 0.006578 0.018370]
+[INFO] [1795780574.124678187] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.009307 0.006578 0.018370]
+[INFO] [1795780574.148730091] [CLaserOdometry2D]: execution time (ms): 23.989240
+[INFO] [1795780574.148985440] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.009840 0.007850 0.011194]
+[INFO] [1795780574.149050435] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.009840 0.007850 0.011194]
+[INFO] [1795780574.160325365] [CLaserOdometry2D]: execution time (ms): 11.214885
+[INFO] [1795780574.160583956] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.007816 0.004827 0.016113]
+[INFO] [1795780574.160637975] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.007816 0.004827 0.016113]
+[INFO] [1795780574.171431622] [CLaserOdometry2D]: execution time (ms): 10.729002
+[INFO] [1795780574.171599155] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.007488 0.005502 0.005410]
+[INFO] [1795780574.171647558] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.007488 0.005502 0.005410]
+[INFO] [1795780574.182365250] [CLaserOdometry2D]: execution time (ms): 10.677989
+[INFO] [1795780574.182774308] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.008604 0.005716 0.000739]
+[INFO] [1795780574.182814902] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.008604 0.005716 0.000739]
+[INFO] [1795780574.198653794] [CLaserOdometry2D]: execution time (ms): 15.775293
+[INFO] [1795780574.199526131] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.007279 0.004943 0.009716]
+[INFO] [1795780574.199658674] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.007279 0.004943 0.009716]
+[INFO] [1795780574.215139857] [CLaserOdometry2D]: execution time (ms): 15.410083
+[INFO] [1795780574.215355466] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.007243 0.004974 0.003003]
+[INFO] [1795780574.215398942] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.007243 0.004974 0.003003]
+[INFO] [1795780574.230540120] [CLaserOdometry2D]: execution time (ms): 15.092608
+[INFO] [1795780574.230802664] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.007460 0.006194 -0.000290]
+[INFO] [1795780574.241559920] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.007460 0.006194 -0.000290]
+[INFO] [1795780574.279324800] [CLaserOdometry2D]: execution time (ms): 37.513669
+[INFO] [1795780574.279772749] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.006101 0.004369 0.008981]
+[INFO] [1795780574.279926909] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.006101 0.004369 0.008981]
+[INFO] [1795780574.295677027] [CLaserOdometry2D]: execution time (ms): 15.682980
+[INFO] [1795780574.296020324] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.006152 0.004228 0.008493]
+[INFO] [1795780574.296107452] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.006152 0.004228 0.008493]
+[INFO] [1795780574.307710544] [CLaserOdometry2D]: execution time (ms): 11.544893
+[INFO] [1795780574.307967609] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.006636 0.004893 0.010885]
+[INFO] [1795780574.308021165] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.006636 0.004893 0.010885]
+[INFO] [1795780574.317088130] [CLaserOdometry2D]: execution time (ms): 9.012134
+[INFO] [1795780574.317428408] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.006652 0.004575 0.011976]
+[INFO] [1795780574.317992929] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.006652 0.004575 0.011976]
+[INFO] [1795780574.328680010] [CLaserOdometry2D]: execution time (ms): 10.560390
+[INFO] [1795780574.329015946] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.006326 0.004348 0.008422]
+[INFO] [1795780574.329099335] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.006326 0.004348 0.008422]
+[INFO] [1795780574.351699115] [CLaserOdometry2D]: execution time (ms): 22.530560
+[INFO] [1795780574.351962001] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.006462 0.004220 0.002027]
+[INFO] [1795780574.352027246] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.006462 0.004220 0.002027]
+[INFO] [1795780574.365214546] [CLaserOdometry2D]: execution time (ms): 13.103146
+[INFO] [1795780574.365433847] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.006124 0.004571 -0.004283]
+[INFO] [1795780574.365490594] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.006124 0.004571 -0.004283]
+[INFO] [1795780574.378015802] [CLaserOdometry2D]: execution time (ms): 12.470036
+[INFO] [1795780574.378236394] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.009268 0.005981 -0.000882]
+[INFO] [1795780574.378278301] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.009268 0.005981 -0.000882]
+[INFO] [1795780574.386792765] [CLaserOdometry2D]: execution time (ms): 8.466301
+[INFO] [1795780574.386979285] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.009202 0.005629 -0.003466]
+[INFO] [1795780574.387008818] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.009202 0.005629 -0.003466]
+[INFO] [1795780574.393000939] [CLaserOdometry2D]: execution time (ms): 5.951684
+[INFO] [1795780574.393207889] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.009104 0.006023 -0.005907]
+[INFO] [1795780574.393238585] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.009104 0.006023 -0.005907]
+[INFO] [1795780574.408811004] [CLaserOdometry2D]: execution time (ms): 15.526413
+[INFO] [1795780574.410956158] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.009302 0.005868 -0.010178]
+[INFO] [1795780574.411054274] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.009302 0.005868 -0.010178]
+[INFO] [1795780574.422153994] [CLaserOdometry2D]: execution time (ms): 10.959705
+[INFO] [1795780574.422351125] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.009935 0.006375 -0.010950]
+[INFO] [1795780574.422382783] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.009935 0.006375 -0.010950]
+[INFO] [1795780574.440465288] [CLaserOdometry2D]: execution time (ms): 18.044954
+[INFO] [1795780574.440857148] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.008177 0.006319 -0.020475]
+[INFO] [1795780574.440903489] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.008177 0.006319 -0.020475]
+[INFO] [1795780574.459125025] [CLaserOdometry2D]: execution time (ms): 18.117849
+[INFO] [1795780574.459450972] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.007317 0.005531 -0.015330]
+[INFO] [1795780574.459517705] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.007317 0.005531 -0.015330]
+[INFO] [1795780574.472160585] [CLaserOdometry2D]: execution time (ms): 12.580464
+[INFO] [1795780574.472375664] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.006718 0.005635 -0.007909]
+[INFO] [1795780574.472401293] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.006718 0.005635 -0.007909]
+[INFO] [1795780574.481691923] [CLaserOdometry2D]: execution time (ms): 9.247093
+[INFO] [1795780574.481952021] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.006885 0.005325 -0.003316]
+[INFO] [1795780574.482011491] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.006885 0.005325 -0.003316]
+[INFO] [1795780574.499554020] [CLaserOdometry2D]: execution time (ms): 17.483699
+[INFO] [1795780574.499764141] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.006523 0.005035 0.004811]
+[INFO] [1795780574.499804008] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.006523 0.005035 0.004811]
+[INFO] [1795780574.523887047] [CLaserOdometry2D]: execution time (ms): 24.032965
+[INFO] [1795780574.525337785] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.008668 0.007012 0.001499]
+[INFO] [1795780574.525521938] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.008668 0.007012 0.001499]
+[INFO] [1795780574.533022620] [CLaserOdometry2D]: execution time (ms): 7.448712
+[INFO] [1795780574.534378304] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.008953 0.006755 0.006826]
+[INFO] [1795780574.534411029] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.008953 0.006755 0.006826]
+[INFO] [1795780574.544638862] [CLaserOdometry2D]: execution time (ms): 10.186696
+[INFO] [1795780574.545013721] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.008681 0.006843 0.009796]
+[INFO] [1795780574.545070637] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.008681 0.006843 0.009796]
+[INFO] [1795780574.555779819] [CLaserOdometry2D]: execution time (ms): 10.661279
+[INFO] [1795780574.556034660] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.009343 0.006895 0.009198]
+[INFO] [1795780574.556086005] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.009343 0.006895 0.009198]
+[INFO] [1795780574.572606536] [CLaserOdometry2D]: execution time (ms): 16.339993
+[INFO] [1795780574.572845166] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.004576 0.003481 0.008507]
+[INFO] [1795780574.573072203] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.004576 0.003481 0.008507]
+[INFO] [1795780574.593733179] [CLaserOdometry2D]: execution time (ms): 20.563699
+[INFO] [1795780574.593966188] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.004296 0.003864 0.000221]
+[INFO] [1795780574.594012873] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.004296 0.003864 0.000221]
+[INFO] [1795780574.611229981] [CLaserOdometry2D]: execution time (ms): 17.170445
+[INFO] [1795780574.611549278] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.007134 0.004261 -0.003864]
+[INFO] [1795780574.611639160] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.007134 0.004261 -0.003864]
+[INFO] [1795780574.623677552] [CLaserOdometry2D]: execution time (ms): 11.982296
+[INFO] [1795780574.625808173] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.005155 0.003628 0.002293]
+[INFO] [1795780574.625894360] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.005155 0.003628 0.002293]
+[INFO] [1795780574.638525193] [CLaserOdometry2D]: execution time (ms): 12.565990
+[INFO] [1795780574.638730362] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.005495 0.003747 -0.008949]
+[INFO] [1795780574.638766916] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.005495 0.003747 -0.008949]
+[INFO] [1795780574.647559421] [CLaserOdometry2D]: execution time (ms): 8.746406
+[INFO] [1795780574.647833900] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.006220 0.003272 0.002765]
+[INFO] [1795780574.647943837] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.006220 0.003272 0.002765]
+[INFO] [1795780574.656342750] [CLaserOdometry2D]: execution time (ms): 8.342823
+[INFO] [1795780574.656518590] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.005386 0.002038 -0.000756]
+[INFO] [1795780574.656546402] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.005386 0.002038 -0.000756]
+[INFO] [1795780574.672333144] [CLaserOdometry2D]: execution time (ms): 15.745910
+[INFO] [1795780574.672515699] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.005514 0.002455 -0.006149]
+[INFO] [1795780574.672541696] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.005514 0.002455 -0.006149]
+[INFO] [1795780574.685568740] [CLaserOdometry2D]: execution time (ms): 12.990462
+[INFO] [1795780574.685863280] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.005542 0.002385 -0.011727]
+[INFO] [1795780574.685923168] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.005542 0.002385 -0.011727]
+[INFO] [1795780574.700442963] [CLaserOdometry2D]: execution time (ms): 13.662563
+[INFO] [1795780574.700637622] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.005766 0.002701 -0.004378]
+[INFO] [1795780574.700663408] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.005766 0.002701 -0.004378]
+[INFO] [1795780574.718733333] [CLaserOdometry2D]: execution time (ms): 18.033390
+[INFO] [1795780574.722094433] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.006178 0.002534 0.000577]
+[INFO] [1795780574.722188733] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.006178 0.002534 0.000577]
+[INFO] [1795780574.730486029] [CLaserOdometry2D]: execution time (ms): 8.201561
+[INFO] [1795780574.730705395] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.006030 0.003143 -0.007971]
+[INFO] [1795780574.730743965] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.006030 0.003143 -0.007971]
+[INFO] [1795780574.749183766] [CLaserOdometry2D]: execution time (ms): 18.394373
+[INFO] [1795780574.749377135] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.006232 0.003190 0.002974]
+[INFO] [1795780574.749433933] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.006232 0.003190 0.002974]
+[INFO] [1795780574.772166999] [CLaserOdometry2D]: execution time (ms): 22.696772
+[INFO] [1795780574.772405563] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.006335 0.003122 -0.009071]
+[INFO] [1795780574.772462832] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.006335 0.003122 -0.009071]
+[INFO] [1795780574.785174358] [CLaserOdometry2D]: execution time (ms): 12.672069
+[INFO] [1795780574.785455920] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.006636 0.003501 0.004496]
+[INFO] [1795780574.785602630] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.006636 0.003501 0.004496]
+[INFO] [1795780574.803592538] [CLaserOdometry2D]: execution time (ms): 17.941417
+[INFO] [1795780574.803792080] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.005719 0.003060 -0.012319]
+[INFO] [1795780574.803820581] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.005719 0.003060 -0.012319]
+[INFO] [1795780574.816277697] [CLaserOdometry2D]: execution time (ms): 12.374729
+[INFO] [1795780574.816561117] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.006166 0.003122 -0.005466]
+[INFO] [1795780574.816642541] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.006166 0.003122 -0.005466]
+[INFO] [1795780574.844593943] [CLaserOdometry2D]: execution time (ms): 26.568737
+[INFO] [1795780574.844949364] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.005303 0.003040 -0.013031]
+[INFO] [1795780574.844996649] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.005303 0.003040 -0.013031]
+[INFO] [1795780574.858954814] [CLaserOdometry2D]: execution time (ms): 13.907567
+[INFO] [1795780574.859230136] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.005896 0.003050 -0.017145]
+[INFO] [1795780574.859276611] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.005896 0.003050 -0.017145]
+[INFO] [1795780574.873080807] [CLaserOdometry2D]: execution time (ms): 12.371504
+[INFO] [1795780574.873377389] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.003781 0.001554 -0.008709]
+[INFO] [1795780574.873436598] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.003781 0.001554 -0.008709]
+[INFO] [1795780574.882456464] [CLaserOdometry2D]: execution time (ms): 8.968139
+[INFO] [1795780574.882758552] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.003743 0.001831 -0.007937]
+[INFO] [1795780574.882801158] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.003743 0.001831 -0.007937]
+[INFO] [1795780574.896249458] [CLaserOdometry2D]: execution time (ms): 13.330002
+[INFO] [1795780574.896636131] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.004125 0.001834 -0.005307]
+[INFO] [1795780574.896705921] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.004125 0.001834 -0.005307]
+[INFO] [1795780574.910394145] [CLaserOdometry2D]: execution time (ms): 13.638086
+[INFO] [1795780574.910772371] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.003922 0.001533 -0.023840]
+[INFO] [1795780574.910851506] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.003922 0.001533 -0.023840]
+[INFO] [1795780574.919246873] [CLaserOdometry2D]: execution time (ms): 8.341106
+[INFO] [1795780574.921069309] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.003012 0.001440 -0.022926]
+[INFO] [1795780574.921303960] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.003012 0.001440 -0.022926]
+[INFO] [1795780574.935222653] [CLaserOdometry2D]: execution time (ms): 13.506885
+[INFO] [1795780574.935453679] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.002990 0.001317 -0.016607]
+[INFO] [1795780574.935503760] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.002990 0.001317 -0.016607]
+[INFO] [1795780574.945067784] [CLaserOdometry2D]: execution time (ms): 9.512830
+[INFO] [1795780574.947039999] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.006963 0.003189 -0.014423]
+[INFO] [1795780574.947154766] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.006963 0.003189 -0.014423]
+[INFO] [1795780574.961771492] [CLaserOdometry2D]: execution time (ms): 14.560718
+[INFO] [1795780574.962775889] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.005038 0.002896 -0.010517]
+[INFO] [1795780574.963226641] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.005038 0.002896 -0.010517]
+[INFO] [1795780574.987516710] [CLaserOdometry2D]: execution time (ms): 24.171268
+[INFO] [1795780574.987760524] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.005138 0.002572 -0.005303]
+[INFO] [1795780574.987816378] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.005138 0.002572 -0.005303]
+[INFO] [1795780575.013225790] [CLaserOdometry2D]: execution time (ms): 25.329151
+[INFO] [1795780575.013924710] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.004569 0.002343 -0.015528]
+[INFO] [1795780575.014024545] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.004569 0.002343 -0.015528]
+[INFO] [1795780575.029644835] [CLaserOdometry2D]: execution time (ms): 15.570590
+[INFO] [1795780575.029938683] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.004995 0.002136 -0.003708]
+[INFO] [1795780575.029974969] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.004995 0.002136 -0.003708]
+[INFO] [1795780575.045423875] [CLaserOdometry2D]: execution time (ms): 15.408731
+[INFO] [1795780575.045937869] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.004848 0.002170 -0.016838]
+[INFO] [1795780575.045997993] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.004848 0.002170 -0.016838]
+[INFO] [1795780575.076464083] [CLaserOdometry2D]: execution time (ms): 30.126855
+[INFO] [1795780575.076752422] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.004389 0.001644 -0.010360]
+[INFO] [1795780575.076825173] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.004389 0.001644 -0.010360]
+[INFO] [1795780575.101461952] [CLaserOdometry2D]: execution time (ms): 23.571107
+[INFO] [1795780575.101698852] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.004693 0.001597 -0.011396]
+[INFO] [1795780575.102120183] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.004693 0.001597 -0.011396]
+[INFO] [1795780575.122492333] [CLaserOdometry2D]: execution time (ms): 18.645131
+[INFO] [1795780575.123718846] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.004272 0.001293 -0.017163]
+[INFO] [1795780575.124230303] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.004272 0.001293 -0.017163]
+[INFO] [1795780575.150635177] [CLaserOdometry2D]: execution time (ms): 26.128525
+[INFO] [1795780575.151799390] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.004364 0.001022 -0.024397]
+[INFO] [1795780575.151863254] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.004364 0.001022 -0.024397]
+[INFO] [1795780575.170753079] [CLaserOdometry2D]: execution time (ms): 18.761939
+[INFO] [1795780575.171298496] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.005012 0.000914 -0.030143]
+[INFO] [1795780575.171336627] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.005012 0.000914 -0.030143]
+[INFO] [1795780575.189518772] [CLaserOdometry2D]: execution time (ms): 18.134997
+[INFO] [1795780575.190387940] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.003625 -0.000247 -0.023538]
+[INFO] [1795780575.190467402] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.003625 -0.000247 -0.023538]
+[INFO] [1795780575.203608196] [CLaserOdometry2D]: execution time (ms): 12.995385
+[INFO] [1795780575.205535943] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.003036 -0.000390 -0.024026]
+[INFO] [1795780575.206351631] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.003036 -0.000390 -0.024026]
+[INFO] [1795780575.227656528] [CLaserOdometry2D]: execution time (ms): 19.642395
+[INFO] [1795780575.228484557] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.003210 -0.000237 -0.028212]
+[INFO] [1795780575.228571464] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.003210 -0.000237 -0.028212]
+[INFO] [1795780575.243585584] [CLaserOdometry2D]: execution time (ms): 14.957102
+[INFO] [1795780575.243895277] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.003312 -0.000270 -0.027176]
+[INFO] [1795780575.244051858] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.003312 -0.000270 -0.027176]
+[INFO] [1795780575.257488516] [CLaserOdometry2D]: execution time (ms): 13.373643
+[INFO] [1795780575.258971577] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.003798 0.000004 -0.022343]
+[INFO] [1795780575.259088303] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.003798 0.000004 -0.022343]
+[INFO] [1795780575.270638307] [CLaserOdometry2D]: execution time (ms): 11.489606
+[INFO] [1795780575.271119298] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.004208 -0.000125 -0.035603]
+[INFO] [1795780575.271181558] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.004208 -0.000125 -0.035603]
+[INFO] [1795780575.292602356] [CLaserOdometry2D]: execution time (ms): 21.276727
+[INFO] [1795780575.293773556] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.004048 0.000622 -0.026377]
+[INFO] [1795780575.294349133] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.004048 0.000622 -0.026377]
+[INFO] [1795780575.310700931] [CLaserOdometry2D]: execution time (ms): 16.234769
+[INFO] [1795780575.310871434] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.004499 0.000584 -0.017927]
+[INFO] [1795780575.311086077] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.004499 0.000584 -0.017927]
+[INFO] [1795780575.335833821] [CLaserOdometry2D]: execution time (ms): 24.442167
+[INFO] [1795780575.338020605] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.005684 0.000776 -0.030212]
+[INFO] [1795780575.338132308] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.005684 0.000776 -0.030212]
+[INFO] [1795780575.368267892] [CLaserOdometry2D]: execution time (ms): 30.076151
+[INFO] [1795780575.368514191] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.004573 0.000491 -0.031188]
+[INFO] [1795780575.368565146] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.004573 0.000491 -0.031188]
+[INFO] [1795780575.389422021] [CLaserOdometry2D]: execution time (ms): 20.758069
+[INFO] [1795780575.389931442] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.004610 0.000678 -0.026713]
+[INFO] [1795780575.390044506] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.004610 0.000678 -0.026713]
+[INFO] [1795780575.412592574] [CLaserOdometry2D]: execution time (ms): 22.319022
+[INFO] [1795780575.413232504] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.005092 -0.000146 -0.025332]
+[INFO] [1795780575.413434862] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.005092 -0.000146 -0.025332]
+[INFO] [1795780575.436713414] [CLaserOdometry2D]: execution time (ms): 23.215140
+[INFO] [1795780575.437087480] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.004408 0.000502 -0.019442]
+[INFO] [1795780575.437178666] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.004408 0.000502 -0.019442]
+[INFO] [1795780575.460719702] [CLaserOdometry2D]: execution time (ms): 23.463975
+[INFO] [1795780575.461251841] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.004586 0.000422 -0.014016]
+[INFO] [1795780575.461339897] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.004586 0.000422 -0.014016]
+[INFO] [1795780575.470541154] [CLaserOdometry2D]: execution time (ms): 9.158044
+[INFO] [1795780575.470725346] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.004964 0.000319 -0.007659]
+[INFO] [1795780575.470750536] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.004964 0.000319 -0.007659]
+[INFO] [1795780575.488359580] [CLaserOdometry2D]: execution time (ms): 17.572487
+[INFO] [1795780575.489882048] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.004611 -0.000650 -0.019925]
+[INFO] [1795780575.490216215] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.004611 -0.000650 -0.019925]
+[INFO] [1795780575.527846637] [CLaserOdometry2D]: execution time (ms): 37.521459
+[INFO] [1795780575.528186735] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.004634 0.000410 -0.008257]
+[INFO] [1795780575.528279740] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.004634 0.000410 -0.008257]
+[INFO] [1795780575.536265364] [CLaserOdometry2D]: execution time (ms): 7.763055
+[INFO] [1795780575.536606230] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.004770 0.000164 -0.001825]
+[INFO] [1795780575.536734029] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.004770 0.000164 -0.001825]
+[INFO] [1795780575.551305388] [CLaserOdometry2D]: execution time (ms): 14.481780
+[INFO] [1795780575.551523743] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.005111 0.000557 -0.015743]
+[INFO] [1795780575.551564565] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.005111 0.000557 -0.015743]
+[INFO] [1795780575.561985572] [CLaserOdometry2D]: execution time (ms): 9.200365
+[INFO] [1795780575.562381443] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.004916 0.000293 -0.009577]
+[INFO] [1795780575.563320280] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.004916 0.000293 -0.009577]
+[INFO] [1795780575.572251877] [CLaserOdometry2D]: execution time (ms): 8.807348
+[INFO] [1795780575.572518881] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.007449 0.001766 -0.008979]
+[INFO] [1795780575.572571462] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.007449 0.001766 -0.008979]
+[INFO] [1795780575.588527372] [CLaserOdometry2D]: execution time (ms): 15.875251
+[INFO] [1795780575.588708624] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.007442 0.001468 -0.008979]
+[INFO] [1795780575.588761860] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.007442 0.001468 -0.008979]
+[INFO] [1795780575.604569294] [CLaserOdometry2D]: execution time (ms): 15.754557
+[INFO] [1795780575.604847906] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.006726 0.001290 -0.012254]
+[INFO] [1795780575.604945072] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.006726 0.001290 -0.012254]
+[INFO] [1795780575.620344598] [CLaserOdometry2D]: execution time (ms): 14.237862
+[INFO] [1795780575.620670745] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.006563 0.001017 -0.014492]
+[INFO] [1795780575.620963850] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.006563 0.001017 -0.014492]
+[INFO] [1795780575.630947826] [CLaserOdometry2D]: execution time (ms): 9.780325
+[INFO] [1795780575.631203807] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.005902 0.000508 -0.015829]
+[INFO] [1795780575.631310321] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.005902 0.000508 -0.015829]
+[INFO] [1795780575.641313452] [CLaserOdometry2D]: execution time (ms): 9.920810
+[INFO] [1795780575.641585581] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.004396 -0.000876 -0.015057]
+[INFO] [1795780575.641673467] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.004396 -0.000876 -0.015057]
+[INFO] [1795780575.654297803] [CLaserOdometry2D]: execution time (ms): 12.542850
+[INFO] [1795780575.654566983] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.004223 -0.000676 -0.021902]
+[INFO] [1795780575.654607018] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.004223 -0.000676 -0.021902]
+[INFO] [1795780575.675671272] [CLaserOdometry2D]: execution time (ms): 21.011907
+[INFO] [1795780575.675949001] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.004223 -0.000562 -0.026723]
+[INFO] [1795780575.676066101] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.004223 -0.000562 -0.026723]
+[INFO] [1795780575.695686937] [CLaserOdometry2D]: execution time (ms): 19.559573
+[INFO] [1795780575.696606233] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.007426 0.001437 -0.013404]
+[INFO] [1795780575.696744430] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.007426 0.001437 -0.013404]
+[INFO] [1795780575.709981558] [CLaserOdometry2D]: execution time (ms): 13.179117
+[INFO] [1795780575.710235107] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.004714 -0.000442 -0.013750]
+[INFO] [1795780575.710287530] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.004714 -0.000442 -0.013750]
+[INFO] [1795780575.720670487] [CLaserOdometry2D]: execution time (ms): 10.329961
+[INFO] [1795780575.720944068] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.004885 -0.000013 -0.021898]
+[INFO] [1795780575.721047957] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.004885 -0.000013 -0.021898]
+[INFO] [1795780575.731864400] [CLaserOdometry2D]: execution time (ms): 10.742522
+[INFO] [1795780575.732092423] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.004830 0.000310 -0.025984]
+[INFO] [1795780575.732149810] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.004830 0.000310 -0.025984]
+[INFO] [1795780575.740017953] [CLaserOdometry2D]: execution time (ms): 7.816693
+[INFO] [1795780575.740244322] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.005227 -0.000080 -0.016471]
+[INFO] [1795780575.740623367] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.005227 -0.000080 -0.016471]
+[INFO] [1795780575.751691705] [CLaserOdometry2D]: execution time (ms): 10.288019
+[INFO] [1795780575.752072210] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.005242 0.000922 -0.028997]
+[INFO] [1795780575.752157428] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.005242 0.000922 -0.028997]
+[INFO] [1795780575.761487883] [CLaserOdometry2D]: execution time (ms): 9.271112
+[INFO] [1795780575.761775160] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.005430 0.000744 -0.023147]
+[INFO] [1795780575.761855463] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.005430 0.000744 -0.023147]
+[INFO] [1795780575.775206752] [CLaserOdometry2D]: execution time (ms): 13.271332
+[INFO] [1795780575.775495449] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.005401 0.000331 -0.018933]
+[INFO] [1795780575.775541732] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.005401 0.000331 -0.018933]
+[INFO] [1795780575.786388390] [CLaserOdometry2D]: execution time (ms): 10.790401
+[INFO] [1795780575.786637071] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.005374 0.000213 -0.013507]
+[INFO] [1795780575.786677563] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.005374 0.000213 -0.013507]
+[INFO] [1795780575.800210248] [CLaserOdometry2D]: execution time (ms): 13.480084
+[INFO] [1795780575.800501681] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.004998 0.000123 -0.009869]
+[INFO] [1795780575.800563059] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.004998 0.000123 -0.009869]
+[INFO] [1795780575.809266296] [CLaserOdometry2D]: execution time (ms): 8.525083
+[INFO] [1795780575.809564228] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.004640 -0.000062 -0.009869]
+[INFO] [1795780575.809621994] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.004640 -0.000062 -0.009869]
+[INFO] [1795780575.821582099] [CLaserOdometry2D]: execution time (ms): 11.903214
+[INFO] [1795780575.821832148] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.004934 0.000158 -0.014055]
+[INFO] [1795780575.821883814] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.004934 0.000158 -0.014055]
+[INFO] [1795780575.832431055] [CLaserOdometry2D]: execution time (ms): 10.470697
+[INFO] [1795780575.832713797] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.005226 0.000268 -0.018751]
+[INFO] [1795780575.832792438] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.005226 0.000268 -0.018751]
+[INFO] [1795780575.840792224] [CLaserOdometry2D]: execution time (ms): 7.912718
+[INFO] [1795780575.841029732] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.004823 0.000312 -0.016122]
+[INFO] [1795780575.841080635] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.004823 0.000312 -0.016122]
+[INFO] [1795780575.852018022] [CLaserOdometry2D]: execution time (ms): 9.830368
+[INFO] [1795780575.852247192] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.004808 0.000803 -0.019031]
+[INFO] [1795780575.852285706] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.004808 0.000803 -0.019031]
+[INFO] [1795780575.863831232] [CLaserOdometry2D]: execution time (ms): 11.489210
+[INFO] [1795780575.864122994] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.004960 -0.000615 -0.015426]
+[INFO] [1795780575.864168322] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.004960 -0.000615 -0.015426]
+[INFO] [1795780575.873200051] [CLaserOdometry2D]: execution time (ms): 8.982000
+[INFO] [1795780575.873427846] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.005063 -0.000639 -0.007941]
+[INFO] [1795780575.873459001] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.005063 -0.000639 -0.007941]
+[INFO] [1795780575.885684540] [CLaserOdometry2D]: execution time (ms): 12.179824
+[INFO] [1795780575.885890924] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.005271 0.000336 -0.020763]
+[INFO] [1795780575.885949672] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.005271 0.000336 -0.020763]
+[INFO] [1795780575.898792306] [CLaserOdometry2D]: execution time (ms): 11.736905
+[INFO] [1795780575.898993293] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.001672 -0.002565 -0.025075]
+[INFO] [1795780575.899027168] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.001672 -0.002565 -0.025075]
+[INFO] [1795780575.910816489] [CLaserOdometry2D]: execution time (ms): 11.751520
+[INFO] [1795780575.911093455] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.001872 -0.001371 -0.029669]
+[INFO] [1795780575.911212459] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.001872 -0.001371 -0.029669]
+[INFO] [1795780575.924044803] [CLaserOdometry2D]: execution time (ms): 12.781331
+[INFO] [1795780575.924655132] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.001664 -0.003290 -0.019293]
+[INFO] [1795780575.924802576] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.001664 -0.003290 -0.019293]
+[INFO] [1795780575.932646346] [CLaserOdometry2D]: execution time (ms): 7.772223
+[INFO] [1795780575.932963407] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.000560 -0.003853 -0.031209]
+[INFO] [1795780575.933049412] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.000560 -0.003853 -0.031209]
+[INFO] [1795780575.945342816] [CLaserOdometry2D]: execution time (ms): 12.223769
+[INFO] [1795780575.945571962] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.001574 -0.003738 -0.035776]
+[INFO] [1795780575.945605328] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.001574 -0.003738 -0.035776]
+[INFO] [1795780575.952616310] [CLaserOdometry2D]: execution time (ms): 6.921786
+[INFO] [1795780575.952997819] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.001152 -0.003957 -0.024268]
+[INFO] [1795780575.953065755] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.001152 -0.003957 -0.024268]
+[INFO] [1795780575.966735310] [CLaserOdometry2D]: execution time (ms): 13.618301
+[INFO] [1795780575.967032973] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.000346 -0.004573 -0.034655]
+[INFO] [1795780575.967098601] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.000346 -0.004573 -0.034655]
+[INFO] [1795780575.979706487] [CLaserOdometry2D]: execution time (ms): 12.557308
+[INFO] [1795780575.980078789] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.000963 -0.004656 -0.039646]
+[INFO] [1795780575.980193639] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.000963 -0.004656 -0.039646]
+[INFO] [1795780575.992444807] [CLaserOdometry2D]: execution time (ms): 12.184602
+[INFO] [1795780575.992773530] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[-0.000782 -0.005962 -0.026801]
+[INFO] [1795780575.992882868] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[-0.000782 -0.005962 -0.026801]
+[INFO] [1795780576.002141032] [CLaserOdometry2D]: execution time (ms): 8.246715
+[INFO] [1795780576.002482748] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[-0.000577 -0.006157 -0.033149]
+[INFO] [1795780576.002574878] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[-0.000577 -0.006157 -0.033149]
+[INFO] [1795780576.011761274] [CLaserOdometry2D]: execution time (ms): 9.136927
+[INFO] [1795780576.012030739] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[-0.002135 -0.008051 -0.027507]
+[INFO] [1795780576.012083489] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[-0.002135 -0.008051 -0.027507]
+[INFO] [1795780576.022057511] [CLaserOdometry2D]: execution time (ms): 9.903022
+[INFO] [1795780576.022298914] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[-0.001961 -0.007617 -0.037236]
+[INFO] [1795780576.022352623] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[-0.001961 -0.007617 -0.037236]
+[INFO] [1795780576.033347500] [CLaserOdometry2D]: execution time (ms): 10.944409
+[INFO] [1795780576.033604983] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.001866 -0.005671 -0.031521]
+[INFO] [1795780576.033672122] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.001866 -0.005671 -0.031521]
+[INFO] [1795780576.042817480] [CLaserOdometry2D]: execution time (ms): 9.091737
+[INFO] [1795780576.043121838] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[-0.001200 -0.007972 -0.035109]
+[INFO] [1795780576.043172032] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[-0.001200 -0.007972 -0.035109]
+[INFO] [1795780576.051656505] [CLaserOdometry2D]: execution time (ms): 8.421666
+[INFO] [1795780576.051991831] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[-0.001234 -0.008169 -0.035454]
+[INFO] [1795780576.052077506] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[-0.001234 -0.008169 -0.035454]
+[INFO] [1795780576.061494655] [CLaserOdometry2D]: execution time (ms): 9.367004
+[INFO] [1795780576.061880623] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[-0.000966 -0.007648 -0.035454]
+[INFO] [1795780576.061984899] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[-0.000966 -0.007648 -0.035454]
+[INFO] [1795780576.072517022] [CLaserOdometry2D]: execution time (ms): 10.466295
+[INFO] [1795780576.072793138] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[-0.000628 -0.007939 -0.036878]
+[INFO] [1795780576.072996050] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[-0.000628 -0.007939 -0.036878]
+[INFO] [1795780576.083669442] [CLaserOdometry2D]: execution time (ms): 10.310872
+[INFO] [1795780576.083963296] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[-0.000800 -0.008086 -0.038460]
+[INFO] [1795780576.084055833] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[-0.000800 -0.008086 -0.038460]
+[INFO] [1795780576.094727969] [CLaserOdometry2D]: execution time (ms): 10.599899
+[INFO] [1795780576.095121683] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[-0.000748 -0.007690 -0.037168]
+[INFO] [1795780576.095201025] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[-0.000748 -0.007690 -0.037168]
+[INFO] [1795780576.103706811] [CLaserOdometry2D]: execution time (ms): 8.448528
+[INFO] [1795780576.103989500] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[-0.000986 -0.007898 -0.034472]
+[INFO] [1795780576.104055893] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[-0.000986 -0.007898 -0.034472]
+[INFO] [1795780576.114595537] [CLaserOdometry2D]: execution time (ms): 10.491233
+[INFO] [1795780576.114764426] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.000306 -0.007177 -0.030934]
+[INFO] [1795780576.114791232] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.000306 -0.007177 -0.030934]
+[INFO] [1795780576.120785422] [CLaserOdometry2D]: execution time (ms): 5.957507
+[INFO] [1795780576.120959193] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.001343 -0.006486 -0.026137]
+[INFO] [1795780576.120986420] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.001343 -0.006486 -0.026137]
+[INFO] [1795780576.127317801] [CLaserOdometry2D]: execution time (ms): 6.296358
+[INFO] [1795780576.127553586] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[-0.000210 -0.007634 -0.026828]
+[INFO] [1795780576.127603422] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[-0.000210 -0.007634 -0.026828]
+[INFO] [1795780576.136943802] [CLaserOdometry2D]: execution time (ms): 9.290825
+[INFO] [1795780576.137116681] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[-0.000290 -0.007758 -0.035100]
+[INFO] [1795780576.137142339] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[-0.000290 -0.007758 -0.035100]
+[INFO] [1795780576.144098020] [CLaserOdometry2D]: execution time (ms): 6.912663
+[INFO] [1795780576.144383622] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[-0.000386 -0.006755 -0.039314]
+[INFO] [1795780576.144424341] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[-0.000386 -0.006755 -0.039314]
+[INFO] [1795780576.154311358] [CLaserOdometry2D]: execution time (ms): 9.829864
+[INFO] [1795780576.154550594] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[-0.000873 -0.008030 -0.033119]
+[INFO] [1795780576.154594941] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[-0.000873 -0.008030 -0.033119]
+[INFO] [1795780576.165472512] [CLaserOdometry2D]: execution time (ms): 10.831733
+[INFO] [1795780576.165739646] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[-0.000230 -0.006762 -0.040572]
+[INFO] [1795780576.165790109] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[-0.000230 -0.006762 -0.040572]
+[INFO] [1795780576.174853423] [CLaserOdometry2D]: execution time (ms): 8.735031
+[INFO] [1795780576.175124482] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[-0.000544 -0.007818 -0.032714]
+[INFO] [1795780576.175195366] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[-0.000544 -0.007818 -0.032714]
+[INFO] [1795780576.184125961] [CLaserOdometry2D]: execution time (ms): 8.876870
+[INFO] [1795780576.184359739] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.004479 -0.004565 -0.027104]
+[INFO] [1795780576.184402114] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.004479 -0.004565 -0.027104]
+[INFO] [1795780576.192493299] [CLaserOdometry2D]: execution time (ms): 8.036009
+[INFO] [1795780576.192766414] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[-0.000548 -0.008411 -0.038249]
+[INFO] [1795780576.192856348] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[-0.000548 -0.008411 -0.038249]
+[INFO] [1795780576.203562278] [CLaserOdometry2D]: execution time (ms): 10.614038
+[INFO] [1795780576.203818223] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.000455 -0.007081 -0.044139]
+[INFO] [1795780576.203866522] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.000455 -0.007081 -0.044139]
+[INFO] [1795780576.214896178] [CLaserOdometry2D]: execution time (ms): 10.938629
+[INFO] [1795780576.215198036] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[-0.003017 -0.009488 -0.036702]
+[INFO] [1795780576.215264371] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[-0.003017 -0.009488 -0.036702]
+[INFO] [1795780576.223315484] [CLaserOdometry2D]: execution time (ms): 7.991443
+[INFO] [1795780576.223559856] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[-0.002954 -0.009738 -0.033372]
+[INFO] [1795780576.223625565] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[-0.002954 -0.009738 -0.033372]
+[INFO] [1795780576.234892076] [CLaserOdometry2D]: execution time (ms): 11.202884
+[INFO] [1795780576.235204987] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[-0.002711 -0.009515 -0.029637]
+[INFO] [1795780576.235278098] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[-0.002711 -0.009515 -0.029637]
+[INFO] [1795780576.244814559] [CLaserOdometry2D]: execution time (ms): 9.476914
+[INFO] [1795780576.245243107] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[-0.001903 -0.009345 -0.024233]
+[INFO] [1795780576.245313968] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[-0.001903 -0.009345 -0.024233]
+[INFO] [1795780576.255827872] [CLaserOdometry2D]: execution time (ms): 10.453939
+[INFO] [1795780576.256216338] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[-0.002311 -0.009321 -0.038271]
+[INFO] [1795780576.256311215] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[-0.002311 -0.009321 -0.038271]
+[INFO] [1795780576.267893148] [CLaserOdometry2D]: execution time (ms): 9.665639
+[INFO] [1795780576.268924945] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[-0.002859 -0.009355 -0.031400]
+[INFO] [1795780576.269552906] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[-0.002859 -0.009355 -0.031400]
+[INFO] [1795780576.279801314] [CLaserOdometry2D]: execution time (ms): 10.163148
+[INFO] [1795780576.280180068] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[-0.002626 -0.009348 -0.043351]
+[INFO] [1795780576.280260597] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[-0.002626 -0.009348 -0.043351]
+[INFO] [1795780576.292777087] [CLaserOdometry2D]: execution time (ms): 8.999123
+[INFO] [1795780576.293122774] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[-0.002308 -0.009768 -0.037968]
+[INFO] [1795780576.293202131] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[-0.002308 -0.009768 -0.037968]
+[INFO] [1795780576.303936881] [CLaserOdometry2D]: execution time (ms): 10.670907
+[INFO] [1795780576.304107715] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[-0.002126 -0.009668 -0.029997]
+[INFO] [1795780576.304136578] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[-0.002126 -0.009668 -0.029997]
+[INFO] [1795780576.312132896] [CLaserOdometry2D]: execution time (ms): 7.943656
+[INFO] [1795780576.312407279] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[-0.001982 -0.009639 -0.046581]
+[INFO] [1795780576.312478612] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[-0.001982 -0.009639 -0.046581]
+[INFO] [1795780576.323118017] [CLaserOdometry2D]: execution time (ms): 7.486470
+[INFO] [1795780576.323339885] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[-0.001537 -0.009246 -0.035506]
+[INFO] [1795780576.323369080] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[-0.001537 -0.009246 -0.035506]
+[INFO] [1795780576.332585995] [CLaserOdometry2D]: execution time (ms): 9.172147
+[INFO] [1795780576.332953985] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[-0.001322 -0.008717 -0.049990]
+[INFO] [1795780576.333010857] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[-0.001322 -0.008717 -0.049990]
+[INFO] [1795780576.346657217] [CLaserOdometry2D]: execution time (ms): 13.594653
+[INFO] [1795780576.346903718] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[-0.000647 -0.008787 -0.036154]
+[INFO] [1795780576.346979921] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[-0.000647 -0.008787 -0.036154]
+[INFO] [1795780576.363354432] [CLaserOdometry2D]: execution time (ms): 16.306574
+[INFO] [1795780576.363645957] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[-0.001060 -0.008358 -0.048429]
+[INFO] [1795780576.363705606] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[-0.001060 -0.008358 -0.048429]
+[INFO] [1795780576.385843021] [CLaserOdometry2D]: execution time (ms): 22.058066
+[INFO] [1795780576.386093493] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[-0.000848 -0.008563 -0.035645]
+[INFO] [1795780576.386155999] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[-0.000848 -0.008563 -0.035645]
+[INFO] [1795780576.403061177] [CLaserOdometry2D]: execution time (ms): 16.847943
+[INFO] [1795780576.403432509] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[-0.001153 -0.008595 -0.047164]
+[INFO] [1795780576.403578789] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[-0.001153 -0.008595 -0.047164]
+[INFO] [1795780576.425694381] [CLaserOdometry2D]: execution time (ms): 22.037290
+[INFO] [1795780576.425936099] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[-0.000878 -0.008327 -0.041683]
+[INFO] [1795780576.425995635] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[-0.000878 -0.008327 -0.041683]
+[INFO] [1795780576.440665475] [CLaserOdometry2D]: execution time (ms): 14.615661
+[INFO] [1795780576.441886594] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[-0.000991 -0.008214 -0.034666]
+[INFO] [1795780576.442101733] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[-0.000991 -0.008214 -0.034666]
+[INFO] [1795780576.452408406] [CLaserOdometry2D]: execution time (ms): 10.192585
+[INFO] [1795780576.452821368] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[-0.000668 -0.008542 -0.029686]
+[INFO] [1795780576.453025517] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[-0.000668 -0.008542 -0.029686]
+[INFO] [1795780576.466111785] [CLaserOdometry2D]: execution time (ms): 12.934227
+[INFO] [1795780576.466558365] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[-0.000558 -0.008373 -0.023847]
+[INFO] [1795780576.466677688] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[-0.000558 -0.008373 -0.023847]
+[INFO] [1795780576.474892088] [CLaserOdometry2D]: execution time (ms): 7.903273
+[INFO] [1795780576.475466172] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[-0.000708 -0.008747 -0.020536]
+[INFO] [1795780576.475726009] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[-0.000708 -0.008747 -0.020536]
+[INFO] [1795780576.488256970] [CLaserOdometry2D]: execution time (ms): 12.379822
+[INFO] [1795780576.488739757] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[-0.000817 -0.008861 -0.026156]
+[INFO] [1795780576.488787578] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[-0.000817 -0.008861 -0.026156]
+[INFO] [1795780576.506029665] [CLaserOdometry2D]: execution time (ms): 17.192364
+[INFO] [1795780576.506708547] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[-0.001058 -0.008198 -0.030591]
+[INFO] [1795780576.506766165] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[-0.001058 -0.008198 -0.030591]
+[INFO] [1795780576.525831761] [CLaserOdometry2D]: execution time (ms): 18.897466
+[INFO] [1795780576.526239100] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.001774 -0.006874 -0.015490]
+[INFO] [1795780576.526351470] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.001774 -0.006874 -0.015490]
+[INFO] [1795780576.543380482] [CLaserOdometry2D]: execution time (ms): 16.936451
+[INFO] [1795780576.543758094] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[-0.000559 -0.007742 -0.014398]
+[INFO] [1795780576.543964171] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[-0.000559 -0.007742 -0.014398]
+[INFO] [1795780576.554701415] [CLaserOdometry2D]: execution time (ms): 10.356837
+[INFO] [1795780576.554935105] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[-0.000226 -0.008151 -0.019170]
+[INFO] [1795780576.554996877] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[-0.000226 -0.008151 -0.019170]
+[INFO] [1795780576.568370901] [CLaserOdometry2D]: execution time (ms): 13.324598
+[INFO] [1795780576.568804379] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[-0.000279 -0.007775 -0.022445]
+[INFO] [1795780576.568978373] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[-0.000279 -0.007775 -0.022445]
+[INFO] [1795780576.583425134] [CLaserOdometry2D]: execution time (ms): 14.308166
+[INFO] [1795780576.583855453] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[-0.000159 -0.007974 -0.018133]
+[INFO] [1795780576.586560092] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[-0.000159 -0.007974 -0.018133]
+[INFO] [1795780576.611132026] [CLaserOdometry2D]: execution time (ms): 24.445024
+[INFO] [1795780576.611868666] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.000627 -0.008301 -0.031148]
+[INFO] [1795780576.612084346] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.000627 -0.008301 -0.031148]
+[INFO] [1795780576.633446737] [CLaserOdometry2D]: execution time (ms): 21.076037
+[INFO] [1795780576.636285608] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.000165 -0.007322 -0.022790]
+[INFO] [1795780576.636377418] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.000165 -0.007322 -0.022790]
+[INFO] [1795780576.648731217] [CLaserOdometry2D]: execution time (ms): 12.302538
+[INFO] [1795780576.648939768] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.000263 -0.007482 -0.016941]
+[INFO] [1795780576.648971876] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.000263 -0.007482 -0.016941]
+[INFO] [1795780576.659496580] [CLaserOdometry2D]: execution time (ms): 10.479269
+[INFO] [1795780576.659787194] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[-0.000242 -0.007613 -0.014222]
+[INFO] [1795780576.659821431] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[-0.000242 -0.007613 -0.014222]
+[INFO] [1795780576.680195519] [CLaserOdometry2D]: execution time (ms): 20.337388
+[INFO] [1795780576.680452255] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[-0.000313 -0.007542 -0.010718]
+[INFO] [1795780576.680506708] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[-0.000313 -0.007542 -0.010718]
+[INFO] [1795780576.701712725] [CLaserOdometry2D]: execution time (ms): 21.151229
+[INFO] [1795780576.702935765] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.000424 -0.008028 -0.005281]
+[INFO] [1795780576.703135327] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.000424 -0.008028 -0.005281]
+[INFO] [1795780576.716101845] [CLaserOdometry2D]: execution time (ms): 12.888525
+[INFO] [1795780576.716542781] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.000448 -0.007492 0.002794]
+[INFO] [1795780576.716727214] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.000448 -0.007492 0.002794]
+[INFO] [1795780576.730620978] [CLaserOdometry2D]: execution time (ms): 13.776648
+[INFO] [1795780576.730969503] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.002023 -0.006229 -0.007401]
+[INFO] [1795780576.731187039] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.002023 -0.006229 -0.007401]
+[INFO] [1795780576.771840602] [CLaserOdometry2D]: execution time (ms): 39.681654
+[INFO] [1795780576.772238067] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.002210 -0.006400 0.002073]
+[INFO] [1795780576.772386390] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.002210 -0.006400 0.002073]
+[INFO] [1795780576.791942984] [CLaserOdometry2D]: execution time (ms): 19.364508
+[INFO] [1795780576.792492224] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.002217 -0.006159 -0.010892]
+[INFO] [1795780576.794020852] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.002217 -0.006159 -0.010892]
+[INFO] [1795780576.814543891] [CLaserOdometry2D]: execution time (ms): 20.433072
+[INFO] [1795780576.814833180] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.003268 -0.006525 0.004190]
+[INFO] [1795780576.814887080] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.003268 -0.006525 0.004190]
+[INFO] [1795780576.848113996] [CLaserOdometry2D]: execution time (ms): 33.129339
+[INFO] [1795780576.848452404] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.002096 -0.007142 -0.004075]
+[INFO] [1795780576.848502658] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.002096 -0.007142 -0.004075]
+[INFO] [1795780576.870733341] [CLaserOdometry2D]: execution time (ms): 22.171042
+[INFO] [1795780576.871306866] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.002464 -0.007264 -0.010644]
+[INFO] [1795780576.871402478] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.002464 -0.007264 -0.010644]
+[INFO] [1795780576.885254387] [CLaserOdometry2D]: execution time (ms): 13.754977
+[INFO] [1795780576.885525202] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.003162 -0.007038 0.001356]
+[INFO] [1795780576.885561816] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.003162 -0.007038 0.001356]
+[INFO] [1795780576.896748199] [CLaserOdometry2D]: execution time (ms): 11.135945
+[INFO] [1795780576.897058013] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.002938 -0.007166 -0.009757]
+[INFO] [1795780576.897157508] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.002938 -0.007166 -0.009757]
+[INFO] [1795780576.926658455] [CLaserOdometry2D]: execution time (ms): 20.728592
+[INFO] [1795780576.926988892] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.004661 -0.006414 -0.018108]
+[INFO] [1795780576.927056699] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.004661 -0.006414 -0.018108]
+[INFO] [1795780576.941412414] [CLaserOdometry2D]: execution time (ms): 14.302048
+[INFO] [1795780576.941580099] [CLaserOdometry2D]: RF2O match metrics: min_support=8 min_angular_sectors=6 max_scaled_condition=6.77906e+06 residual_rms=0.00178597
+[INFO] [1795780576.941719255] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.003685 -0.006854 -0.017417]
+[INFO] [1795780576.941747548] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.003685 -0.006854 -0.017417]
+[INFO] [1795780576.961839138] [CLaserOdometry2D]: execution time (ms): 20.037071
+[INFO] [1795780576.962158966] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.003966 -0.006458 -0.010866]
+[INFO] [1795780576.962236486] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.003966 -0.006458 -0.010866]
+[INFO] [1795780576.972595572] [CLaserOdometry2D]: execution time (ms): 10.302236
+[INFO] [1795780576.972828858] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.004339 -0.006180 -0.005099]
+[INFO] [1795780576.972880029] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.004339 -0.006180 -0.005099]
+[INFO] [1795780576.987651902] [CLaserOdometry2D]: execution time (ms): 14.697657
+[INFO] [1795780576.987936923] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.004853 -0.005938 0.000338]
+[INFO] [1795780576.988003375] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.004853 -0.005938 0.000338]
+[INFO] [1795780577.004224269] [CLaserOdometry2D]: execution time (ms): 16.172048
+[INFO] [1795780577.005082673] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.006526 -0.005039 -0.009621]
+[INFO] [1795780577.005390264] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.006526 -0.005039 -0.009621]
+[INFO] [1795780577.022751467] [CLaserOdometry2D]: execution time (ms): 16.499963
+[INFO] [1795780577.023005377] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.006126 -0.005281 -0.003387]
+[INFO] [1795780577.023074721] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.006126 -0.005281 -0.003387]
+[INFO] [1795780577.033456790] [CLaserOdometry2D]: execution time (ms): 10.309062
+[INFO] [1795780577.033629081] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.006671 -0.005109 0.001951]
+[INFO] [1795780577.033654389] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.006671 -0.005109 0.001951]
+[INFO] [1795780577.047201339] [CLaserOdometry2D]: execution time (ms): 13.509973
+[INFO] [1795780577.047464718] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.006340 -0.005841 -0.010134]
+[INFO] [1795780577.049080624] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.006340 -0.005841 -0.010134]
+[INFO] [1795780577.072433364] [CLaserOdometry2D]: execution time (ms): 23.241332
+[INFO] [1795780577.072731488] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.007045 -0.004798 0.004018]
+[INFO] [1795780577.072778067] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.007045 -0.004798 0.004018]
+[INFO] [1795780577.087638664] [CLaserOdometry2D]: execution time (ms): 14.812001
+[INFO] [1795780577.087875675] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.007388 -0.004190 -0.009698]
+[INFO] [1795780577.087946458] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.007388 -0.004190 -0.009698]
+[INFO] [1795780577.110000690] [CLaserOdometry2D]: execution time (ms): 22.000738
+[INFO] [1795780577.110219946] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.007528 -0.004250 0.000769]
+[INFO] [1795780577.110292083] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.007528 -0.004250 0.000769]
+[INFO] [1795780577.129069014] [CLaserOdometry2D]: execution time (ms): 18.727164
+[INFO] [1795780577.129279690] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.007355 -0.004542 0.007411]
+[INFO] [1795780577.129343337] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.007355 -0.004542 0.007411]
+[INFO] [1795780577.141584469] [CLaserOdometry2D]: execution time (ms): 12.184278
+[INFO] [1795780577.141871344] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.006953 -0.005021 -0.002656]
+[INFO] [1795780577.142379419] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.006953 -0.005021 -0.002656]
+[INFO] [1795780577.151456038] [CLaserOdometry2D]: execution time (ms): 8.923431
+[INFO] [1795780577.151769517] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.007609 -0.004216 0.011610]
+[INFO] [1795780577.151818950] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.007609 -0.004216 0.011610]
+[INFO] [1795780577.163866902] [CLaserOdometry2D]: execution time (ms): 12.001482
+[INFO] [1795780577.164111867] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.007340 -0.004494 -0.003590]
+[INFO] [1795780577.164165174] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.007340 -0.004494 -0.003590]
+[INFO] [1795780577.175073107] [CLaserOdometry2D]: execution time (ms): 10.844836
+[INFO] [1795780577.175472752] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.007802 -0.004412 0.011820]
+[INFO] [1795780577.175530042] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.007802 -0.004412 0.011820]
+[INFO] [1795780577.188426355] [CLaserOdometry2D]: execution time (ms): 12.835927
+[INFO] [1795780577.188684837] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.003864 -0.007053 0.008618]
+[INFO] [1795780577.188742448] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.003864 -0.007053 0.008618]
+[INFO] [1795780577.200340280] [CLaserOdometry2D]: execution time (ms): 11.519413
+[INFO] [1795780577.200553474] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.004835 -0.007599 0.001627]
+[INFO] [1795780577.200595994] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.004835 -0.007599 0.001627]
+[INFO] [1795780577.213067894] [CLaserOdometry2D]: execution time (ms): 12.425048
+[INFO] [1795780577.213298764] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.006943 -0.005892 0.003454]
+[INFO] [1795780577.213353573] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.006943 -0.005892 0.003454]
+[INFO] [1795780577.225388504] [CLaserOdometry2D]: execution time (ms): 11.980765
+[INFO] [1795780577.225657140] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.006366 -0.006053 -0.000375]
+[INFO] [1795780577.225706356] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.006366 -0.006053 -0.000375]
+[INFO] [1795780577.235683688] [CLaserOdometry2D]: execution time (ms): 9.920851
+[INFO] [1795780577.235985059] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.006050 -0.006207 -0.007035]
+[INFO] [1795780577.236045380] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.006050 -0.006207 -0.007035]
+[INFO] [1795780577.254365799] [CLaserOdometry2D]: execution time (ms): 18.267229
+[INFO] [1795780577.254647897] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.007483 -0.006526 -0.013345]
+[INFO] [1795780577.254704437] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.007483 -0.006526 -0.013345]
+[INFO] [1795780577.272337241] [CLaserOdometry2D]: execution time (ms): 17.580045
+[INFO] [1795780577.272677291] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.007482 -0.006661 -0.003225]
+[INFO] [1795780577.272741355] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.007482 -0.006661 -0.003225]
+[INFO] [1795780577.284007846] [CLaserOdometry2D]: execution time (ms): 11.193868
+[INFO] [1795780577.284215223] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.006921 -0.006599 -0.015171]
+[INFO] [1795780577.284315824] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.006921 -0.006599 -0.015171]
+[INFO] [1795780577.306246291] [CLaserOdometry2D]: execution time (ms): 20.948507
+[INFO] [1795780577.306544733] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.008481 -0.004555 -0.004269]
+[INFO] [1795780577.306607577] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.008481 -0.004555 -0.004269]
+[INFO] [1795780577.328971706] [CLaserOdometry2D]: execution time (ms): 22.312820
+[INFO] [1795780577.329227554] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.008562 -0.004770 -0.013819]
+[INFO] [1795780577.329281836] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.008562 -0.004770 -0.013819]
+[WARN] [1795780577.329886230] [CLaserOdometry2D]: Rejecting RF2O scan match because its normal system or residual is invalid.
+[INFO] [1795780577.349822633] [CLaserOdometry2D]: execution time (ms): 19.211406
+[INFO] [1795780577.350185580] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.008183 -0.004170 -0.003565]
+[INFO] [1795780577.350306688] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.008183 -0.004170 -0.003565]
+[INFO] [1795780577.374973422] [CLaserOdometry2D]: execution time (ms): 24.590288
+[INFO] [1795780577.375255433] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.008092 -0.004537 -0.012855]
+[INFO] [1795780577.375293255] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.008092 -0.004537 -0.012855]
+[INFO] [1795780577.392419177] [CLaserOdometry2D]: execution time (ms): 16.083175
+[INFO] [1795780577.392756059] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.008277 -0.004606 -0.007607]
+[INFO] [1795780577.392871175] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.008277 -0.004606 -0.007607]
+[INFO] [1795780577.410388701] [CLaserOdometry2D]: execution time (ms): 17.313722
+[INFO] [1795780577.410637384] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.008542 -0.004535 -0.007262]
+[INFO] [1795780577.410691440] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.008542 -0.004535 -0.007262]
+[INFO] [1795780577.418318554] [CLaserOdometry2D]: execution time (ms): 7.576049
+[INFO] [1795780577.420503963] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.008341 -0.004439 -0.003914]
+[INFO] [1795780577.420563851] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.008341 -0.004439 -0.003914]
+[INFO] [1795780577.437066093] [CLaserOdometry2D]: execution time (ms): 16.463447
+[INFO] [1795780577.437333941] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.008491 -0.004239 -0.000657]
+[INFO] [1795780577.437409394] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.008491 -0.004239 -0.000657]
+[INFO] [1795780577.464871575] [CLaserOdometry2D]: execution time (ms): 27.407232
+[INFO] [1795780577.465177151] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.009094 -0.003939 0.003600]
+[INFO] [1795780577.465260873] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.009094 -0.003939 0.003600]
+[INFO] [1795780577.476733399] [CLaserOdometry2D]: execution time (ms): 11.430362
+[INFO] [1795780577.477232347] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.008749 -0.004309 0.003945]
+[INFO] [1795780577.477325995] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.008749 -0.004309 0.003945]
+[INFO] [1795780577.489628196] [CLaserOdometry2D]: execution time (ms): 12.247490
+[INFO] [1795780577.489951181] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.008585 -0.004498 -0.001448]
+[INFO] [1795780577.489999280] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.008585 -0.004498 -0.001448]
+[INFO] [1795780577.504710683] [CLaserOdometry2D]: execution time (ms): 13.725819
+[INFO] [1795780577.508159582] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.008880 -0.003867 0.004542]
+[INFO] [1795780577.508338061] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.008880 -0.003867 0.004542]
+[INFO] [1795780577.534966132] [CLaserOdometry2D]: execution time (ms): 26.562834
+[INFO] [1795780577.535584690] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.012953 -0.001570 -0.002198]
+[INFO] [1795780577.535676715] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.012953 -0.001570 -0.002198]
+[INFO] [1795780577.564674442] [CLaserOdometry2D]: execution time (ms): 28.946385
+[INFO] [1795780577.567053504] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.008394 -0.003820 0.004206]
+[INFO] [1795780577.567658251] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.008394 -0.003820 0.004206]
+[INFO] [1795780577.583724088] [CLaserOdometry2D]: execution time (ms): 15.991423
+[INFO] [1795780577.584073910] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.009211 -0.004424 -0.005547]
+[INFO] [1795780577.584154584] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.009211 -0.004424 -0.005547]
+[INFO] [1795780577.604670681] [CLaserOdometry2D]: execution time (ms): 20.462531
+[INFO] [1795780577.604977145] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.009161 -0.004112 0.012768]
+[INFO] [1795780577.605109316] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.009161 -0.004112 0.012768]
+[INFO] [1795780577.620647279] [CLaserOdometry2D]: execution time (ms): 15.475741
+[INFO] [1795780577.621227983] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.009181 -0.003807 0.012423]
+[INFO] [1795780577.621677785] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.009181 -0.003807 0.012423]
+[INFO] [1795780577.631903597] [CLaserOdometry2D]: execution time (ms): 9.051324
+[INFO] [1795780577.632097268] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.009229 -0.003509 0.009203]
+[INFO] [1795780577.632128355] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.009229 -0.003509 0.009203]
+[INFO] [1795780577.652225323] [CLaserOdometry2D]: execution time (ms): 10.752537
+[INFO] [1795780577.652454899] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.009407 -0.003995 0.012132]
+[INFO] [1795780577.652494541] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.009407 -0.003995 0.012132]
+[INFO] [1795780577.666003792] [CLaserOdometry2D]: execution time (ms): 13.429633
+[INFO] [1795780577.666673566] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.008974 -0.004045 0.017526]
+[INFO] [1795780577.666797372] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.008974 -0.004045 0.017526]
+[INFO] [1795780577.684068264] [CLaserOdometry2D]: execution time (ms): 17.213954
+[INFO] [1795780577.684541496] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.008793 -0.004488 0.016835]
+[INFO] [1795780577.684810964] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.008793 -0.004488 0.016835]
+[INFO] [1795780577.695756091] [CLaserOdometry2D]: execution time (ms): 10.856535
+[INFO] [1795780577.696354246] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.008640 -0.004354 0.012898]
+[INFO] [1795780577.696484953] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.008640 -0.004354 0.012898]
+[INFO] [1795780577.710502683] [CLaserOdometry2D]: execution time (ms): 13.910224
+[INFO] [1795780577.710750043] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.008189 -0.004665 0.007039]
+[INFO] [1795780577.710794248] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.008189 -0.004665 0.007039]
+[INFO] [1795780577.732687751] [CLaserOdometry2D]: execution time (ms): 21.846159
+[INFO] [1795780577.733202192] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.008302 -0.004530 -0.000003]
+[INFO] [1795780577.733294779] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.008302 -0.004530 -0.000003]
+[INFO] [1795780577.754508842] [CLaserOdometry2D]: execution time (ms): 19.213325
+[INFO] [1795780577.754859541] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.009114 -0.003997 -0.007237]
+[INFO] [1795780577.754933300] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.009114 -0.003997 -0.007237]
+[INFO] [1795780577.774335337] [CLaserOdometry2D]: execution time (ms): 19.343267
+[INFO] [1795780577.777254355] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.008605 -0.004210 -0.009221]
+[INFO] [1795780577.777384628] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.008605 -0.004210 -0.009221]
+[INFO] [1795780577.790090151] [CLaserOdometry2D]: execution time (ms): 12.647539
+[INFO] [1795780577.791552979] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.008644 -0.004578 -0.014188]
+[INFO] [1795780577.791665437] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.008644 -0.004578 -0.014188]
+[INFO] [1795780577.808337771] [CLaserOdometry2D]: execution time (ms): 16.614755
+[INFO] [1795780577.808621093] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.008590 -0.004515 -0.019083]
+[INFO] [1795780577.808678752] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.008590 -0.004515 -0.019083]
+[INFO] [1795780577.821034461] [CLaserOdometry2D]: execution time (ms): 12.305325
+[INFO] [1795780577.821289794] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.007901 -0.005355 -0.020809]
+[INFO] [1795780577.821371412] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.007901 -0.005355 -0.020809]
+[INFO] [1795780577.833975910] [CLaserOdometry2D]: execution time (ms): 12.546120
+[INFO] [1795780577.834214243] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.007736 -0.005232 -0.028093]
+[INFO] [1795780577.834265200] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.007736 -0.005232 -0.028093]
+[INFO] [1795780577.844144905] [CLaserOdometry2D]: execution time (ms): 9.829635
+[INFO] [1795780577.844363697] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.007597 -0.005659 -0.033628]
+[INFO] [1795780577.844410988] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.007597 -0.005659 -0.033628]
+[INFO] [1795780577.854465728] [CLaserOdometry2D]: execution time (ms): 9.981414
+[INFO] [1795780577.854698829] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.008114 -0.008427 -0.037199]
+[INFO] [1795780577.854745937] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.008114 -0.008427 -0.037199]
+[INFO] [1795780577.864787311] [CLaserOdometry2D]: execution time (ms): 9.994994
+[INFO] [1795780577.865012150] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.007494 -0.008375 -0.040652]
+[INFO] [1795780577.865068420] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.007494 -0.008375 -0.040652]
+[INFO] [1795780577.873510034] [CLaserOdometry2D]: execution time (ms): 8.320074
+[INFO] [1795780577.873771247] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.007524 -0.008265 -0.047736]
+[INFO] [1795780577.873829622] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.007524 -0.008265 -0.047736]
+[INFO] [1795780577.885753686] [CLaserOdometry2D]: execution time (ms): 11.879759
+[INFO] [1795780577.890212804] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.007633 -0.008166 -0.052823]
+[INFO] [1795780577.890366640] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.007633 -0.008166 -0.052823]
+[INFO] [1795780577.912363512] [CLaserOdometry2D]: execution time (ms): 21.934835
+[INFO] [1795780577.912644222] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.007830 -0.008621 -0.057862]
+[INFO] [1795780577.912882939] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.007830 -0.008621 -0.057862]
+[INFO] [1795780577.930635896] [CLaserOdometry2D]: execution time (ms): 17.629648
+[INFO] [1795780577.931033859] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.008582 -0.009514 -0.050594]
+[INFO] [1795780577.931108050] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.008582 -0.009514 -0.050594]
+[INFO] [1795780577.946538974] [CLaserOdometry2D]: execution time (ms): 14.140522
+[INFO] [1795780577.946779191] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.007299 -0.009766 -0.049213]
+[INFO] [1795780577.946824419] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.007299 -0.009766 -0.049213]
+[INFO] [1795780577.969861558] [CLaserOdometry2D]: execution time (ms): 22.989661
+[INFO] [1795780577.970101078] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.007363 -0.010017 -0.056988]
+[INFO] [1795780577.970168089] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.007363 -0.010017 -0.056988]
+[INFO] [1795780577.996393460] [CLaserOdometry2D]: execution time (ms): 26.166085
+[INFO] [1795780577.996640061] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.009314 -0.010816 -0.045117]
+[INFO] [1795780577.996708956] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.009314 -0.010816 -0.045117]
+[INFO] [1795780578.029005648] [CLaserOdometry2D]: execution time (ms): 29.804081
+[INFO] [1795780578.029252652] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.009587 -0.010193 -0.056897]
+[INFO] [1795780578.029314490] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.009587 -0.010193 -0.056897]
+[INFO] [1795780578.048373857] [CLaserOdometry2D]: execution time (ms): 19.005866
+[INFO] [1795780578.048600717] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.009709 -0.010615 -0.046311]
+[INFO] [1795780578.048629514] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.009709 -0.010615 -0.046311]
+[INFO] [1795780578.070874846] [CLaserOdometry2D]: execution time (ms): 22.206427
+[INFO] [1795780578.071139834] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.009775 -0.011277 -0.040929]
+[INFO] [1795780578.071197269] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.009775 -0.011277 -0.040929]
+[INFO] [1795780578.089426762] [CLaserOdometry2D]: execution time (ms): 18.115952
+[INFO] [1795780578.089657197] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.009458 -0.011157 -0.056050]
+[INFO] [1795780578.089700142] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.009458 -0.011157 -0.056050]
+[INFO] [1795780578.106770140] [CLaserOdometry2D]: execution time (ms): 16.223540
+[INFO] [1795780578.107114710] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.011031 -0.011308 -0.056964]
+[INFO] [1795780578.107175526] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.011031 -0.011308 -0.056964]
+[INFO] [1795780578.115525091] [CLaserOdometry2D]: execution time (ms): 8.281072
+[INFO] [1795780578.115747751] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.005625 -0.014205 -0.059120]
+[INFO] [1795780578.115797303] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.005625 -0.014205 -0.059120]
+[INFO] [1795780578.128849172] [CLaserOdometry2D]: execution time (ms): 12.031424
+[INFO] [1795780578.129104653] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.009113 -0.012431 -0.044788]
+[INFO] [1795780578.129150823] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.009113 -0.012431 -0.044788]
+[INFO] [1795780578.138655240] [CLaserOdometry2D]: execution time (ms): 9.456541
+[INFO] [1795780578.138886927] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.008626 -0.012750 -0.046169]
+[INFO] [1795780578.138954380] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.008626 -0.012750 -0.046169]
+[INFO] [1795780578.147235498] [CLaserOdometry2D]: execution time (ms): 8.227596
+[INFO] [1795780578.147785731] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.007992 -0.013323 -0.048511]
+[INFO] [1795780578.147871638] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.007992 -0.013323 -0.048511]
+[INFO] [1795780578.159275357] [CLaserOdometry2D]: execution time (ms): 11.275441
+[INFO] [1795780578.159462532] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.008520 -0.013069 -0.046967]
+[INFO] [1795780578.159488527] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.008520 -0.013069 -0.046967]
+[INFO] [1795780578.176076059] [CLaserOdometry2D]: execution time (ms): 16.552107
+[INFO] [1795780578.176344625] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.008705 -0.012801 -0.040800]
+[INFO] [1795780578.176405898] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.008705 -0.012801 -0.040800]
+[INFO] [1795780578.201348075] [CLaserOdometry2D]: execution time (ms): 24.740987
+[INFO] [1795780578.201581769] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.008322 -0.013478 -0.043790]
+[INFO] [1795780578.201614683] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.008322 -0.013478 -0.043790]
+[INFO] [1795780578.225574948] [CLaserOdometry2D]: execution time (ms): 23.923526
+[INFO] [1795780578.225841836] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.007456 -0.013735 -0.051633]
+[INFO] [1795780578.225901543] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.007456 -0.013735 -0.051633]
+[INFO] [1795780578.239153769] [CLaserOdometry2D]: execution time (ms): 13.129350
+[INFO] [1795780578.239452980] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.008324 -0.013324 -0.039218]
+[INFO] [1795780578.239522070] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.008324 -0.013324 -0.039218]
+[INFO] [1795780578.249349189] [CLaserOdometry2D]: execution time (ms): 9.775885
+[INFO] [1795780578.249621947] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.008443 -0.012820 -0.052942]
+[INFO] [1795780578.249672564] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.008443 -0.012820 -0.052942]

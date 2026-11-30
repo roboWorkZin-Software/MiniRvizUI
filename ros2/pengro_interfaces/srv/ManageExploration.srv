@@ -1,0 +1,5 @@
+string operation
+---
+bool success
+string message
+string state

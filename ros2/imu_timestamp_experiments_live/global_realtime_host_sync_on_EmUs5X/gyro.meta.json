@@ -1,0 +1,21 @@
+{
+  "run_id": "global_realtime_host_sync_on",
+  "configuration": {
+    "time_domain": "global",
+    "timestamp_clock_type": "realtime",
+    "timestamp_stream": "gyro",
+    "enable_sync_host_time": true,
+    "time_sync_period_sec": 60.0,
+    "nominal_rate_hz": 100.0,
+    "imu_topic": "/camera/gyro/sample"
+  },
+  "driver_timestamp_csv": "/home/thanusree/pengro-mini-rviz/ros2/imu_timestamp_experiments_live/global_realtime_host_sync_on_EmUs5X/driver_gyro.csv",
+  "capture_csv": "/home/thanusree/pengro-mini-rviz/ros2/imu_timestamp_experiments_live/global_realtime_host_sync_on_EmUs5X/gyro.csv",
+  "started_system_ns": 1795847309814106710,
+  "started_monotonic_ns": 4529688200593,
+  "finished_system_ns": 1795847324892597997,
+  "finished_monotonic_ns": 4544766691110,
+  "sample_count": 1479,
+  "termination": "duration_elapsed",
+  "timestamp_handling": "ROS header sec/nanosec are recorded unchanged."
+}

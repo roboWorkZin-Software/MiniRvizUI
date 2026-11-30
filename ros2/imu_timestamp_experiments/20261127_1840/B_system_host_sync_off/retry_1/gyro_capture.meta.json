@@ -1,0 +1,21 @@
+{
+  "run_id": "B_system_host_sync_off",
+  "configuration": {
+    "time_domain": "system",
+    "timestamp_clock_type": "realtime",
+    "timestamp_stream": "accel",
+    "enable_sync_host_time": false,
+    "time_sync_period_sec": 60.0,
+    "nominal_rate_hz": 100.0,
+    "imu_topic": "/camera/gyro_accel/sample"
+  },
+  "driver_timestamp_csv": "/home/thanusree/pengro-mini-rviz/ros2/imu_timestamp_experiments/20261127_1840/B_system_host_sync_off/retry_1/driver_timestamps_imu.csv",
+  "capture_csv": "/home/thanusree/pengro-mini-rviz/ros2/imu_timestamp_experiments/20261127_1840/B_system_host_sync_off/retry_1/gyro_capture.csv",
+  "started_system_ns": 1795786014420569806,
+  "started_monotonic_ns": 4790678637637,
+  "finished_system_ns": 1795786104635408464,
+  "finished_monotonic_ns": 4880893475588,
+  "sample_count": 0,
+  "termination": "duration_elapsed",
+  "timestamp_handling": "ROS header sec/nanosec are recorded unchanged."
+}
