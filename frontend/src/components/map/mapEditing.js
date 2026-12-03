@@ -1,4 +1,8 @@
 import { quaternionToYaw } from '../../utils/coordinateUtils.js'
+import {
+  COMPLETED_FREE_THRESHOLD,
+  COMPLETED_OCCUPIED_THRESHOLD,
+} from './OccupancyLayer.js'
 
 export function worldToGridCell(map, point) {
   const { width, height, resolution } = map?.info || {}
@@ -10,11 +14,57 @@ export function worldToGridCell(map, point) {
     return null
   }
   const yaw = quaternionToYaw(origin.orientation)
+  if (!Number.isFinite(yaw)) return null
   const dx = point.x - origin.position.x
   const dy = point.y - origin.position.y
   const x = Math.floor((dx * Math.cos(yaw) + dy * Math.sin(yaw)) / resolution)
   const y = Math.floor((-dx * Math.sin(yaw) + dy * Math.cos(yaw)) / resolution)
   return x >= 0 && x < width && y >= 0 && y < height ? { x, y } : null
+}
+
+export function gridCellToWorld(map, cell) {
+  const { width, height, resolution } = map?.info || {}
+  const origin = map?.info?.origin
+  if (!Number.isInteger(width) || !Number.isInteger(height)
+    || !Number.isFinite(resolution) || resolution <= 0
+    || !Number.isInteger(cell?.x) || !Number.isInteger(cell?.y)
+    || cell.x < 0 || cell.x >= width || cell.y < 0 || cell.y >= height
+    || !Number.isFinite(origin?.position?.x) || !Number.isFinite(origin?.position?.y)) {
+    return null
+  }
+  const yaw = quaternionToYaw(origin.orientation)
+  if (!Number.isFinite(yaw)) return null
+  const localX = (cell.x + 0.5) * resolution
+  const localY = (cell.y + 0.5) * resolution
+  return {
+    x: origin.position.x + localX * Math.cos(yaw) - localY * Math.sin(yaw),
+    y: origin.position.y + localX * Math.sin(yaw) + localY * Math.cos(yaw),
+  }
+}
+
+export function inspectOccupancyCell(map, point) {
+  const { width, height } = map?.info || {}
+  if ((!Array.isArray(map?.data) && !ArrayBuffer.isView(map?.data))
+    || map.data.length !== width * height) {
+    return { kind: 'invalid', cell: null, value: null, point: null }
+  }
+  const cell = worldToGridCell(map, point)
+  if (!cell) return { kind: 'outside', cell: null, value: null, point: null }
+  const value = Number(map.data[cell.y * width + cell.x])
+  if (!Number.isInteger(value) || value < -1 || value > 100) {
+    return { kind: 'invalid', cell, value, point: null }
+  }
+  const kind = value >= COMPLETED_OCCUPIED_THRESHOLD
+    ? 'occupied'
+    : value < 0 || value > COMPLETED_FREE_THRESHOLD
+      ? 'unknown'
+      : 'free'
+  return {
+    kind,
+    cell,
+    value,
+    point: kind === 'occupied' ? gridCellToWorld(map, cell) : null,
+  }
 }
 
 export function gridLineCells(start, end) {

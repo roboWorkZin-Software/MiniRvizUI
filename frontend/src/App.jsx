@@ -5,6 +5,7 @@ import RobotMap from './components/RobotMap.jsx'
 import LidarScanChart from './components/LidarScanChart.jsx'
 import CameraImagePreview from './components/CameraImagePreview.jsx'
 import DepthCameraPreview from './components/DepthCameraPreview.jsx'
+import WorkflowBuilder from './components/WorkflowBuilder.jsx'
 import { useRos } from './hooks/useRos.js'
 import {
   finishMappingWorkflow,
@@ -15,6 +16,15 @@ import { mapGridSignature } from './semantic/semanticMap.js'
 import { analyzeOccupancyMap, DEFAULT_TABLE_SIZE_RANGE } from './semantic/mapGeometry.js'
 import { DEFAULT_COMPLETED_MAP_COLOR } from './components/map/OccupancyLayer.js'
 import { paintGridRegion, paintGridStroke } from './components/map/mapEditing.js'
+import {
+  CHECKPOINT_CATEGORIES,
+  hasDuplicateCheckpointId,
+  loadCheckpoints,
+  migrateCheckpoints,
+  saveCheckpoints,
+  suggestCheckpointId,
+} from './checkpoints/checkpointStore.js'
+import { migrateWorkflowMapId } from './workflows/workflowStore.js'
 import './App.css'
 
 const DEFAULT_URL = 'ws://localhost:9090'
@@ -69,6 +79,10 @@ function App() {
   const [savedMaps, setSavedMaps] = useState([])
   const [selectedSavedMap, setSelectedSavedMap] = useState('')
   const [loadedMap, setLoadedMap] = useState(null)
+  const [initialPoseMode, setInitialPoseMode] = useState(false)
+  const [initialPosePreview, setInitialPosePreview] = useState(null)
+  const [checkpoints, setCheckpoints] = useState([])
+  const [checkpointMenu, setCheckpointMenu] = useState(null)
   const [completedMapColor, setCompletedMapColor] = useState(() => {
     const savedColor = localStorage.getItem(COMPLETED_MAP_COLOR_STORAGE_KEY)
     return /^#[0-9a-f]{6}$/i.test(savedColor || '')
@@ -188,6 +202,10 @@ function App() {
     try {
       const readiness = await ros.startMapping()
       setLoadedMap(null)
+      setInitialPoseMode(false)
+      setInitialPosePreview(null)
+      setCheckpointMenu(null)
+      setCheckpoints([])
       setEditorMap(null)
       setEditSelection(null)
       setUndoStack([])
@@ -270,6 +288,152 @@ function App() {
     }
   }
 
+  function startInitialPoseMode() {
+    if (!loadedMap?.name || !mapForViewReady) {
+      setMappingMessage({ kind: 'error', text: 'Load a saved map before setting its initial pose.' })
+      return
+    }
+    setInitialPoseMode(true)
+    setInitialPosePreview(null)
+    setMappingMessage({ kind: 'success', text: 'Click a map position, then move and click to set heading.' })
+  }
+
+  function cancelInitialPose() {
+    setInitialPoseMode(false)
+    setInitialPosePreview(null)
+  }
+
+  function confirmInitialPose() {
+    if (!initialPosePreview) return
+    try {
+      ros.publishInitialPose(initialPosePreview, mapForViewFrame || 'map')
+      setMappingMessage({
+        kind: 'success',
+        text: `Published initial pose at x ${initialPosePreview.x.toFixed(3)}, y ${initialPosePreview.y.toFixed(3)} m in ${mapForViewFrame || 'map'}.`,
+      })
+      setInitialPoseMode(false)
+      setInitialPosePreview(null)
+    } catch (error) {
+      setMappingMessage({ kind: 'error', text: error.message })
+    }
+  }
+
+  function openCheckpointCreate(point) {
+    if (!loadedMap?.name || mappingState !== 'completed' || editorMap) {
+      setMappingMessage({
+        kind: 'error',
+        text: 'Load a saved map before creating obstacle checkpoints.',
+      })
+      return
+    }
+    setCheckpointMenu({
+      mode: 'create',
+      mapId: loadedMap.name,
+      point,
+      id: suggestCheckpointId(checkpoints, 'Table'),
+      name: '',
+      category: 'Table',
+      yaw: 0,
+      autoId: true,
+    })
+  }
+
+  function changeCheckpointCategory(category) {
+    setCheckpointMenu((current) => {
+      if (!current) return current
+      return {
+        ...current,
+        category,
+        id: current.autoId
+          ? suggestCheckpointId(checkpoints, category)
+          : current.id,
+      }
+    })
+  }
+
+  function openCheckpointEdit(checkpoint) {
+    setCheckpointMenu({
+      mode: 'edit',
+      checkpoint,
+      mapId: checkpoint.mapId,
+      point: { x: checkpoint.x, y: checkpoint.y },
+      id: checkpoint.id,
+      name: checkpoint.name,
+      category: checkpoint.category,
+      yaw: checkpoint.yaw,
+    })
+  }
+
+  function saveCheckpoint() {
+    if (!checkpointMenu) return
+    const id = checkpointMenu.id.trim()
+    const name = checkpointMenu.name.trim()
+    if (!id || !name) {
+      setMappingMessage({ kind: 'error', text: 'Enter both a checkpoint ID and name.' })
+      return
+    }
+    if (hasDuplicateCheckpointId(
+      checkpoints,
+      id,
+      checkpointMenu.mode === 'edit' ? checkpointMenu.checkpoint.id : '',
+    )) {
+      setMappingMessage({ kind: 'error', text: `Checkpoint ID "${id}" already exists on this map.` })
+      return
+    }
+    const mapId = loadedMap?.name || checkpointMenu.mapId
+    if (!mapId) return
+    let next
+    if (checkpointMenu.mode === 'edit') {
+      next = checkpoints.map((checkpoint) => checkpoint.id === checkpointMenu.checkpoint.id
+        ? {
+          ...checkpoint,
+          id,
+          name,
+          category: checkpointMenu.category,
+          x: checkpointMenu.point.x,
+          y: checkpointMenu.point.y,
+          yaw: checkpointMenu.yaw,
+        }
+        : checkpoint)
+    } else {
+      next = [...checkpoints, {
+        mapId,
+        id,
+        name,
+        category: checkpointMenu.category,
+        x: checkpointMenu.point.x,
+        y: checkpointMenu.point.y,
+        yaw: checkpointMenu.yaw,
+        createdAt: new Date().toISOString(),
+      }]
+    }
+    try {
+      saveCheckpoints(mapId, next)
+    } catch (error) {
+      setMappingMessage({ kind: 'error', text: error.message })
+      return
+    }
+    setCheckpoints(next)
+    setCheckpointMenu(null)
+    setMappingMessage({ kind: 'success', text: `${checkpointMenu.mode === 'edit' ? 'Updated' : 'Saved'} checkpoint "${id}".` })
+  }
+
+  function deleteCheckpoint() {
+    if (!checkpointMenu?.checkpoint) return
+    if (!window.confirm(`Delete checkpoint "${checkpointMenu.checkpoint.id}"?`)) return
+    const next = checkpoints.filter((checkpoint) => checkpoint.id !== checkpointMenu.checkpoint.id)
+    const mapId = loadedMap?.name || checkpointMenu.mapId
+    try {
+      saveCheckpoints(mapId, next)
+    } catch (error) {
+      setMappingMessage({ kind: 'error', text: error.message })
+      return
+    }
+    setCheckpoints(next)
+    setCheckpointMenu(null)
+    setMappingMessage({ kind: 'success', text: `Deleted checkpoint "${checkpointMenu.checkpoint.id}".` })
+  }
+
   async function saveMap() {
     const name = mapName.trim()
     if (!name) {
@@ -296,10 +460,26 @@ function App() {
       setSavedMaps(workflow.mapNames)
       if (workflow.cancelled) return
       const { map: savedMap, mapNames } = workflow.result
+      let savedMapCheckpoints = []
+      let checkpointStorageError = null
+      try {
+        savedMapCheckpoints = loadCheckpoints(name)
+      } catch (error) {
+        checkpointStorageError = error
+      }
       setSavedMaps(mapNames)
       setSelectedSavedMap(name)
       setLoadedMap({ name, map: savedMap })
-      setMappingMessage({ kind: 'success', text: `Saved "${name}" as a ROS-compatible YAML/PGM map.` })
+      setInitialPoseMode(false)
+      setInitialPosePreview(null)
+      setCheckpointMenu(null)
+      setCheckpoints(savedMapCheckpoints)
+      setMappingMessage(checkpointStorageError
+        ? {
+          kind: 'error',
+          text: `Saved "${name}", but could not load its checkpoints: ${checkpointStorageError.message}`,
+        }
+        : { kind: 'success', text: `Saved "${name}" as a ROS-compatible YAML/PGM map.` })
     } catch (error) {
       setMappingMessage({ kind: 'error', text: `Could not save map: ${error.message}` })
     } finally {
@@ -320,8 +500,19 @@ function App() {
         mapNames,
         mapColor,
       } = await ros.loadStoredMap(selectedSavedMap)
+      let loadedCheckpoints = []
+      let checkpointStorageError = null
+      try {
+        loadedCheckpoints = loadCheckpoints(selectedSavedMap)
+      } catch (error) {
+        checkpointStorageError = error
+      }
       setSavedMaps(mapNames)
       setLoadedMap({ name: selectedSavedMap, map: storedMap })
+      setInitialPoseMode(false)
+      setInitialPosePreview(null)
+      setCheckpointMenu(null)
+      setCheckpoints(loadedCheckpoints)
       const restoredMapColor = /^#[0-9a-f]{6}$/i.test(mapColor || '')
         ? mapColor
         : completedMapColor
@@ -333,10 +524,15 @@ function App() {
       setUndoStack([])
       setRedoStack([])
       setMappingState('completed')
-      setMappingMessage({
-        kind: 'success',
-        text: `Loaded saved map "${selectedSavedMap}" for display. SLAM localization was not resumed.`,
-      })
+      setMappingMessage(checkpointStorageError
+        ? {
+          kind: 'error',
+          text: `Loaded "${selectedSavedMap}", but could not load its checkpoints: ${checkpointStorageError.message}`,
+        }
+        : {
+          kind: 'success',
+          text: `Loaded saved map "${selectedSavedMap}" for display. Click or long-press a black occupied cell to create a checkpoint. SLAM localization was not resumed.`,
+        })
     } catch (error) {
       setMappingMessage({ kind: 'error', text: `Could not load map: ${error.message}` })
     } finally {
@@ -369,7 +565,27 @@ function App() {
       setLoadedMap((current) => current?.name === selectedSavedMap
         ? { ...current, name: newName }
         : current)
-      setMappingMessage({ kind: 'success', text: `Renamed map to "${newName}".` })
+      let checkpointStorageError = null
+      let renamedCheckpoints = []
+      try {
+        migrateCheckpoints(selectedSavedMap, newName)
+        renamedCheckpoints = loadCheckpoints(newName)
+      } catch (error) {
+        checkpointStorageError = error
+      }
+      let workflowStorageError = null
+      try {
+        migrateWorkflowMapId(selectedSavedMap, newName)
+      } catch (error) {
+        workflowStorageError = error
+      }
+      setCheckpoints(renamedCheckpoints)
+      setMappingMessage(checkpointStorageError || workflowStorageError
+        ? {
+          kind: 'error',
+          text: `Renamed the map, but saved location references could not be migrated: ${(checkpointStorageError || workflowStorageError).message}`,
+        }
+        : { kind: 'success', text: `Renamed map to "${newName}".` })
     } catch (error) {
       setMappingMessage({ kind: 'error', text: `Could not rename map: ${error.message}` })
     } finally {
@@ -388,11 +604,23 @@ function App() {
     try {
       const deletedName = selectedSavedMap
       const names = await ros.deleteStoredMap(deletedName)
+      let checkpointStorageError = null
+      try {
+        saveCheckpoints(deletedName, [])
+      } catch (error) {
+        checkpointStorageError = error
+      }
       setSavedMaps(names)
       setSelectedSavedMap(names[0] || '')
       setMapName(names[0] || '')
       setLoadedMap((current) => current?.name === deletedName ? null : current)
-      setMappingMessage({ kind: 'success', text: `Deleted map "${deletedName}".` })
+      if (loadedMap?.name === deletedName) setCheckpoints([])
+      setMappingMessage(checkpointStorageError
+        ? {
+          kind: 'error',
+          text: `Deleted map "${deletedName}", but could not clear its checkpoints: ${checkpointStorageError.message}`,
+        }
+        : { kind: 'success', text: `Deleted map "${deletedName}".` })
     } catch (error) {
       setMappingMessage({ kind: 'error', text: `Could not delete map: ${error.message}` })
     } finally {
@@ -694,7 +922,42 @@ function App() {
                       >
                         Refresh
                       </button>
+                      {loadedMap?.name && mapForViewReady && (
+                        <button
+                          type="button"
+                          className="map-workflow-button"
+                          onClick={initialPoseMode ? cancelInitialPose : startInitialPoseMode}
+                          disabled={Boolean(mappingBusy) || !rosConnected || Boolean(editorMap)}
+                        >
+                          {initialPoseMode ? 'Cancel Initial Pose' : 'Set Robot Position'}
+                        </button>
+                      )}
                     </section>
+                  )}
+                  {initialPoseMode && initialPosePreview && (
+                    <div className="initial-pose-controls">
+                      <strong>
+                        Initial pose: x {initialPosePreview.x.toFixed(3)} · y {initialPosePreview.y.toFixed(3)} m
+                      </strong>
+                      <label>
+                        Heading
+                        <input
+                          type="range"
+                          min="-180"
+                          max="180"
+                          step="1"
+                          value={Math.round(initialPosePreview.yaw * 180 / Math.PI)}
+                          onChange={(event) => setInitialPosePreview((current) => (
+                            current
+                              ? { ...current, yaw: Number(event.target.value) * Math.PI / 180 }
+                              : current
+                          ))}
+                        />
+                        <span>{Math.round(initialPosePreview.yaw * 180 / Math.PI)}°</span>
+                      </label>
+                      <button type="button" className="map-workflow-button" onClick={confirmInitialPose}>Confirm</button>
+                      <button type="button" className="map-workflow-button map-workflow-secondary" onClick={cancelInitialPose}>Cancel</button>
+                    </div>
                   )}
                 </div>
                 {mappingMessage && (
@@ -703,6 +966,72 @@ function App() {
                   </p>
                 )}
               </div>
+              {checkpointMenu && (
+                <div className="checkpoint-dialog" role="dialog" aria-modal="true" aria-label="Checkpoint details">
+                  <div className="checkpoint-dialog-heading">
+                    <strong>{checkpointMenu.mode === 'edit' ? 'Checkpoint Details' : 'Create Checkpoint'}</strong>
+                    <button type="button" className="panel-action" onClick={() => setCheckpointMenu(null)}>Close</button>
+                  </div>
+                  <label className="semantic-field">
+                    Checkpoint Name
+                    <input
+                      type="text"
+                      value={checkpointMenu.name}
+                      placeholder="Table Space 01"
+                      onChange={(event) => setCheckpointMenu((current) => ({ ...current, name: event.target.value }))}
+                    />
+                  </label>
+                  <label className="semantic-field">
+                    Checkpoint ID
+                    <input
+                      type="text"
+                      value={checkpointMenu.id}
+                      placeholder="TABLE_01"
+                      onChange={(event) => setCheckpointMenu((current) => ({
+                        ...current,
+                        id: event.target.value,
+                        autoId: false,
+                      }))}
+                    />
+                  </label>
+                  <label className="semantic-field">
+                    Checkpoint Category
+                    <select
+                      value={checkpointMenu.category}
+                      onChange={(event) => changeCheckpointCategory(event.target.value)}
+                    >
+                      {CHECKPOINT_CATEGORIES.map((category) => (
+                        <option key={category} value={category}>{category}</option>
+                      ))}
+                    </select>
+                  </label>
+                  <label className="semantic-field">
+                    Orientation
+                    <input
+                      type="range"
+                      min="-180"
+                      max="180"
+                      step="1"
+                      value={Math.round(checkpointMenu.yaw * 180 / Math.PI)}
+                      onChange={(event) => setCheckpointMenu((current) => ({
+                        ...current,
+                        yaw: Number(event.target.value) * Math.PI / 180,
+                      }))}
+                    />
+                  </label>
+                  <div className="checkpoint-coordinates">
+                    {checkpointMenu.point.x.toFixed(3)} m, {checkpointMenu.point.y.toFixed(3)} m · {checkpointMenu.mapId}
+                  </div>
+                  <div className="checkpoint-dialog-actions">
+                    {checkpointMenu.mode === 'edit' && (
+                      <button type="button" className="map-workflow-button map-workflow-secondary danger-action" onClick={deleteCheckpoint}>Delete</button>
+                    )}
+                    <button type="button" className="map-workflow-button" onClick={saveCheckpoint}>
+                      {checkpointMenu.mode === 'edit' ? 'Save Changes' : 'Save Checkpoint'}
+                    </button>
+                  </div>
+                </div>
+              )}
               <div className={`visualization-layout mapping-workflow-layout ${mappingState !== 'ready' ? 'mapping-session-active' : ''}`}>
                 <section className="map-column" aria-label="SLAM occupancy map">
                   <RobotMap
@@ -736,6 +1065,32 @@ function App() {
                     trackedPeople={ros.data.trackedPeople}
                     onMousePosition={ros.setMousePosition}
                     mousePosition={ros.mousePosition}
+                    initialPoseMode={initialPoseMode}
+                    initialPosePreview={initialPosePreview}
+                    onInitialPosePosition={(point) => setInitialPosePreview({ ...point, yaw: 0 })}
+                    onInitialPoseHeading={(yaw) => setInitialPosePreview((current) => (
+                      current ? { ...current, yaw } : current
+                    ))}
+                    checkpoints={checkpoints}
+                    selectedCheckpointId={checkpointMenu?.checkpoint?.id || ''}
+                    selectedObstaclePoint={checkpointMenu?.mode === 'create' ? checkpointMenu.point : null}
+                    checkpointSelectionEnabled={Boolean(
+                      loadedMap?.name
+                      && mappingState === 'completed'
+                      && !editorMap
+                      && !initialPoseMode,
+                    )}
+                    onCreateCheckpoint={openCheckpointCreate}
+                    onInvalidCheckpointSelection={(kind) => {
+                      const message = {
+                        free: 'That cell is free space. Select a black occupied cell to create a checkpoint.',
+                        unknown: 'That cell is unknown. Checkpoints can only be created on black occupied cells.',
+                        outside: 'That position is outside the loaded OccupancyGrid.',
+                        invalid: 'The loaded OccupancyGrid is invalid; checkpoint selection is unavailable.',
+                      }[kind] || 'That cell is not a valid occupied cell.'
+                      setMappingMessage({ kind: 'error', text: message })
+                    }}
+                    onSelectCheckpoint={openCheckpointEdit}
                   />
                 </section>
               </div>
@@ -843,6 +1198,16 @@ function App() {
                 </aside>
               </div>
             </>
+          )}
+          {activeSection === 'Robot Workflow Builder' && (
+            <WorkflowBuilder
+              semanticMap={semanticMap}
+              checkpoints={checkpoints}
+              mapId={loadedMap?.name || ''}
+              initialSavedMapNames={savedMaps}
+              listStoredMaps={ros.listStoredMaps}
+              rosConnected={ros.connected}
+            />
           )}
         </div>
       </main>

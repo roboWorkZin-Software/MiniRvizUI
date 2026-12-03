@@ -1,5 +1,5 @@
 import {
-  Activity, Camera, Compass, LayoutDashboard, Map, Radio, Settings,
+  Activity, Camera, Compass, GitBranch, LayoutDashboard, Map, Radio, Settings,
 } from 'lucide-react'
 
 const navigation = [
@@ -7,6 +7,7 @@ const navigation = [
   { label: 'Map', icon: Map },
   { label: 'Sensors', icon: Camera },
   { label: 'Navigation', icon: Compass },
+  { label: 'Robot Workflow Builder', icon: GitBranch },
 ]
 
 export default function Sidebar({ activeSection, onNavigate, onSettings }) {

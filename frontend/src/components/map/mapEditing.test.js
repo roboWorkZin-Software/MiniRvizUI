@@ -1,7 +1,9 @@
 import assert from 'node:assert/strict'
 import test from 'node:test'
 import {
+  gridCellToWorld,
   gridLineCells,
+  inspectOccupancyCell,
   paintGridRegion,
   paintGridStroke,
   worldToGridCell,
@@ -23,6 +25,33 @@ const map = {
 test('converts rotated map-frame points into OccupancyGrid cells', () => {
   assert.deepEqual(worldToGridCell(map, { x: 0.75, y: -1.75 }), { x: 0, y: 0 })
   assert.equal(worldToGridCell(map, { x: 3, y: 1 }), null)
+})
+
+test('classifies actual occupancy values and returns the occupied cell center in the map frame', () => {
+  const occupancyMap = {
+    ...map,
+    data: [65, 0, -1, 50, 100, 25, 64, 26, 0, 0, 0, 0],
+  }
+  const firstCellCenter = gridCellToWorld(occupancyMap, { x: 0, y: 0 })
+  assert.ok(Math.abs(firstCellCenter.x - 0.75) < 1e-10)
+  assert.ok(Math.abs(firstCellCenter.y + 1.75) < 1e-10)
+  assert.deepEqual(inspectOccupancyCell(occupancyMap, firstCellCenter), {
+    kind: 'occupied',
+    cell: { x: 0, y: 0 },
+    value: 65,
+    point: firstCellCenter,
+  })
+  assert.equal(inspectOccupancyCell(
+    occupancyMap,
+    gridCellToWorld(occupancyMap, { x: 1, y: 0 }),
+  ).kind, 'free')
+  assert.equal(inspectOccupancyCell(
+    occupancyMap,
+    gridCellToWorld(occupancyMap, { x: 2, y: 0 }),
+  ).kind, 'unknown')
+  occupancyMap.data[0] = 101
+  assert.equal(inspectOccupancyCell(occupancyMap, firstCellCenter).kind, 'invalid')
+  assert.equal(inspectOccupancyCell(occupancyMap, { x: 3, y: 1 }).kind, 'outside')
 })
 
 test('rasterizes a continuous grid line with Bresenham cells', () => {

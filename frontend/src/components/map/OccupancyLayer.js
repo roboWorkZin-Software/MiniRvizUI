@@ -29,8 +29,8 @@ export const OCCUPANCY_PALETTES = {
 }
 
 const rasterCache = new WeakMap()
-const COMPLETED_FREE_THRESHOLD = 25
-const COMPLETED_OCCUPIED_THRESHOLD = 65
+export const COMPLETED_FREE_THRESHOLD = 25
+export const COMPLETED_OCCUPIED_THRESHOLD = 65
 
 export const DEFAULT_COMPLETED_MAP_COLOR = OCCUPANCY_PALETTES.completed.occupied
 

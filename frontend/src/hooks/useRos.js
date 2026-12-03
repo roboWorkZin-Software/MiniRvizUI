@@ -17,6 +17,7 @@ import {
   lookupTransform,
   poseTo2D,
   stampToSeconds,
+  initialPoseMessage,
 } from '../utils/coordinateUtils.js'
 import {
   getMapData,
@@ -105,6 +106,7 @@ export function useRos(url) {
   const [data, setData] = useState(initialData)
   const [mousePosition, setMousePosition] = useState(null)
   const semanticMapPublisherRef = useRef(null)
+  const initialPosePublisherRef = useRef(null)
   const mappingServicesRef = useRef(null)
   const depthMeasurementServiceRef = useRef(null)
   const mapUpdateWaitersRef = useRef(new Set())
@@ -159,6 +161,12 @@ export function useRos(url) {
       messageType: ROS_TOPICS.semanticMap.messageType,
       queue_length: 1,
     })
+    const initialPosePublisher = new Topic({
+      ros,
+      name: ROS_TOPICS.initialPose.name,
+      messageType: ROS_TOPICS.initialPose.messageType,
+      queue_length: 1,
+    })
     const detectionPublishersService = new Service({
       ros,
       name: ROS_SERVICES.publishers.name,
@@ -182,6 +190,7 @@ export function useRos(url) {
         serviceType: ROS_SERVICES.measureDepth.serviceType,
     })
     semanticMapPublisherRef.current = semanticMapPublisher
+    initialPosePublisherRef.current = initialPosePublisher
 
     const resetRosData = () => {
       mapFrame = 'map'
@@ -272,6 +281,7 @@ export function useRos(url) {
       })
       setConnection({ url, status: 'connected', error: '' })
       semanticMapPublisher.advertise()
+      initialPosePublisher.advertise()
       window.clearInterval(detectionAvailabilityInterval)
       refreshDetectionAvailability()
       detectionAvailabilityInterval = window.setInterval(
@@ -1147,7 +1157,9 @@ export function useRos(url) {
       mapUpdateWaiters.clear()
       subscriptions.forEach((topic) => topic.unsubscribe())
       semanticMapPublisher.unadvertise()
+      initialPosePublisher.unadvertise()
       semanticMapPublisherRef.current = null
+      initialPosePublisherRef.current = null
       mappingServicesRef.current = null
       depthMeasurementServiceRef.current = null
       ros.close()
@@ -1342,6 +1354,18 @@ export function useRos(url) {
       }))
     }
   }, [connectionState.status])
+  const publishInitialPose = useCallback((pose, frameId = 'map') => {
+    if (connectionState.status !== 'connected' || !initialPosePublisherRef.current) {
+      throw new Error('Connect to ROS before publishing an initial pose.')
+    }
+    if (!Number.isFinite(pose?.x) || !Number.isFinite(pose?.y)
+      || !Number.isFinite(pose?.yaw)) {
+      throw new Error('The initial pose position or heading is invalid.')
+    }
+    const message = initialPoseMessage(pose, frameId)
+    if (!message) throw new Error('The initial pose position or heading is invalid.')
+    initialPosePublisherRef.current.publish(message)
+  }, [connectionState.status])
 
   return {
     status: connectionState.status,
@@ -1350,6 +1374,7 @@ export function useRos(url) {
     data: { ...currentData, distance },
     semanticMapSyncError: currentData.semanticMapSyncError,
     publishSemanticMap,
+    publishInitialPose,
     startMapping,
     finishMapping,
     startExploration,

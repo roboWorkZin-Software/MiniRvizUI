@@ -21,6 +21,7 @@ export const ROS_TOPICS = {
     },
   },
   amclPose: { name: '/amcl_pose', messageType: 'geometry_msgs/msg/PoseWithCovarianceStamped' },
+  initialPose: { name: '/initialpose', messageType: 'geometry_msgs/msg/PoseWithCovarianceStamped' },
   path: { name: '/plan', messageType: 'nav_msgs/msg/Path' },
   goal: { name: '/goal_pose', messageType: 'geometry_msgs/msg/PoseStamped' },
   navigationStatus: { name: '/navigate_to_pose/_action/status', messageType: 'action_msgs/msg/GoalStatusArray' },

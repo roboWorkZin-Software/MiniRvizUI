@@ -3,6 +3,40 @@ export function quaternionToYaw(orientation = {}) {
   return Math.atan2(2 * (w * z + x * y), 1 - 2 * (y * y + z * z))
 }
 
+export function yawToQuaternion(yaw = 0) {
+  return {
+    x: 0,
+    y: 0,
+    z: Math.sin(yaw / 2),
+    w: Math.cos(yaw / 2),
+  }
+}
+
+export function initialPoseMessage(pose, frameId = 'map') {
+  if (!Number.isFinite(pose?.x) || !Number.isFinite(pose?.y)
+    || !Number.isFinite(pose?.yaw)) return null
+  return {
+    header: {
+      frame_id: frameId || 'map',
+      stamp: { sec: 0, nanosec: 0 },
+    },
+    pose: {
+      pose: {
+        position: { x: pose.x, y: pose.y, z: 0 },
+        orientation: yawToQuaternion(pose.yaw),
+      },
+      covariance: [
+        0.25, 0, 0, 0, 0, 0,
+        0, 0.25, 0, 0, 0, 0,
+        0, 0, 0, 0, 0, 0,
+        0, 0, 0, 0, 0, 0,
+        0, 0, 0, 0, 0, 0,
+        0, 0, 0, 0, 0, 0.06853891945200942,
+      ],
+    },
+  }
+}
+
 export function poseTo2D(pose) {
   const position = pose?.position
   if (!position || !Number.isFinite(position.x) || !Number.isFinite(position.y)) return null

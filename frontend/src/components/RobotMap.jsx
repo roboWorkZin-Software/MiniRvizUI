@@ -2,7 +2,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { Grid2X2, Minus, Plus, RotateCcw } from 'lucide-react'
 import { quaternionToYaw } from '../utils/coordinateUtils.js'
 import { drawLabel } from './map/drawingUtils.js'
-import { worldToGridCell } from './map/mapEditing.js'
+import { inspectOccupancyCell, worldToGridCell } from './map/mapEditing.js'
 import { drawLidarPoints } from './map/LidarLayer.js'
 import {
   drawMapGeometry,
@@ -18,7 +18,15 @@ import {
 } from './map/DetectionLayer.js'
 import TableTopView from './map/TableTopView.jsx'
 import { getDetectionStatusPresentation } from './map/detectionStatus.js'
-import { drawNavigationGoal, drawPlannedPath, drawRobot, drawTrackedPeople } from './map/RobotLayer.js'
+import {
+  drawCheckpoints,
+  drawInitialPosePreview,
+  drawSelectedObstacle,
+  drawNavigationGoal,
+  drawPlannedPath,
+  drawRobot,
+  drawTrackedPeople,
+} from './map/RobotLayer.js'
 import { drawAnnotationSelection, drawSemanticMap } from './map/SemanticLayer.js'
 import '../styles/map.css'
 
@@ -174,10 +182,18 @@ export default function RobotMap({
   onMousePosition = () => {}, mousePosition, semanticMap, annotationMode, activeTool, onCreateAnnotation,
   selectedObject, onSelectObject, onObjectChange, onDeleteObject, trackedPeople = [],
   tableCandidates = [], selectedCandidateId, onSelectCandidate = () => {},
+  initialPoseMode = false, initialPosePreview = null,
+  onInitialPosePosition = () => {}, onInitialPoseHeading = () => {},
+  checkpoints = [], selectedCheckpointId = '',
+  checkpointSelectionEnabled = false, selectedObstaclePoint = null,
+  onCreateCheckpoint = () => {}, onInvalidCheckpointSelection = () => {},
+  onSelectCheckpoint = () => {},
 }) {
   const canvasRef = useRef(null)
   const overlayCanvasRef = useRef(null)
   const dragRef = useRef(null)
+  const longPressTimerRef = useRef(null)
+  const checkpointPressRef = useRef(null)
   const lastDetectionRenderDiagnostic = useRef('')
   const autoFitMapFrame = useRef('')
   const userAdjustedView = useRef(false)
@@ -201,6 +217,10 @@ export default function RobotMap({
   const occupancyPresentation = mappingMode
     ? mappingState === 'completed' ? 'completed' : 'live'
     : 'classic'
+
+  useEffect(() => () => {
+    window.clearTimeout(longPressTimerRef.current)
+  }, [])
   const occupancyPalette = useMemo(
     () => getOccupancyPalette(occupancyPresentation, completedMapColor),
     [completedMapColor, occupancyPresentation],
@@ -500,10 +520,21 @@ export default function RobotMap({
       ctx.restore()
     }
 
+    if (mapReady) {
+      drawCheckpoints(ctx, checkpoints, selectedCheckpointId)
+      if (initialPosePreview) drawInitialPosePreview(ctx, initialPosePreview)
+      if (selectedObstaclePoint) {
+        drawSelectedObstacle(ctx, selectedObstaclePoint, map.info.resolution)
+      }
+    }
+
     ctx.restore()
     drawScaleIndicator(ctx, ratio, dimensions.width, dimensions.height, scale)
   }, [
     dimensions,
+    checkpoints,
+    initialPosePreview,
+    selectedObstaclePoint,
     editMode,
     editSelection,
     editTool,
@@ -524,6 +555,7 @@ export default function RobotMap({
     scanOriginMap,
     scanPoints,
     selectedDetectionId,
+    selectedCheckpointId,
     showScanLayer,
     trackedPeople,
     view.panX,
@@ -591,6 +623,49 @@ export default function RobotMap({
     cursorPosition(event)
     event.currentTarget.focus()
     event.currentTarget.setPointerCapture(event.pointerId)
+
+    if (initialPoseMode && mapReady) {
+      if (initialPosePreview) {
+        onInitialPoseHeading(Math.atan2(
+          point.y - initialPosePreview.y,
+          point.x - initialPosePreview.x,
+        ))
+      } else {
+        onInitialPosePosition(point)
+      }
+      dragRef.current = { mode: 'initial-pose', pointerId: event.pointerId }
+      return
+    }
+
+    if (mapReady && checkpoints.length) {
+      const hit = [...checkpoints].reverse().find((checkpoint) =>
+        Math.hypot(point.x - checkpoint.x, point.y - checkpoint.y) <= 0.28)
+      if (hit) {
+        onSelectCheckpoint(hit)
+        dragRef.current = { mode: 'checkpoint', pointerId: event.pointerId }
+        return
+      }
+    }
+
+    if (mapReady && checkpointSelectionEnabled && !editMode) {
+      window.clearTimeout(longPressTimerRef.current)
+      checkpointPressRef.current = {
+        pointerId: event.pointerId,
+        clientX: event.clientX,
+        clientY: event.clientY,
+        point,
+        longPressed: false,
+      }
+      longPressTimerRef.current = window.setTimeout(() => {
+        const press = checkpointPressRef.current
+        if (press?.pointerId !== event.pointerId) return
+        press.longPressed = true
+        dragRef.current = { mode: 'checkpoint-selection', pointerId: event.pointerId }
+        const selection = inspectOccupancyCell(map, press.point)
+        if (selection.kind === 'occupied') onCreateCheckpoint(selection.point)
+        else onInvalidCheckpointSelection(selection.kind)
+      }, 550)
+    }
 
     if (mappingMode && editMode && mapReady) {
       if (editTool === 'pan') {
@@ -682,10 +757,24 @@ export default function RobotMap({
 
   const handlePointerMove = (event) => {
     cursorPosition(event)
+    const checkpointPress = checkpointPressRef.current
+    if (checkpointPress?.pointerId === event.pointerId
+      && Math.hypot(
+        event.clientX - checkpointPress.clientX,
+        event.clientY - checkpointPress.clientY,
+      ) > 8) {
+      window.clearTimeout(longPressTimerRef.current)
+      checkpointPressRef.current = null
+    }
     const drag = dragRef.current
     if (!drag || drag.pointerId !== event.pointerId) return
     const point = screenToWorld(event)
-    if (drag.mode === 'select-region' || drag.mode === 'edit-stroke') {
+    if (drag.mode === 'initial-pose' && initialPosePreview) {
+      onInitialPoseHeading(Math.atan2(
+        point.y - initialPosePreview.y,
+        point.x - initialPosePreview.x,
+      ))
+    } else if (drag.mode === 'select-region' || drag.mode === 'edit-stroke') {
       const cell = worldToGridCell(map, point)
       if (cell) {
         const nextDrag = { ...drag, end: cell }
@@ -718,6 +807,18 @@ export default function RobotMap({
   }
 
   const handlePointerUp = (event) => {
+    window.clearTimeout(longPressTimerRef.current)
+    const checkpointPress = checkpointPressRef.current
+    checkpointPressRef.current = null
+    if (checkpointPress?.pointerId === event.pointerId && !checkpointPress.longPressed
+      && Math.hypot(
+        event.clientX - checkpointPress.clientX,
+        event.clientY - checkpointPress.clientY,
+      ) <= 8) {
+      const selection = inspectOccupancyCell(map, checkpointPress.point)
+      if (selection.kind === 'occupied') onCreateCheckpoint(selection.point)
+      else onInvalidCheckpointSelection(selection.kind)
+    }
     const drag = dragRef.current
     if (drag?.pointerId !== event.pointerId) return
     if (drag.mode === 'select-region') {
@@ -785,7 +886,11 @@ export default function RobotMap({
         onPointerDown={handlePointerDown}
         onPointerMove={handlePointerMove}
         onPointerUp={handlePointerUp}
-        onPointerCancel={() => { dragRef.current = null }}
+        onPointerCancel={() => {
+          window.clearTimeout(longPressTimerRef.current)
+          checkpointPressRef.current = null
+          dragRef.current = null
+        }}
         onPointerLeave={() => onMousePosition(null)}
       />
       {!mappingMode && <svg

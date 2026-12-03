@@ -6,6 +6,7 @@ import {
   normalizeMap,
   transformPoint,
   worldPoseToScreenMatrix,
+  initialPoseMessage,
 } from './coordinateUtils.js'
 
 function transform(parent, child, x, y, yaw) {
@@ -104,6 +105,17 @@ test('rejects invalid pose or view values instead of fabricating screen coordina
       centerY: 0,
     },
   ), null)
+})
+
+test('builds an /initialpose-compatible map-frame message with yaw heading', () => {
+  const message = initialPoseMessage({ x: 1.25, y: -0.5, yaw: Math.PI / 2 }, 'map')
+  assert.equal(message.header.frame_id, 'map')
+  assert.deepEqual(message.header.stamp, { sec: 0, nanosec: 0 })
+  assert.deepEqual(message.pose.pose.position, { x: 1.25, y: -0.5, z: 0 })
+  assert.equal(message.pose.covariance.length, 36)
+  assert.ok(Math.abs(message.pose.pose.orientation.z - Math.SQRT1_2) < 1e-10)
+  assert.ok(Math.abs(message.pose.pose.orientation.w - Math.SQRT1_2) < 1e-10)
+  assert.equal(initialPoseMessage({ x: 1, y: 2, yaw: Number.NaN }), null)
 })
 
 function occupancyGridFixture() {
