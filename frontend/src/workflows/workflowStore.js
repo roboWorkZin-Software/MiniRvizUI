@@ -93,12 +93,12 @@ export function isWorkflow(value) {
   return true
 }
 
-export function loadWorkflows() {
+export function loadWorkflows(storageKey = WORKFLOW_STORAGE_KEY) {
   if (typeof localStorage === 'undefined') {
     throw new Error('Workflow storage is unavailable in this environment.')
   }
   try {
-    const stored = localStorage.getItem(WORKFLOW_STORAGE_KEY)
+    const stored = localStorage.getItem(storageKey)
     if (!stored) return []
     const workflows = JSON.parse(stored)
     if (!Array.isArray(workflows) || workflows.some((workflow) => !isWorkflow(workflow))) {
@@ -110,7 +110,7 @@ export function loadWorkflows() {
   }
 }
 
-export function saveWorkflows(workflows) {
+export function saveWorkflows(workflows, storageKey = WORKFLOW_STORAGE_KEY) {
   if (typeof localStorage === 'undefined') {
     throw new Error('Workflow storage is unavailable in this environment.')
   }
@@ -119,32 +119,36 @@ export function saveWorkflows(workflows) {
     throw new Error('Workflow data is invalid or contains duplicate workflow IDs.')
   }
   try {
-    localStorage.setItem(WORKFLOW_STORAGE_KEY, JSON.stringify(workflows))
+    localStorage.setItem(storageKey, JSON.stringify(workflows))
   } catch (error) {
     throw new Error(`Could not save workflows: ${error.message}`, { cause: error })
   }
 }
 
-export function storeWorkflow(workflow) {
+export function storeWorkflow(workflow, storageKey = WORKFLOW_STORAGE_KEY) {
   if (!isWorkflow(workflow)) throw new Error('Workflow data is incomplete or invalid.')
-  const workflows = loadWorkflows()
+  const workflows = loadWorkflows(storageKey)
   const existing = workflows.findIndex(({ id }) => id === workflow.id)
   const next = existing === -1
     ? [...workflows, workflow]
     : workflows.map((item, index) => index === existing ? workflow : item)
-  saveWorkflows(next)
+  saveWorkflows(next, storageKey)
   return next
 }
 
-export function removeWorkflow(workflowId) {
-  const next = loadWorkflows().filter(({ id }) => id !== workflowId)
-  saveWorkflows(next)
+export function removeWorkflow(workflowId, storageKey = WORKFLOW_STORAGE_KEY) {
+  const next = loadWorkflows(storageKey).filter(({ id }) => id !== workflowId)
+  saveWorkflows(next, storageKey)
   return next
 }
 
-export function migrateWorkflowMapId(oldMapId, newMapId) {
-  if (!oldMapId || !newMapId || oldMapId === newMapId) return loadWorkflows()
-  const workflows = loadWorkflows()
+export function migrateWorkflowMapId(
+  oldMapId,
+  newMapId,
+  storageKey = WORKFLOW_STORAGE_KEY,
+) {
+  if (!oldMapId || !newMapId || oldMapId === newMapId) return loadWorkflows(storageKey)
+  const workflows = loadWorkflows(storageKey)
   const next = workflows.map((workflow) => {
     const usesOldMap = workflow.mapId === oldMapId
       || workflow.nodes.some((node) => (
@@ -167,7 +171,7 @@ export function migrateWorkflowMapId(oldMapId, newMapId) {
       updatedAt: new Date().toISOString(),
     }
   })
-  saveWorkflows(next)
+  saveWorkflows(next, storageKey)
   return next
 }
 

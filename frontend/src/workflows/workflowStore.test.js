@@ -59,6 +59,23 @@ test('stores, reloads, renames map references, and deletes multiple workflows', 
   })
 })
 
+test('keeps demo workflows in their own storage namespace', () => {
+  withLocalStorage((values) => {
+    const demoKey = 'pengro_demo_workflows'
+    const workflow = createWorkflowDraft('Demo Route', 'restaurant')
+    storeWorkflow(workflow, demoKey)
+
+    assert.deepEqual(loadWorkflows().map(({ name }) => name), [])
+    assert.deepEqual(loadWorkflows(demoKey).map(({ name }) => name), ['Demo Route'])
+
+    const migrated = migrateWorkflowMapId('restaurant', 'restaurant-renamed', demoKey)
+    assert.equal(migrated[0].mapId, 'restaurant-renamed')
+    assert.deepEqual(loadWorkflows(), [])
+    assert.deepEqual(removeWorkflow(workflow.id, demoKey), [])
+    assert.equal(values.has(demoKey), true)
+  })
+})
+
 test('rejects invalid connections and malformed persisted workflow records', () => {
   withLocalStorage((values) => {
     const workflow = createWorkflowDraft()

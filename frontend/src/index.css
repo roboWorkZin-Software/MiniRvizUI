@@ -1,19 +1,66 @@
+@import url('https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700&display=swap');
+
 :root {
-  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-family: 'Rubik', ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   font-optical-sizing: auto;
-  color: #e6edf0;
-  background: #0b1014;
+  color: #000000;
+  background: #bcd3e6;
   font-weight: 400;
-  font-size: 14px;
+  font-size: 15px;
   --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --page-background: #bcd3e6;
+  --text-primary: #000000;
+  --text-secondary: #000000;
+  --text-heading: #000000;
+  --text-status: #000000;
+  --icon-color: #000000;
+  --glass-outer: rgba(255, 255, 255, 0.12);
+  --glass-card: rgba(255, 255, 255, 0.15);
+  --glass-inner: rgba(255, 255, 255, 0.10);
+  --glass-border: rgba(255, 255, 255, 0.20);
+  --glass-highlight: rgba(255, 255, 255, 0.15);
+  --glass-shadow: rgba(50, 80, 110, 0.10);
+  --radius-outer: 34px;
+  --radius-card: 28px;
+  --radius-inner: 20px;
+  --page-padding: clamp(24px, 2vw, 32px);
+  --card-gap: 18px;
+  --surface: var(--glass-card);
+  --surface-muted: var(--glass-inner);
+  --page: var(--page-background);
+  --aurora-color1: rgba(255, 255, 255, 0.22);
+  --aurora-color2: rgba(215, 232, 248, 0.26);
+  --border: var(--glass-border);
+  --accent: #496d88;
+  --accent-soft: rgba(73, 109, 136, 0.14);
+  --success: #16a34a;
+  --warning: #f59e0b;
+  --danger: #ef4444;
 }
 
 * { box-sizing: border-box; }
-body { min-width: 320px; min-height: 100vh; margin: 0; }
+body { min-width: 320px; min-height: 100vh; margin: 0; color: var(--text-primary); background: var(--page-background); }
+html, body, #root { width: 100%; height: 100%; margin: 0; }
 button, input { font: inherit; }
-button:focus-visible, input:focus-visible { outline: 2px solid #9de2b0; outline-offset: 2px; }
-::selection { color: #101b14; background: #9de2b0; }
+button, [role='button'] {
+  transition:
+    color 140ms cubic-bezier(.2, .8, .2, 1),
+    background-color 140ms cubic-bezier(.2, .8, .2, 1),
+    border-color 140ms cubic-bezier(.2, .8, .2, 1),
+    box-shadow 140ms cubic-bezier(.2, .8, .2, 1),
+    opacity 140ms cubic-bezier(.2, .8, .2, 1),
+    transform 140ms cubic-bezier(.2, .8, .2, 1);
+}
+button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+::selection { color: #000000; background: rgba(255, 255, 255, 0.65); }
+
+@media (prefers-reduced-motion: reduce) {
+  button, [role='button'] { transition-duration: .01ms !important; }
+}
