@@ -90,7 +90,7 @@ function StatusCard({ label, value, detail, connected }) {
 
 function PageHeading({ eyebrow, title, description, className = '' }) {
   return (
-    <div className={`page-heading ${title === 'Overview' ? 'dashboard-heading' : ''} ${className}`.trim()}>
+    <div className={`page-heading ${title === 'Dashboard' ? 'dashboard-heading' : ''} ${className}`.trim()}>
       <div>
         <span className="eyebrow">{eyebrow}</span>
         <h1>{title}</h1>
@@ -1019,7 +1019,7 @@ function App() {
         <main className={`main-shell page-content pengro-page-content ${activeSection === 'Dashboard' ? 'dashboard-main-shell dashboard-page-content' : ''} ${activeSection === 'Map' ? 'map-page-content' : ''}`}>
           {activeSection === 'Dashboard' && (
             <>
-              <PageHeading eyebrow="ROBOT OVERVIEW" title="Overview" description={isDemoMode ? 'Interactive demonstration data · no physical robot is connected.' : 'Live system status from connected ROS 2 topics.'} />
+              <PageHeading eyebrow="ROBOT OVERVIEW" title="Dashboard" description={isDemoMode ? 'Interactive demonstration data · no physical robot is connected.' : 'Live system status from connected ROS 2 topics.'} />
               <div className="dashboard-workspace">
                 <section className="dashboard-glass-container" aria-label="Robot system dashboard">
                   <div className="dashboard-card-grid">
@@ -1084,7 +1084,7 @@ function App() {
             <>
               <PageHeading
                 eyebrow={isDemoMode ? 'SIMULATED MAP' : 'SLAM VISUALIZATION'}
-                title="Mapping"
+                title="Map"
                 description={editorMap
                   ? `Editing a working copy of the ${isDemoMode ? 'simulated' : 'real'} OccupancyGrid in ${mapForViewFrame}. The saved original is unchanged until you save.`
                   : activeMappingState === 'ready'
