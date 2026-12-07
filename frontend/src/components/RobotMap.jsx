@@ -1,5 +1,4 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
-import { createPortal } from 'react-dom'
 import { Grid2X2, Minus, Plus, RotateCcw } from 'lucide-react'
 import { quaternionToYaw } from '../utils/coordinateUtils.js'
 import { drawLabel } from './map/drawingUtils.js'
@@ -175,10 +174,7 @@ export default function RobotMap({
   localFrameId = '', localFrameIsRobot = false, scanOriginMap,
   scanInfo, detectedObjects = [],
   detectionStatus, rosConnected = false, mapStatus, lidarStatus,
-  demoMode = false,
-  mappingMode = false, mappingState = 'live', dottedBackground = false,
-  controlsTarget = null,
-  controlsLayout = 'panel',
+  mappingMode = false, mappingState = 'live',
   completedMapColor = DEFAULT_COMPLETED_MAP_COLOR,
   onCompletedMapColorChange = () => {},
   editMode = false, editTool = 'select', editSelection = null,
@@ -205,7 +201,7 @@ export default function RobotMap({
   const [view, setView] = useState({ zoom: 1, panX: 0, panY: 0 })
   const [displayRange, setDisplayRange] = useState(3)
   const [gridSpacing, setGridSpacing] = useState(1)
-  const [showGrid, setShowGrid] = useState(!mappingMode && !dottedBackground)
+  const [showGrid, setShowGrid] = useState(!mappingMode)
   const [showOccupancy, setShowOccupancy] = useState(true)
   const [showScan, setShowScan] = useState(!mappingMode)
   const [showCandidates, setShowCandidates] = useState(true)
@@ -369,6 +365,8 @@ export default function RobotMap({
       for (const target of [canvas, overlayCanvas]) {
         target.width = Math.round(width * ratio)
         target.height = Math.round(height * ratio)
+        target.style.width = `${width}px`
+        target.style.height = `${height}px`
       }
     })
     observer.observe(canvas)
@@ -382,30 +380,11 @@ export default function RobotMap({
     const ctx = canvas.getContext('2d')
     ctx.setTransform(ratio, 0, 0, ratio, 0, 0)
     ctx.clearRect(0, 0, dimensions.width, dimensions.height)
-    ctx.fillStyle = mappingMode || dottedBackground
-      ? '#111827'
-      : occupancyPresentation === 'completed'
-        && completedMapColor.toLowerCase() !== DEFAULT_COMPLETED_MAP_COLOR
-        ? COLORS.background
-        : occupancyPalette.unknown || COLORS.background
+    ctx.fillStyle = occupancyPresentation === 'completed'
+      && completedMapColor.toLowerCase() !== DEFAULT_COMPLETED_MAP_COLOR
+      ? COLORS.background
+      : occupancyPalette.unknown || COLORS.background
     ctx.fillRect(0, 0, dimensions.width, dimensions.height)
-    if (mappingMode || dottedBackground) {
-      const dotTile = document.createElement('canvas')
-      dotTile.width = 20
-      dotTile.height = 20
-      const dotContext = dotTile.getContext('2d')
-      if (dotContext) {
-        dotContext.fillStyle = '#334155'
-        dotContext.beginPath()
-        dotContext.arc(0.8, 0.8, 0.8, 0, Math.PI * 2)
-        dotContext.fill()
-        const dotPattern = ctx.createPattern(dotTile, 'repeat')
-        if (dotPattern) {
-          ctx.fillStyle = dotPattern
-          ctx.fillRect(0, 0, dimensions.width, dimensions.height)
-        }
-      }
-    }
     ctx.save()
     ctx.translate(dimensions.width / 2 + view.panX, dimensions.height / 2 + view.panY)
     ctx.scale(scale, -scale)
@@ -455,7 +434,6 @@ export default function RobotMap({
     mapReady,
     mappingMode,
     mappingState,
-    dottedBackground,
     occupancyPalette,
     occupancyPresentation,
     path,
@@ -892,113 +870,6 @@ export default function RobotMap({
     return () => canvas.removeEventListener('wheel', handleWheel)
   }, [handleWheel])
 
-  const mapControls = (
-    <div className={`map-tools${controlsTarget ? ' map-tools-panel' : ''}${controlsLayout === 'horizontal' ? ' map-tools-horizontal' : ''}`} aria-label="Visualization controls">
-      <button
-        type="button"
-        className={`map-tool map-grid-toggle ${showGrid ? 'selected' : ''}`}
-        aria-label={controlsLayout === 'horizontal' ? 'Show Grid' : controlsTarget ? 'Show Grid' : 'Toggle coordinate grid'}
-        aria-pressed={controlsLayout === 'horizontal' || controlsTarget ? undefined : showGrid}
-        role={controlsLayout === 'horizontal' || controlsTarget ? 'switch' : undefined}
-        aria-checked={controlsLayout === 'horizontal' || controlsTarget ? showGrid : undefined}
-        title={controlsLayout === 'horizontal' || controlsTarget ? 'Show Grid' : 'Toggle coordinate grid'}
-        onClick={() => setShowGrid((value) => !value)}
-      >
-        <Grid2X2 size={16} />
-        <span>{controlsLayout === 'horizontal' || controlsTarget ? 'Show Grid' : 'Show grid'}</span>
-        {(controlsLayout === 'horizontal' || controlsTarget) && <span className="map-toggle-track" aria-hidden="true"><span /></span>}
-      </button>
-      {mapReady && !mappingMode && (
-        <>
-          <button
-            type="button"
-            className={`map-tool map-tool-label${controlsLayout === 'horizontal' ? ' navigation-map-toggle' : ''} ${showOccupancy ? 'selected' : ''}`}
-            aria-pressed={controlsLayout === 'horizontal' ? undefined : showOccupancy}
-            role={controlsLayout === 'horizontal' ? 'switch' : undefined}
-            aria-checked={controlsLayout === 'horizontal' ? showOccupancy : undefined}
-            onClick={() => setShowOccupancy((value) => !value)}
-          >
-            <span>SLAM</span>
-            {controlsLayout === 'horizontal' && <span className="map-toggle-track" aria-hidden="true"><span /></span>}
-          </button>
-          <button
-            type="button"
-            className={`map-tool map-tool-label${controlsLayout === 'horizontal' ? ' navigation-map-toggle' : ''} ${showCandidates ? 'selected' : ''}`}
-            aria-pressed={controlsLayout === 'horizontal' ? undefined : showCandidates}
-            role={controlsLayout === 'horizontal' ? 'switch' : undefined}
-            aria-checked={controlsLayout === 'horizontal' ? showCandidates : undefined}
-            onClick={() => setShowCandidates((value) => !value)}
-          >
-            <span>Candidates</span>
-            {controlsLayout === 'horizontal' && <span className="map-toggle-track" aria-hidden="true"><span /></span>}
-          </button>
-        </>
-      )}
-      {mappingMode && mappingState === 'live' && (
-        <button
-          type="button"
-          className={`map-tool map-tool-label ${showScan ? 'selected' : ''}`}
-          aria-pressed={showScan}
-          onClick={() => setShowScan((value) => !value)}
-        >
-          SCAN
-        </button>
-      )}
-      {mappingMode && mappingState === 'completed' && mapReady && (
-        <label className="map-color-control" title={`Map color ${completedMapColor}`}>
-          <span className="map-control-label">{controlsTarget ? 'Map Color' : 'MAP COLOR'}</span>
-          <span className="map-color-value">
-            <input
-              type="color"
-              value={completedMapColor}
-              aria-label="Completed map color"
-              onChange={(event) => onCompletedMapColorChange(event.target.value)}
-            />
-            <span>{completedMapColor.toUpperCase()}</span>
-          </span>
-        </label>
-      )}
-      <span className="map-tool-divider" />
-      <div className="map-zoom-controls" aria-label="Map zoom controls">
-        <button type="button" className="map-tool" aria-label="Zoom out" title="Zoom out" onClick={() => changeZoom(0.82)}><Minus size={controlsTarget ? 18 : 15} /></button>
-        <button type="button" className="map-tool" aria-label="Zoom in" title="Zoom in" onClick={() => changeZoom(1.22)}><Plus size={controlsTarget ? 18 : 15} /></button>
-        <button type="button" className="map-tool" aria-label="Reset view" title="Reset view" onClick={reset}><RotateCcw size={controlsTarget ? 18 : 14} /></button>
-      </div>
-      <label className="map-range-control">
-        {controlsTarget ? (
-          <span className="map-range-heading">
-            <span>Range</span>
-            <span>±{displayRange} m</span>
-          </span>
-        ) : `RANGE ±${displayRange} m`}
-        <input
-          type="range"
-          min="2"
-          step="1"
-          value={displayRange}
-          aria-label="Visualization range in metres"
-          max={Math.max(20, mapExtentRange)}
-          onChange={(event) => {
-            userAdjustedView.current = true
-            setDisplayRange(Number(event.target.value))
-          }}
-        />
-      </label>
-      <label className="map-grid-control">
-        <span className="map-control-label">{controlsTarget ? 'Grid Size' : 'GRID'}</span>
-        <select
-          value={gridSpacing}
-          aria-label="Grid spacing in metres"
-          onChange={(event) => setGridSpacing(Number(event.target.value))}
-        >
-          <option value="0.5">0.5 m</option>
-          <option value="1">1 m</option>
-          <option value="2">2 m</option>
-        </select>
-      </label>
-    </div>
-  )
-
   return (
     <div className={`map-card ${mappingMode ? 'map-workflow-canvas' : ''}`}>
       <canvas
@@ -1072,16 +943,9 @@ export default function RobotMap({
         className="map-overlay-canvas"
         aria-hidden="true"
       />
-      <div className={`map-frame-label${mappingMode && mappingState === 'ready' ? ' map-ready-frame-label' : ''}`}>
-        {frameLabel}
-      </div>
-      <div
-        className={`map-live-status${mappingMode && mappingState === 'ready' ? ' map-ready-live-status' : ''}${controlsLayout === 'horizontal' ? ' navigation-map-status' : ''}`}
-        role="status"
-        aria-live="polite"
-      >
+      <div className="map-frame-label">{frameLabel}</div>
+      <div className="map-live-status" role="status" aria-live="polite">
         <span className={rosConnected ? 'live' : 'offline'}>ROS {rosConnected ? 'CONNECTED' : 'DISCONNECTED'}</span>
-        {demoMode && <span className={controlsLayout === 'horizontal' ? 'simulated navigation-status-demo' : 'waiting simulated'}>DEMO SIMULATION</span>}
         {mappingMode ? (
           <>
             <span
@@ -1095,8 +959,8 @@ export default function RobotMap({
                   : 'WAITING'}
             </span>
             {mappingState === 'live' && (
-              <span className={demoMode ? 'waiting' : lidarStatus?.connected ? 'live' : 'offline'}>
-                LiDAR {demoMode ? 'SIMULATED' : lidarStatus?.connected ? 'LIVE' : 'WAITING'}
+              <span className={lidarStatus?.connected ? 'live' : 'offline'}>
+                LiDAR {lidarStatus?.connected ? 'LIVE' : 'WAITING'}
               </span>
             )}
             {mapReady && mapIsVisible && (
@@ -1107,37 +971,26 @@ export default function RobotMap({
           </>
         ) : (
           <>
-            {demoMode ? (
-              <>
-                <span className={controlsLayout === 'horizontal' ? 'simulated navigation-status-lidar' : 'waiting'}>LiDAR SIMULATED</span>
-                <span className={controlsLayout === 'horizontal' ? 'unavailable' : 'waiting'}>LIVE DETECTIONS UNAVAILABLE</span>
-              </>
-            ) : (
-              <>
-                <span className={lidarStatus?.connected ? 'live' : 'offline'}>
-                  LiDAR {lidarStatus?.connected ? 'LIVE' : 'WAITING'}
-                </span>
-                <span className={detectionStatus?.topicConnected
+            <span className={lidarStatus?.connected ? 'live' : 'offline'}>
+              LiDAR {lidarStatus?.connected ? 'LIVE' : 'WAITING'}
+            </span>
+            <span className={detectionStatus?.topicConnected
               ? 'live'
-              : detectionStatus?.topicAvailable === false
-                ? controlsLayout === 'horizontal' ? 'unavailable' : 'offline'
-                : 'waiting'}>
-                  DETECTIONS {detectionStatus?.topicConnected
-                    ? 'LIVE'
-                    : detectionStatus?.topicAvailable === false ? 'UNAVAILABLE' : 'WAITING'}
-                </span>
-                <span className={detectionStatus?.topicConnected ? 'live' : 'waiting'}>
-                  DETECTION SUB {detectionStatus?.topicConnected
-                    ? 'ACTIVE'
-                    : detectionStatus?.subscriptionCreated ? 'REQUESTED' : 'NOT CREATED'}
-                </span>
-              </>
-            )}
+              : detectionStatus?.topicAvailable === false ? 'offline' : 'waiting'}>
+              DETECTIONS {detectionStatus?.topicConnected
+                ? 'LIVE'
+                : detectionStatus?.topicAvailable === false ? 'UNAVAILABLE' : 'WAITING'}
+            </span>
+            <span className={detectionStatus?.topicConnected ? 'live' : 'waiting'}>
+              DETECTION SUB {detectionStatus?.topicConnected
+                ? 'ACTIVE'
+                : detectionStatus?.subscriptionCreated ? 'REQUESTED' : 'NOT CREATED'}
+            </span>
             <span>OBJECTS {detectionCount} · TABLES {possibleTableCount}</span>
           </>
         )}
       </div>
-      {!mappingMode && !demoMode && <div
+      {!mappingMode && <div
         className={`detection-map-status ${detectionPresentation.className}`}
         role="status"
         aria-live="polite"
@@ -1149,12 +1002,96 @@ export default function RobotMap({
           Frame {scanInfo.frameId || 'unavailable'} · {scanInfo.measurementCount} measurements · Range {scanInfo.rangeMin.toFixed(2)} to {scanInfo.rangeMax.toFixed(2)} m
         </div>
       )}
-      {controlsTarget ? createPortal(mapControls, controlsTarget) : mapControls}
+      <div className="map-tools" aria-label="Visualization controls">
+        <button
+          type="button"
+          className={`map-tool ${showGrid ? 'selected' : ''}`}
+          aria-label="Toggle coordinate grid"
+          title="Toggle coordinate grid"
+          onClick={() => setShowGrid((value) => !value)}
+        >
+          <Grid2X2 size={14} />
+        </button>
+        {mapReady && !mappingMode && (
+          <>
+            <button
+              type="button"
+              className={`map-tool map-tool-label ${showOccupancy ? 'selected' : ''}`}
+              aria-pressed={showOccupancy}
+              onClick={() => setShowOccupancy((value) => !value)}
+            >
+              SLAM
+            </button>
+            <button
+              type="button"
+              className={`map-tool map-tool-label ${showCandidates ? 'selected' : ''}`}
+              aria-pressed={showCandidates}
+              onClick={() => setShowCandidates((value) => !value)}
+            >
+              CANDIDATES
+            </button>
+          </>
+        )}
+        {mappingMode && mappingState === 'live' && (
+          <button
+            type="button"
+            className={`map-tool map-tool-label ${showScan ? 'selected' : ''}`}
+            aria-pressed={showScan}
+            onClick={() => setShowScan((value) => !value)}
+          >
+            SCAN
+          </button>
+        )}
+        {mappingMode && mappingState === 'completed' && mapReady && (
+          <label className="map-color-control" title={`Map color ${completedMapColor}`}>
+            MAP COLOR
+            <input
+              type="color"
+              value={completedMapColor}
+              aria-label="Completed map color"
+              onChange={(event) => onCompletedMapColorChange(event.target.value)}
+            />
+            <span>{completedMapColor.toUpperCase()}</span>
+          </label>
+        )}
+        <span className="map-tool-divider" />
+        <button type="button" className="map-tool" aria-label="Zoom out" title="Zoom out" onClick={() => changeZoom(0.82)}><Minus size={15} /></button>
+        <button type="button" className="map-tool" aria-label="Zoom in" title="Zoom in" onClick={() => changeZoom(1.22)}><Plus size={15} /></button>
+        <button type="button" className="map-tool" aria-label="Reset view" title="Reset view" onClick={reset}><RotateCcw size={14} /></button>
+        <label className="map-range-control">
+          RANGE ±{displayRange} m
+          <input
+            type="range"
+            min="2"
+            max="20"
+            step="1"
+            value={displayRange}
+            aria-label="Visualization range in metres"
+            max={Math.max(20, mapExtentRange)}
+            onChange={(event) => {
+              userAdjustedView.current = true
+              setDisplayRange(Number(event.target.value))
+            }}
+          />
+        </label>
+        <label className="map-grid-control">
+          GRID
+          <select
+            value={gridSpacing}
+            aria-label="Grid spacing in metres"
+            onChange={(event) => setGridSpacing(Number(event.target.value))}
+          >
+            <option value="0.5">0.5 m</option>
+            <option value="1">1 m</option>
+            <option value="2">2 m</option>
+          </select>
+        </label>
+      </div>
       {mappingMode && mapReady && mapIsVisible && (
         <div className="map-legend" aria-label="Occupancy map legend">
-          <span className="map-legend-item map-legend-item-occupied"><i style={{ backgroundColor: occupancyPalette.occupied }} />Occupied</span>
-          <span className="map-legend-item map-legend-item-free"><i style={{ backgroundColor: occupancyPalette.free }} />Free</span>
-          <span className="map-legend-item map-legend-item-unknown"><i style={{ backgroundColor: occupancyPalette.unknown }} />Unknown</span>
+          <span><i style={{ backgroundColor: occupancyPalette.occupied }} />Occupied</span>
+          <span><i style={{ backgroundColor: occupancyPalette.free }} />Free</span>
+          <span><i style={{ backgroundColor: occupancyPalette.unknown }} />Unknown</span>
         </div>
       )}
       {!mappingMode && selectedDetection && (
@@ -1210,14 +1147,8 @@ export default function RobotMap({
         {`${mapReady ? mapFrame : localFrameId || 'local'} · x ${mousePosition ? mousePosition.x.toFixed(2) : '—'} · y ${mousePosition ? mousePosition.y.toFixed(2) : '—'} m`}
       </div>
       {mappingMode && mappingState === 'ready' && (
-        <div className="map-empty-state map-ready-empty-state">
-          <div className="map-ready-panel">
-            <span className="map-ready-icon" aria-hidden="true"><Grid2X2 size={21} /></span>
-            <span className="map-ready-copy">
-              <strong>Ready to build your map</strong>
-              <span>Select Start Mapping to reset SLAM and begin a fresh map from live sensor data.</span>
-            </span>
-          </div>
+        <div className="map-empty-state">
+          <span>Select <strong>Start Mapping</strong> to reset SLAM and begin a fresh map from live sensor data.</span>
         </div>
       )}
       {mappingMode && mappingState === 'live' && !mapReady && (

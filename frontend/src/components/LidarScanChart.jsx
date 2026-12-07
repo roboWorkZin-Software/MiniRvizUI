@@ -1,10 +1,7 @@
 import { useEffect, useRef } from 'react'
 import { isValidLaserRange } from '../ros/RosMessages.js'
 
-export default function LidarScanChart({
-  scan,
-  label = 'Latest actual LiDAR ranges plotted by scan index',
-}) {
+export default function LidarScanChart({ scan }) {
   const canvasRef = useRef(null)
 
   useEffect(() => {
@@ -81,5 +78,5 @@ export default function LidarScanChart({
     return () => observer.disconnect()
   }, [scan])
 
-  return <canvas ref={canvasRef} className="lidar-scan-chart" aria-label={label} />
+  return <canvas ref={canvasRef} className="lidar-scan-chart" aria-label="Latest actual LiDAR ranges plotted by scan index" />
 }

@@ -69,35 +69,6 @@ function getNodeCheckpointId(node) {
   return ''
 }
 
-function createDemoWorkflow(mapId, checkpoints) {
-  const preferredCategories = ['Entrance', 'Table', 'Pickup Point', 'Charging Station']
-  const route = preferredCategories
-    .map((category) => checkpoints.find((checkpoint) => checkpoint.category === category))
-    .filter(Boolean)
-  const uniqueRoute = [...new Map(
-    [...route, ...checkpoints].map((checkpoint) => [`${checkpoint.mapId}:${checkpoint.id}`, checkpoint]),
-  ).values()].slice(0, 4)
-  const workflow = createWorkflowDraft(
-    'Demo Service Route',
-    mapId || uniqueRoute[0]?.mapId || '',
-  )
-  workflow.nodes = uniqueRoute.map((checkpoint, index) => createWorkflowNode({
-    id: checkpoint.id,
-    type: 'checkpoint',
-    label: checkpoint.name,
-    category: checkpoint.category,
-    referenceId: checkpoint.id,
-    mapId: checkpoint.mapId,
-    target: { x: checkpoint.x, y: checkpoint.y, yaw: checkpoint.yaw },
-  }, { x: 80 + index * 290, y: 180 }))
-  workflow.connections = workflow.nodes.slice(1).map((node, index) => ({
-    id: connectionId(),
-    from: workflow.nodes[index].id,
-    to: node.id,
-  }))
-  return workflow
-}
-
 function WorkflowNodeCard({
   node,
   selected,
@@ -125,10 +96,7 @@ function WorkflowNodeCard({
         }
       }}
     >
-      <span
-        className={`workflow-node-kind workflow-node-kind-${node.type.toLowerCase()}`}
-        data-category={node.category}
-      >
+      <span className={`workflow-node-kind workflow-node-kind-${node.type.toLowerCase()}`}>
         {node.category}
       </span>
       <strong>{node.label}</strong>
@@ -176,18 +144,14 @@ function WorkflowNodeCard({
 export default function WorkflowBuilder({
   semanticMap,
   checkpoints = [],
-  allCheckpoints = checkpoints,
-  mapSemantics = [],
   mapId = '',
   initialSavedMapNames = [],
   listStoredMaps,
   rosConnected = false,
-  demoMode = false,
-  storageKey,
 }) {
   const [initialWorkflowData] = useState(() => {
     try {
-      return { workflows: loadWorkflows(storageKey), error: '' }
+      return { workflows: loadWorkflows(), error: '' }
     } catch (error) {
       return { workflows: [], error: error.message }
     }
@@ -196,7 +160,7 @@ export default function WorkflowBuilder({
   const [workflow, setWorkflow] = useState(() => (
     initialWorkflowData.workflows.length
       ? cloneWorkflow(initialWorkflowData.workflows[0])
-      : demoMode ? createDemoWorkflow(mapId, checkpoints) : createWorkflowDraft('New Workflow', mapId)
+      : createWorkflowDraft('New Workflow', mapId)
   ))
   const [selectedNodeId, setSelectedNodeId] = useState('')
   const [selectedConnectionId, setSelectedConnectionId] = useState('')
@@ -214,10 +178,6 @@ export default function WorkflowBuilder({
   const pointerRef = useRef(null)
 
   const refreshSavedMaps = useCallback(async () => {
-    if (demoMode) {
-      setMapInventory({ names: initialSavedMapNames, loading: false, error: '' })
-      return
-    }
     if (!rosConnected) {
       setMapInventory((current) => ({
         ...current,
@@ -253,14 +213,13 @@ export default function WorkflowBuilder({
         error: `Could not retrieve saved maps: ${error.message}`,
       }))
     }
-  }, [demoMode, initialSavedMapNames, listStoredMaps, rosConnected])
+  }, [listStoredMaps, rosConnected])
 
   useEffect(() => {
     refreshSavedMaps()
   }, [refreshSavedMaps])
 
   const checkpointStorage = useMemo(() => {
-    if (demoMode) return { checkpoints: allCheckpoints, error: '' }
     try {
       const all = loadAllCheckpoints()
       const byMapAndId = new Map(all.map((checkpoint) => [
@@ -274,15 +233,12 @@ export default function WorkflowBuilder({
     } catch (error) {
       return { checkpoints, error: error.message }
     }
-  }, [allCheckpoints, checkpoints, demoMode])
+  }, [checkpoints])
   const availableCheckpoints = checkpointStorage.checkpoints
 
   const semanticMapsByMap = useMemo(
-    () => new Map([
-      ...mapSemantics,
-      ...(mapId ? [[mapId, semanticMap]] : []),
-    ]),
-    [mapId, mapSemantics, semanticMap],
+    () => new Map(mapId ? [[mapId, semanticMap]] : []),
+    [mapId, semanticMap],
   )
   const savedMapGroups = useMemo(
     () => getWorkflowSavedMapGroups(
@@ -671,7 +627,7 @@ export default function WorkflowBuilder({
       updatedAt: new Date().toISOString(),
     }
     try {
-      const saved = storeWorkflow(nextWorkflow, storageKey)
+      const saved = storeWorkflow(nextWorkflow)
       setWorkflow(nextWorkflow)
       setWorkflows(saved)
       setStorageError('')
@@ -709,7 +665,7 @@ export default function WorkflowBuilder({
     }
     if (!window.confirm(`Delete workflow "${workflow.name}"?`)) return
     try {
-      const remaining = removeWorkflow(workflow.id, storageKey)
+      const remaining = removeWorkflow(workflow.id)
       setWorkflows(remaining)
       if (remaining.length) loadWorkflow(remaining[0].id)
       else startNewWorkflow()
@@ -756,39 +712,39 @@ export default function WorkflowBuilder({
           <h1>Robot Workflow Builder</h1>
           <p>Choose saved locations from any map, then connect them into a workflow.</p>
         </div>
-      </header>
-      <div className="workflow-save-controls" role="group" aria-label="Saved workflow actions">
-        <label className="workflow-load-field">
-          <span>Saved workflows</span>
-          <select
-            aria-label="Load saved workflow"
-            value={workflows.some(({ id }) => id === workflow.id) ? workflow.id : ''}
-            onChange={(event) => loadWorkflow(event.target.value)}
+        <div className="workflow-save-controls">
+          <label className="workflow-load-field">
+            <span>Saved workflows</span>
+            <select
+              aria-label="Load saved workflow"
+              value={workflows.some(({ id }) => id === workflow.id) ? workflow.id : ''}
+              onChange={(event) => loadWorkflow(event.target.value)}
+            >
+              <option value="">Select workflow</option>
+              {workflows.map((saved) => (
+                <option key={saved.id} value={saved.id}>{saved.name}</option>
+              ))}
+            </select>
+          </label>
+          <button type="button" className="workflow-control-button secondary" onClick={startNewWorkflow}>
+            <Plus size={14} /> New
+          </button>
+          <button type="button" className="workflow-control-button" onClick={() => saveCurrentWorkflow()}>
+            <Save size={14} /> Save
+          </button>
+          <button
+            type="button"
+            className="workflow-control-button secondary"
+            onClick={() => saveCurrentWorkflow(true)}
+            disabled={!workflows.some(({ id }) => id === workflow.id)}
           >
-            <option value="">Select workflow</option>
-            {workflows.map((saved) => (
-              <option key={saved.id} value={saved.id}>{saved.name}</option>
-            ))}
-          </select>
-        </label>
-        <button type="button" className="workflow-control-button secondary" onClick={startNewWorkflow}>
-          <Plus size={14} /> New
-        </button>
-        <button type="button" className="workflow-control-button" onClick={() => saveCurrentWorkflow()}>
-          <Save size={14} /> Save
-        </button>
-        <button
-          type="button"
-          className="workflow-control-button secondary"
-          onClick={() => saveCurrentWorkflow(true)}
-          disabled={!workflows.some(({ id }) => id === workflow.id)}
-        >
-          Rename
-        </button>
-        <button type="button" className="workflow-control-button secondary danger" onClick={deleteCurrentWorkflow}>
-          <Trash2 size={14} /> Delete
-        </button>
-      </div>
+            Rename
+          </button>
+          <button type="button" className="workflow-control-button secondary danger" onClick={deleteCurrentWorkflow}>
+            <Trash2 size={14} /> Delete
+          </button>
+        </div>
+      </header>
 
       {storageError && <p className="workflow-alert error" role="alert">{storageError}</p>}
       {checkpointStorage.error && (
@@ -901,7 +857,7 @@ export default function WorkflowBuilder({
               >
                 <defs>
                   <marker id="workflow-arrowhead" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
-                    <path d="M 0 0 L 8 4 L 0 8 z" fill="#67C8E8" />
+                    <path d="M 0 0 L 8 4 L 0 8 z" fill="#6ba989" />
                   </marker>
                 </defs>
                 {workflow.connections.map((connection) => {

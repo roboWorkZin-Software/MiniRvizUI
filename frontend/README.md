@@ -9,11 +9,9 @@ npm install
 npm run dev
 ```
 
-The app connects to `ws://localhost:9090` by default. Change the bridge URL from **Settings**. When the ROS bridge is disconnected, the frontend automatically switches to a clearly labeled, browser-only interactive demo with sample floorplans, simulated scans and robot motion, simulated camera previews, perception summaries, and safe checkpoint navigation. Demo maps, checkpoints, and workflows use separate local-storage keys and are never published to ROS or sent to physical robot controls. When the bridge connects, only live ROS data is shown.
+The app connects to `ws://localhost:9090` by default. Change the bridge URL from **Settings**. The frontend does not generate demo scans, robot motion, transforms, maps, or table positions; ROS data is shown only when received from the configured bridge.
 
-The demo includes Restaurant, Office, and Warehouse floorplans. Mapping follows a collision-aware simulated route, navigation computes a grid path around occupied cells, and the Workflow Builder opens with an editable sample route. Workflow execution remains unavailable because the app has no configured Nav2 action client.
-
-When connected to ROS, clicking **Start Mapping** asks the local Vite backend to detect existing ROS
+Clicking **Start Mapping** asks the local Vite backend to detect existing ROS
 nodes, start only missing YDLIDAR X2 and Gemini 2 drivers, start the configured
 fusion launch when no mapping stack is already present, and wait for live sensor
 messages and SLAM readiness before resetting the map. Processes started by the
