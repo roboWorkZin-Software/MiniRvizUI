@@ -753,7 +753,7 @@ export default function WorkflowBuilder({
       <header className="workflow-page-heading">
         <div>
           <span className="eyebrow">VISUAL AUTOMATION</span>
-          <h1>Robot Workflow Builder</h1>
+          <h1>Workflows</h1>
           <p>Choose saved locations from any map, then connect them into a workflow.</p>
         </div>
       </header>

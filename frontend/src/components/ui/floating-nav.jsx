@@ -10,11 +10,11 @@ import {
 import './floating-nav.css'
 
 const items = [
-  { section: 'Dashboard', icon: LayoutDashboard },
-  { section: 'Map', icon: Map },
-  { section: 'Sensors', icon: Radio },
-  { section: 'Navigation', icon: Compass },
-  { section: 'Robot Workflow Builder', icon: Workflow },
+  { section: 'Dashboard', label: 'Overview', icon: LayoutDashboard },
+  { section: 'Map', label: 'Mapping', icon: Map },
+  { section: 'Sensors', label: 'Sensors', icon: Radio },
+  { section: 'Navigation', label: 'Navigation', icon: Compass },
+  { section: 'Robot Workflow Builder', label: 'Workflows', icon: Workflow },
 ]
 
 export default function FloatingNav({ activeSection, onNavigate }) {
@@ -74,7 +74,7 @@ export default function FloatingNav({ activeSection, onNavigate }) {
               ? { duration: 0.01 }
               : { type: 'spring', stiffness: 520, damping: 42, mass: 0.6 }}
           />
-          {items.map(({ section, icon: Icon }, index) => (
+          {items.map(({ section, label, icon: Icon }, index) => (
             <button
               key={section}
               ref={(element) => { buttonRefs.current[index] = element }}
@@ -84,7 +84,7 @@ export default function FloatingNav({ activeSection, onNavigate }) {
               onClick={() => onNavigate(section)}
             >
               <Icon size={20} strokeWidth={1.8} aria-hidden="true" />
-              <span>{section}</span>
+              <span>{label}</span>
             </button>
           ))}
         </div>
